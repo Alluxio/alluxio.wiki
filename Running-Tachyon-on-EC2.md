@@ -34,9 +34,11 @@ Edit Spark `/root/spark/conf/spark-env.sh`, add:
 
 Edit Spark's `hdfs-site.xml`, add:
 
-    <name>fs.tachyon.impl</name>
-    <value>tachyon.hadoop.TachyonFileSystem</value>
-    <description></description>
+    <property>
+      <name>fs.tachyon.impl</name>
+      <value>tachyon.hadoop.TachyonFileSystem</value>
+      <description></description>
+    </property>
 
 Put a file X into HDFS. Run Spark Shell:
 
