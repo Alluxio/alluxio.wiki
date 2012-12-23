@@ -54,4 +54,4 @@ Put a file X into HDFS. Run Spark Shell:
     $ val s = sc.textFile("tachyon://tachyon_master_host:9999/X")
     $ s.count()
 
-Take a look at `MasterMachineHostName:9998`, there should be a dataset info there.
+Take a look at `MasterMachineHostName:9998`, there should be a dataset info there. The Tachyon will load `hdfs://HDFS_HOSTNAME:HDFS_PORT/X` into the system.
