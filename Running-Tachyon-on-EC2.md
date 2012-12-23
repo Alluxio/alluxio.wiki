@@ -24,7 +24,10 @@ Then, config Tachyon in `tachyon` folder
 
 Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_PORT`. 
 
-Edit `slaves` file, add slaves' hostnames into it.
+Edit `slaves` file, add slaves' hostnames into it. Sync the configuration to all nodes.
+
+    $ cd /root/tachyon/conf
+    $ /root/mesos-ec2/copy-dir .
 
 Edit Spark `/root/spark/conf/spark-env.sh`, add:
 
@@ -39,6 +42,11 @@ Edit Spark's `hdfs-site.xml`, add:
       <value>tachyon.hadoop.TachyonFileSystem</value>
       <description></description>
     </property>
+
+Sync Spark's new configuration to all nodes:
+
+    $ cd /root/spark/conf
+    $ /root/mesos-ec2/copy-dir .
 
 Put a file X into HDFS. Run Spark Shell:
 
