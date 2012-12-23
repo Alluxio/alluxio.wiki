@@ -9,7 +9,7 @@ To run a Tachyon cluster on EC2, first sign up for an Amazon EC2 account on the 
 
 The `ec2` directory contains the scripts to set up a cluster. Detailed instructions are available in the [Spark EC2 guide](https://github.com/mesos/spark/wiki/EC2-Scripts). In a nutshell, you will need to do:
 
-    $ spark-0.6.0/ec2/spark-ec2 -a ami-f1028e98 -k <keypair-name> -i <key-file> -s <num-slaves> launch <cluster-name>
+    $ spark-0.6.0/ec2/spark-ec2 -a ami-691d9100 -k <keypair-name> -i <key-file> -s <num-slaves> launch <cluster-name>
 
 Where `<keypair>` is the name of your EC2 key pair (that you gave it when you created it), `<key-file>` is the private key file for your key pair, `<num-slaves>` is the number of slave nodes to launch (try 1 at first), and `<cluster-name>` is the name to give to your cluster. This creates a cluster on EC2 using a pre-built machine image that has Tachyon, Spark, and Shark.
 
