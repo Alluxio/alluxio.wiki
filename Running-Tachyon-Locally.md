@@ -11,7 +11,7 @@ Download the binary distribution of Tachyon 0.1:
 
 Suppose you untar the file into `tachyon-0.1/` folder. Now, you can start Tachyon:
 
-    $ ./tachyon-0.1/bin/start-tachyon.sh
+    $ ./tachyon-0.1/bin/tachyon-start-local.sh
 
 Note: since Tachyon needs to setup RAMfs, tachyon-start-local.sh will require users to input their root password.
 
