@@ -7,7 +7,13 @@ Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDF
 
 Edit `slaves` file, add slaves' hostnames into it. Sync the configuration to all nodes.
 
+Suppose you untar the file into `tachyon-0.1/` folder. Now, you can start Tachyon:
 
+    $ ./tachyon-0.1/bin/tachyon-start.sh
+
+Note: since Tachyon needs to setup RAMfs, tachyon-start.sh will require users to input their root password.
+
+To verify that Tachyon is running, you can visit http://localhost:9998, or see the log in the folder tachyon-0.1/logs.
 
 #Run with Spark
 
