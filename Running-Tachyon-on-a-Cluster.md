@@ -31,11 +31,6 @@ Edit Spark's `hdfs-site.xml`, add:
       <description></description>
     </property>
 
-Sync Spark's new configuration to all nodes:
-
-    $ cd /root/spark/conf
-    $ /root/mesos-ec2/copy-dir .
-
 Put a file X into HDFS. Run Spark Shell:
 
     $ ./spark-shell
