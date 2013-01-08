@@ -7,6 +7,10 @@ Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDF
 
 Edit `slaves` file, add slaves' hostnames into it. Sync the configuration to all nodes.
 
+
+
+#Run with Spark
+
 Edit Spark `/root/spark/conf/spark-env.sh`, add:
 
     export SPARK_CLASSPATH=/root/tachyon/target/tachyon-1.0-SNAPSHOT-jar-with-dependencies.jar
