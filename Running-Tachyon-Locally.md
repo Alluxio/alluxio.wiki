@@ -17,7 +17,7 @@ Note: since Tachyon needs to setup RAMfs, tachyon-start-local.sh will require us
 
 To verify that Tachyon is running, you can visit http://localhost:9998, or see the log in the folder tachyon-0.1/logs. You can also run a simple program:
 
-    $ ./tachyon-0.1/bin/runTest.sh Basic
+    $ ./tachyon-0.1/bin/runTest.sh BasicDataset
 
 You should be able to see following results:
 
