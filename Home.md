@@ -13,6 +13,8 @@ There is a small corpus of helpful documents on Shark. The [tachyon-users mailin
 
 [[Running Tachyon on EC2]]: Launch a Tachyon cluster on Amazon EC2 in ~ 10 mins, including examples on how to query data in S3.
 
+[[Running Tachyon on a Cluster]]: Get Tachyon up and running on your own cluster.
+
 ## Release Documentation
 
 [[Tachyon Release 0.1]] - Dec 21, 2012
