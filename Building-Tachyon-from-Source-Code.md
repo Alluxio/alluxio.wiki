@@ -8,20 +8,20 @@ Clone the release-0.1 branch from Github:
 
 Compile Tachyon:
 
-    $ cd tachyon-0.1
+    $ cd tachyon
     $ mvn package
 
 The Maven build system fetchs its dependencies. If this is the first time you are building the project, it can take a while to download all the dependencies. Subsequent builds, however, will be much faster.
 
 Once it is built, you can start the Tachyon:
 
-    $ ./tachyon-0.1/bin/start-tachyon-local.sh
+    $ ./tachyon/bin/start-tachyon-local.sh
 
 Note: since Tachyon needs to setup RAMfs, start-tachyon-local.sh will require users to input their root password.
 
-To verify that Tachyon is running, you can visit http://localhost:9998, or see the log in the folder tachyon-0.1/logs. You can also run a simple program:
+To verify that Tachyon is running, you can visit http://localhost:9998, or see the log in the folder tachyon/logs. You can also run a simple program:
 
-    $ ./tachyon-0.1/bin/runTest.sh Basic
+    $ ./tachyon/bin/runTest.sh Basic
 
 You should be able to see following results:
 
