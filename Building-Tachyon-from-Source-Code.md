@@ -4,7 +4,7 @@ The only prerequisite for this guide is that you have [Java](http://www.java.com
 
 Clone the release-0.1 branch from Github:
 
-    $ git clone address
+    $ git clone address -b release-0.1
 
 Compile Tachyon:
 
