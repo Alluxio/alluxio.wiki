@@ -48,7 +48,7 @@ Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDF
 Edit Spark `conf/spark-env.sh`, add:
 
     export SPARK_CLASSPATH=tachyon-0.1/target/tachyon-1.0-SNAPSHOT-jar-with-dependencies.jar
-    SPARK_JAVA_OPTS+=" -Dtachyon.hdfs.address=hdfs://HDFS_HOSTNAME:HDFS_IP -Dspark.default.parallelism=1 "
+    SPARK_JAVA_OPTS+=" -Dtachyon.hdfs.address=$TACHYON_HDFS_ADDRESS -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
 Add the following into into `Spark/conf/hdfs-site.xml`
