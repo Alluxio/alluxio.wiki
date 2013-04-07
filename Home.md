@@ -20,6 +20,7 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 ## Release Documentation
 
 [[Tachyon Release 0.1]] - Dec 21, 2012
+
 [[Tachyon Release 0.2]] - Apr 10, 2013
 
 ## Developer Documentation
