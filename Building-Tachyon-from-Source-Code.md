@@ -21,7 +21,7 @@ To verify that Tachyon is running, you can visit http://localhost:9999, or see t
 
     $ ./bin/run-tests.sh Basic WRITE_CACHE
 
-You should be able to see following results:
+You should be able to see the following results:
 
     2013-04-07 13:18:55,225 INFO   (TachyonClient.java:connect) - Trying to connect master @ localhost/127.0.0.1:9998
     2013-04-07 13:18:55,261 INFO   (MasterClient.java:getUserId) - User registered at the master localhost/127.0.0.1:9998 got UserId 1
