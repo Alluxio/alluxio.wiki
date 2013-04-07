@@ -34,3 +34,7 @@ You should be able to see following results:
     2013-04-07 13:18:55,337 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
     2013-04-07 13:18:55,369 INFO   (BasicUserOperationTest.java:readFile) - Reading data...
     2013-04-07 13:18:55,385 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+
+You can also stop the system by using:
+
+    $ ./bin/stop.sh
