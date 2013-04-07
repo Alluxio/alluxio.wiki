@@ -2,16 +2,14 @@ This guide describes how to compile Tachyon from the beginning.
 
 The only prerequisite for this guide is that you have [Java](http://www.java.com/en/), [Apache Maven](http://maven.apache.org/) and [thrift 0.7](http://thrift.apache.org/) installed.
 
-Clone the release-0.1 branch from Github:
+Clone the release-0.2 branch from Github, and compile:
 
-    $ git clone address -b release-0.1
-
-Compile Tachyon:
-
+    $ git clone git://github.com/amplab/tachyon.git
     $ cd tachyon
+    $ git checkout v0.2.0
     $ mvn package
 
-The Maven build system fetchs its dependencies. If this is the first time you are building the project, it can take a while to download all the dependencies. Subsequent builds, however, will be much faster.
+The Maven build system fetches its dependencies. If this is the first time you are building the project, it can take a while to download all the dependencies. Subsequent builds, however, will be much faster.
 
 Once it is built, you can start the Tachyon:
 
