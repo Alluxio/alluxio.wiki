@@ -1,11 +1,13 @@
-Tachyon enables high-throughput memory sharing between different jobs/queries and cloud computing frameworks, such as Spark and MapReduce. This is done by leveraging something that resembles the Spark RDD abstraction. Tachyon will cache datasets in memory, and enable different jobs/queries and frameworks to access cached datasets at memory speed. Thus, Tachyon avoids going to disk to load datasets that is frequently read. It has following main use cases:
+Tachyon is a fault tolerant distributed ﬁle system enabling reliable file sharing at memory-speed across cluster frameworks, such as Spark and MapReduce. This is done by leveraging lineage information and using memory aggressively.
 
-* Different jobs/queries (Spark/Shark/StreamingSpark/Hadoop) accessing the same datasets will read it directly from memory, except the first time it is loaded from disk.
-* If a job that read a dataset crashes, the restarted job does not need to read the dataset from disk, but can read it at memory speed from Tachyon. 
+Tachyon caches working set files in memory, and enables different jobs/queries and frameworks to access cached files at memory speed. Thus, Tachyon avoids going to disk to load datasets that is frequently read. It has following main use cases:
+
+* Different jobs/queries (Spark/Shark/StreamingSpark/Hadoop) accessing the same files will read it directly from memory, except the first time it is loaded from disk.
+* If a job that read a file crashes, the restarted job does not need to read the file again from disk, but can read it at memory speed from Tachyon. 
 
 ## User Documentation
 
-There is a small corpus of helpful documents on Shark. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. You can also use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) to report bugs.
+There is a small corpus of helpful documents on Tachyon. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. You can also use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) to report bugs.
 
 [[Building Tachyon from Source Code]]: How to build Tachyon from the scratch in ~ 5 mins.
 
@@ -18,6 +20,7 @@ There is a small corpus of helpful documents on Shark. The [tachyon-users mailin
 ## Release Documentation
 
 [[Tachyon Release 0.1]] - Dec 21, 2012
+[[Tachyon Release 0.2]] - Apr 10, 2013
 
 ## Developer Documentation
 [[Developer Guide]]: For people who are interested in contributing. We don't have much here yet, but plan to add more content soon.
