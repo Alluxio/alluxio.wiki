@@ -9,8 +9,6 @@ Tachyon caches working set files in memory, and enables different jobs/queries a
 
 There is a small corpus of helpful documents on Tachyon. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. You can also use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) to report bugs.
 
-[[Building Tachyon from Source Code]]: How to build Tachyon from the scratch in ~ 5 mins.
-
 [[Running Tachyon Locally]]: Get Tachyon up and running on a single node for a quick spin in ~ 5 mins.
 
 [[Running Tachyon on EC2]]: Launch a Tachyon cluster on Amazon EC2 in ~ 10 mins, including examples on how to query data in S3.
@@ -24,6 +22,9 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 [[Tachyon Release 0.2]] - Apr 10, 2013
 
 ## Developer Documentation
+
+[[Building Tachyon from Source Code]]: How to build Tachyon from the scratch in ~ 5 mins.
+
 [[Developer Guide]]: For people who are interested in contributing. We don't have much here yet, but plan to add more content soon.
 
 ## Acknowledgement
