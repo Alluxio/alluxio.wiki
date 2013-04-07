@@ -38,7 +38,7 @@ You should be able to see following results:
 
 ## Run Spark on Tachyon with HDFS
 
-The prerequisite for this part is that you have [Java](http://www.java.com/en/), [Spark](http://spark-project.org/docs/latest/) (0.6 or later), and [Hadoop HDFS](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
+The prerequisite for this part is that you have [Java](http://www.java.com/en/), [Spark](http://spark-project.org/docs/latest/) (0.6 or later), and [Hadoop HDFS](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/) (version 1.0.4. You can use other Hadoop version by change pom.xml in Tachyon and recompile it.)
 
     $ cd tachyon-0.1/conf
     $ cp tachyon-env.sh.template tachyon-env.sh
