@@ -38,7 +38,7 @@ The user configuration (UserConf.java) specifies values regarding file system ac
 
 **FAILED_SPACE_REQUEST_LIMITS**: The number of times to request space allocation from the file system before aborting. It is set by the system property "tachyon.user.failed.space.request.limits". The default value is 3.
 
-**QUOTA_UNIT_BYTES**:
+**QUOTA_UNIT_BYTES**: The minimum number of bytes that will be requested from a worker. It is set by the system property "tachyon.user.quota.unit.bytes". The default value is 8MB.
 
 **FILE_BUFFER_BYTES**: The size of the file buffer. It is set by the system property "tachyon.user.file.buffer.bytes". The default value is 1MB.
 
