@@ -104,6 +104,7 @@ The worker configuration specifies information regarding the worker nodes, such 
 <th> /mnt/ramdist </th>
 <th> The path to the data folder for Tachyon's worker nodes. Note for macs the value should be "/Volumes/<name of folder>" </th>
 </tr>
+</table>
 
 ## User Configuration
 
