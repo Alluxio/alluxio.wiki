@@ -137,3 +137,27 @@ The user configuration specifies values regarding file system access.
 <th> The path to the hadoop filesystem </th>
 </tr>
 </table>
+
+```bash
+# Path to the conf directory.
+CONF_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+
+export TACHYON_RAM_FOLDER=/Volumes/ramdisk
+export TACHYON_MASTER_ADDRESS=localhost
+export TACHYON_HDFS_ADDRESS=hdfs://localhost:8020
+export TACHYON_WORKER_MEMORY_SIZE=512MB
+
+# Set location of the log4j.properties file
+# Address of HDFS set to hdfs://localhost:8020
+# Worker size set to 512 MB 
+# Set worker folder to /Volumes/ramdist/tachyonworker
+# Set Master recovery log to <tachyon directory>/data/tachyon_log.data
+
+export TACHYON_JAVA_OPTS="
+  -Dlog4j.configuration=file:$CONF_DIR/log4j.properties
+  -Dtachyon.hdfs.address=$TACHYON_HDFS_ADDRESS
+  -Dtachyon.worker.memory.size=$TACHYON_WORKER_MEMORY_SIZE
+  -Dtachyon.worker.data.folder=$TACHYON_RAM_FOLDER/tachyonworker/
+  -Dtachyon.master.log.file=$TACHYON_HOME/data/tachyon_log.data
+"
+```
