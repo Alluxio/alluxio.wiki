@@ -3,17 +3,37 @@ Tachyon configuration parameters fall into four categories: Master/Worker/Common
 ## Common Configuration
 
 The common configuration (CommonConf.java) contains constants which specify paths and the log appender name.
-
-**TACHYON_HOME**: The path to the Tachyon directory. It is set via the system property "tachyon.home". This property is directly set by the script that starts master or worker nodes via command line options (see bin/start-local.sh).
-
-**UNDERFS_ADDRESS**: The path to the underlying file system. It is set via the system property "tachyon.underfs.address" and defaults to TACHYON_HOME.
-
-**TACHYON_DATA_FOLDER**: The path to the data folder. The data folder will always be in the underlying file system folder. The default path is UNDERFS_ADDRESS/tachyon/data. This path can be modified by setting the system property "tachyon.data.folder".
-
-**TACHYON_WORKERS_FOLDER**: The path to the workers folder. The workers folder will always be in the underlying file system folder. The default path is UNDERFS_ADDRESS/tachyon/workers. This path can be modified by setting the system property "tachyon.workers.folder".
-
-**LOGGER_TYPE**: The name of the appender to use. Appenders are specified in conf/log4j.properties. The two types are worker loggers and master loggers. The logger type determines the file where the logging output will be recorded. The logger type is set by the system property "tachyon.logger.type" which is directly set by the script which starts a worker or master node (see bin/start-local.sh). The default value is an empty string, which will cause logs to be displayed in the console. This should only occur for client generated logs.
-
+<table>
+<tr>
+<th> Property Name </th>
+<th> Default </th>
+<th> Represents </th>
+</tr>
+<tr>
+<th> tachyon.home </th>
+<th> Automatically set </th>
+<th> The path to the Tachyon directory. </th>
+</tr>
+<tr>
+<th> tachyon.underfs.address </th> 
+<th> TACHYON_HOME </th> 
+<th> The path to the underlying file system. </th>
+</tr>
+<tr>
+<th> tachyon.data.folder </th>
+<th> "tachyon.underfs.address"/tachyon/data </th>
+<th> The path to the data folder. </th>
+</tr>
+<th> tachyon.workers.folder </th>
+<th> "tachyon.underfs.address"/tachyon/workers </th>
+<th> The path to the workers folder. </th>
+</tr>
+<tr>
+<th> tachyon.logger.type </th>
+<th> Automatically set </th>
+<th> The name of the appender to use (see conf/log4j.properties). Client generated logs will be shown in the console. </th>
+</tr>
+</table>
 ## Master Configuration
 
 The master configuration (MasterConf.java) specifies information regarding the master node, such as address and port number.
@@ -57,4 +77,3 @@ The worker configuration (WorkerConf.java) specifies information regarding the w
 **DATA_PORT**: The data port for Tachyon's worker node. It is set by the system property "tachyon.worker.data.port". The default value is the default port which can be found in Constants.java.
 
 **DATA_FOLDER**: The path to the data folder for Tachyon's worker nodes. It is set by the system property "tachyon.worker.data.folder". The default value is "/mnt/ramdisk". Note that for Mac operating systems, the value should be "/Volumes/<name of folder>".
-
