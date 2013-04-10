@@ -94,14 +94,27 @@ The user configuration (UserConf.java) specifies values regarding file system ac
 
 ## Worker Configuration
 
-The worker configuration (WorkerConf.java) specifies information regarding the worker nodes, such as address and port number.
-
-**MASTER_HOSTNAME**: The hostname of Tachyon's internet address. It is set by the system property "tachyon.master.hostname". The default value is localhost.
-
-**MASTER_PORT**: The port Tachyon's master node runs on. It is set by the system property "tachyon.master.port". The default value is the default port which can be found in src/java/tachyon/Constants.java.
-
-**PORT**: The port Tachyon's worker node runs on. It is set by the system property "tachyon.worker.port". The default value is the default port which can be found in Constants.java.
-
-**DATA_PORT**: The data port for Tachyon's worker node. It is set by the system property "tachyon.worker.data.port". The default value is the default port which can be found in Constants.java.
+The worker configuration specifies information regarding the worker nodes, such as address and port number.
+<table>
+<tr>
+<th> Property Name </th>
+<th> Default </th>
+<th> Represents </th>
+</tr>
+<tr>
+<th> tachyon.worker.port </th>
+<th> 29998 </th>
+<th> The port Tachyon's worker node runs on. </th>
+</tr>
+<tr>
+<th> tachyon.worker.data.port </th>
+<th> 29999 </th>
+<th> The port Tachyon's worker's data server runs on. </th>
+</tr>
+<tr>
+<th> tachyon.worker.data.folder </th>
+<th> /mnt/ramdist </th>
+<th> The port Tachyon's worker's data server runs on. </th>
+</tr>
 
 **DATA_FOLDER**: The path to the data folder for Tachyon's worker nodes. It is set by the system property "tachyon.worker.data.folder". The default value is "/mnt/ramdisk". Note that for Mac operating systems, the value should be "/Volumes/<name of folder>".
