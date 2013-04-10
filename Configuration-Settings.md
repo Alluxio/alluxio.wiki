@@ -145,7 +145,7 @@ The user configuration specifies values regarding file system access.
 # Worker size set to 512 MB 
 # Set worker folder to /Volumes/ramdist/tachyonworker
 # Set Master recovery log to <tachyon directory>/data/tachyon_log.data
-# TACHYON_HOME is by default
+# TACHYON_HOME is set by default
 
 export TACHYON_JAVA_OPTS="
   -Dtachyon.hdfs.address=hdfs://localhost:8020
