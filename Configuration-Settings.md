@@ -80,18 +80,6 @@ The master configuration (MasterConf.java) specifies information regarding the m
 </tr>
 </table>
 
-## User Configuration
-
-The user configuration (UserConf.java) specifies values regarding file system access.
-
-**FAILED_SPACE_REQUEST_LIMITS**: The number of times to request space allocation from the file system before aborting. It is set by the system property "tachyon.user.failed.space.request.limits". The default value is 3.
-
-**QUOTA_UNIT_BYTES**: The minimum number of bytes that will be requested from a worker. It is set by the system property "tachyon.user.quota.unit.bytes". The default value is 8MB.
-
-**FILE_BUFFER_BYTES**: The size of the file buffer. It is set by the system property "tachyon.user.file.buffer.bytes". The default value is 1MB.
-
-**HDFS_ADDRESS**: The path to the hadoop filesystem. It is set by the system property "tachyon.user.hdfs.address". The default value is null.
-
 ## Worker Configuration
 
 The worker configuration specifies information regarding the worker nodes, such as address and port number.
@@ -114,7 +102,37 @@ The worker configuration specifies information regarding the worker nodes, such 
 <tr>
 <th> tachyon.worker.data.folder </th>
 <th> /mnt/ramdist </th>
-<th> The port Tachyon's worker's data server runs on. </th>
+<th> The path to the data folder for Tachyon's worker nodes. Note for macs the value should be "/Volumes/<name of folder>" </th>
 </tr>
 
-**DATA_FOLDER**: The path to the data folder for Tachyon's worker nodes. It is set by the system property "tachyon.worker.data.folder". The default value is "/mnt/ramdisk". Note that for Mac operating systems, the value should be "/Volumes/<name of folder>".
+## User Configuration
+
+The user configuration specifies values regarding file system access.
+
+<table>
+<tr>
+<th> Property Name </th>
+<th> Default </th>
+<th> Represents </th>
+</tr>
+<tr>
+<th> tachyon.user.failed.space.request.limits </th>
+<th> 3 </th>
+<th> The number of times to request space from the file system before aborting </th>
+</tr>
+<tr>
+<th> tachyon.user.quota.unit.bytes </th>
+<th> 8 MB </th>
+<th> The minimum number of bytes that will be requested from a worker at a time </th>
+</tr>
+<tr>
+<th> tachyon.user.file.buffer.bytes </th>
+<th> 1 MB </th>
+<th> The size of the file buffer to use for file system reads/writes. </th>
+</tr>
+<tr>
+<th> tachyon.user.hdfs.address </th>
+<th> </th>
+<th> The path to the hadoop filesystem </th>
+</tr>
+</table>
