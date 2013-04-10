@@ -1,4 +1,4 @@
-Tachyon has four configuration files which can be found under src/java/tachyon/conf. The environment configuration file responsible for setting system properties is under conf/tachyon-env.sh. A template is provided with the zip. Before starting Tachyon, make sure to properly modify the provided tachyon-env.sh.template file and save as tachyon-env.sh.
+Tachyon configuration parameters fall into four categories: Master/Worker/Common(Master and Worker)/User configurations. The environment configuration file responsible for setting system properties is under conf/tachyon-env.sh. A template is provided with the zip: conf/tachyon-env.sh.template.
 
 ## Common Configuration
 
