@@ -15,6 +15,8 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Running Tachyon on a Cluster]]: Get Tachyon up and running on your own cluster.
 
+[[Configuration-Settings]]: How to configure Tachyon.
+
 ## Release Documentation
 
 [[Tachyon Release 0.1]] - Dec 21, 2012
