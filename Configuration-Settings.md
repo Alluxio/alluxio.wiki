@@ -141,20 +141,16 @@ The user configuration specifies values regarding file system access.
 ## Example tachyon-env.sh File
 
 ```bash
-export TACHYON_RAM_FOLDER=/Volumes/ramdisk
-export TACHYON_MASTER_ADDRESS=localhost
-export TACHYON_HDFS_ADDRESS=hdfs://localhost:8020
-export TACHYON_WORKER_MEMORY_SIZE=512MB
-
 # Address of HDFS set to hdfs://localhost:8020
 # Worker size set to 512 MB 
 # Set worker folder to /Volumes/ramdist/tachyonworker
 # Set Master recovery log to <tachyon directory>/data/tachyon_log.data
+# TACHYON_HOME is by default
 
 export TACHYON_JAVA_OPTS="
-  -Dtachyon.hdfs.address=$TACHYON_HDFS_ADDRESS
-  -Dtachyon.worker.memory.size=$TACHYON_WORKER_MEMORY_SIZE
-  -Dtachyon.worker.data.folder=$TACHYON_RAM_FOLDER/tachyonworker/
+  -Dtachyon.hdfs.address=hdfs://localhost:8020
+  -Dtachyon.worker.memory.size=512MB 
+  -Dtachyon.worker.data.folder=/Volumes/ramdisk/tachyonworker/
   -Dtachyon.master.log.file=$TACHYON_HOME/data/tachyon_log.data
 "
 ```
