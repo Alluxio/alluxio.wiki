@@ -16,7 +16,7 @@ The common configuration (CommonConf.java) contains constants which specify path
 </tr>
 <tr>
 <th> tachyon.underfs.address </th> 
-<th> TACHYON_HOME </th> 
+<th> "tachyon.home" </th> 
 <th> The path to the underlying file system. </th>
 </tr>
 <tr>
@@ -37,20 +37,48 @@ The common configuration (CommonConf.java) contains constants which specify path
 ## Master Configuration
 
 The master configuration (MasterConf.java) specifies information regarding the master node, such as address and port number.
-
-**CHECKPOINT_FILE**: The path to the file which stores checkpointing data. This path is set by the system property "tachyon.master.checkpoint.file". The default value is TACHYON_HOME/data/tachyon_checkpoint.data.
-
-**LOG_FILE**: The path to the file which stores the Master's recovery log. This path is set by the system property "tachyon.master.log.file". The default value is TACHYON_HOME/data/tachyon_log.data.
-
-**HOSTNAME**: The hostname of Tachyon's internet address. It is set by the system property "tachyon.master.hostname". The default value is localhost.
-
-**PORT**: The port Tachyon's master node runs on. It is set by the system property "tachyon.master.port". The default value is the default port which can be found in src/java/tachyon/Constants.java.
-
-**WEB_PORT**: The port Tachyon's web interface runs on. It is set by the system property "tachyon.master.web.port". The default value is the default web port which can be found in Constants.java.
-
-**WHITELIST**: The list of files which will be allowed to be cached. It is set by the system property "tachyon.master.whitelist" which will have the prefixes of the paths separated by semi-colons. The default value is "/" meaning all files can be cached.
-
-**PINLIST**: The list of files that will be cached if possible. It is set by the system property "tachyon.master.pinlist" which will have the prefixes of the paths separated by semi-colons. The default value is null meaning no file has caching priority.
+<table>
+<tr>
+<th> Property Name </th>
+<th> Default </th>
+<th> Represents </th>
+</tr>
+<tr>
+<th> tachyon.master.checkpoint.file </th>
+<th> "tachyon.home"/data/tachyon_checkpoint.data </th>
+<th> The path to the file which stores checkpointing data. </th>
+</tr>
+<tr>
+<th> tachyon.master.log.file </th>
+<th> "tachyon.home"/data/tachyon_log.data </th>
+<th> The path to the file which stores the Master's recovery log. </th>
+</tr>
+<tr>
+<th> tachyon.master.hostname </th>
+<th> localhost </th>
+<th> The hostname of Tachyon's internet address </th>
+</tr>
+<tr>
+<th> tachyon.master.port </th>
+<th> 19998 </th>
+<th> The port Tachyon's master node runs on. </th>
+</tr>
+<tr>
+<th> tachyon.master.web.port </th>
+<th> 19999 </th>
+<th> The port Tachyon's web interface runs on. </th>
+</tr>
+<tr>
+<th> tachyon.master.whitelist </th>
+<th> / </th>
+<th> The list of prefixes of the paths which are cacheable, separated by semi-colons. / means all files can be cached. </th>
+</tr>
+<tr>
+<th> tachyon.master.pinlist </th>
+<th> </th>
+<th> The list of files that will be cached if possible. The default does not give any file caching priority.</th>
+</tr>
+</table>
 
 ## User Configuration
 
