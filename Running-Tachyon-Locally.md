@@ -51,6 +51,7 @@ Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDF
 
 Edit Spark `spark/conf/spark-env.sh`, add:
 
+    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.0.jar
     SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
