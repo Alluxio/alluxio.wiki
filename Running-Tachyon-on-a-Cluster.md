@@ -1,6 +1,6 @@
 To run a Tachyon on a cluster, download Tachyon into a machine:
 
-    $ wget https://
+    $ wget http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz
     $ tar xvfz tachyon-0.2.0-bin.tar.gz
 
 Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_PORT`, and corresponding tachyon.master.hostname
