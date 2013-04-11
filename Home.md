@@ -15,6 +15,10 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Configuration-Settings]]: How to configure Tachyon.
 
+## Downloads
+
+[tachyon-0.2.0-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
+
 ## Release Documentation
 
 [[Tachyon Release 0.1.0]] - Dec 21, 2012
