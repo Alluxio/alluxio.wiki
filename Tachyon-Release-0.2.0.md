@@ -8,7 +8,7 @@ Major changes are documented below:
 
 ### JAVA File API:
 * Tachyon has a API similar to JAVA file.
-* Efficient support for no extra copy memory mapped IO.
+* Efficient support for memory mapped IO.
 * Provide InputStream, OutputStream API.
 
 ### Native support for raw table:
