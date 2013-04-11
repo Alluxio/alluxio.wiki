@@ -21,19 +21,19 @@ To verify that Tachyon is running, you can visit http://localhost:9999, or see t
 
     $ ./bin/run-tests.sh Basic WRITE_CACHE
 
-You should be able to see the following results:
+You should be able to see results similar to the following:
 
-    2013-04-07 13:18:55,225 INFO   (TachyonClient.java:connect) - Trying to connect master @ localhost/127.0.0.1:9998
-    2013-04-07 13:18:55,261 INFO   (MasterClient.java:getUserId) - User registered at the master localhost/127.0.0.1:9998 got UserId 1
-    2013-04-07 13:18:55,262 INFO   (TachyonClient.java:connect) - Trying to get local worker host : haoyuan-ThinkPad-T420s
-    2013-04-07 13:18:55,273 INFO   (TachyonClient.java:connect) - Connecting local worker @ haoyuan-ThinkPad-T420s/127.0.1.1:10000
-    2013-04-07 13:18:55,314 INFO   (CommonUtils.java:printTimeTakenMs) - createFile with fileId 2 took 90 ms.
-    2013-04-07 13:18:55,332 INFO   (TachyonClient.java:createAndGetUserTempFolder) - Folder /mnt/ramdisk/users/1 was created!
-    2013-04-07 13:18:55,336 INFO   (TachyonFile.java:open) - File /mnt/ramdisk/users/1/2 was created!
-    2013-04-07 13:18:55,337 INFO   (BasicUserOperationTest.java:writeFile) - Writing data...
-    2013-04-07 13:18:55,337 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
-    2013-04-07 13:18:55,369 INFO   (BasicUserOperationTest.java:readFile) - Reading data...
-    2013-04-07 13:18:55,385 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+    2013-04-10 20:35:06,190 INFO   (TachyonClient.java:connect) - Trying to connect master @ localhost/127.0.0.1:19998
+    2013-04-10 20:35:06,223 INFO   (MasterClient.java:getUserId) - User registered at the master localhost/127.0.0.1:19998 got UserId 1
+    2013-04-10 20:35:06,224 INFO   (TachyonClient.java:connect) - Trying to get local worker host : haoyuan-ThinkPad-T420s
+    2013-04-10 20:35:06,235 INFO   (TachyonClient.java:connect) - Connecting local worker @ haoyuan-ThinkPad-T420s/127.0.1.1:29998
+    2013-04-10 20:35:06,291 INFO   (CommonUtils.java:printTimeTakenMs) - createFile with fileId 2 took 101 ms.
+    2013-04-10 20:35:06,291 INFO   (BasicOperations.java:writeFile) - Writing data...
+    2013-04-10 20:35:06,292 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+    2013-04-10 20:35:06,307 INFO   (TachyonClient.java:createAndGetUserTempFolder) - Folder /mnt/ramdisk/users/1 was created!
+    2013-04-10 20:35:06,309 INFO   (OutStream.java:<init>) - File /mnt/ramdisk/users/1/2 was created!
+    2013-04-10 20:35:06,340 INFO   (BasicOperations.java:readFile) - Reading data...
+    2013-04-10 20:35:06,360 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
 
 You can also stop the system by using:
 
