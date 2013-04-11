@@ -44,18 +44,17 @@ For the first sample program, you should be able to see following results:
 
 The prerequisite for this part is that you have [Java](http://www.java.com/en/), [Spark](http://spark-project.org/docs/latest/) (0.6 or later), and [Hadoop HDFS](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/) (version 1.0.4. You can use other Hadoop version by change pom.xml in Tachyon and recompile it.)
 
-    $ cd tachyon-0.1/conf
+    $ cd tachyon/conf
     $ cp tachyon-env.sh.template tachyon-env.sh
 
 Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP`. 
 
-Edit Spark `conf/spark-env.sh`, add:
+Edit Spark `spark/conf/spark-env.sh`, add:
 
-    export SPARK_CLASSPATH=tachyon-0.1/target/tachyon-1.0-SNAPSHOT-jar-with-dependencies.jar
-    SPARK_JAVA_OPTS+=" -Dtachyon.hdfs.address=$TACHYON_HDFS_ADDRESS -Dspark.default.parallelism=1 "
+    SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
-Add the following into into `Spark/conf/hdfs-site.xml`
+Add the following into into `spark/conf/hdfs-site.xml`
 
     <property>
       <name>fs.tachyon.impl</name>
@@ -65,7 +64,7 @@ Add the following into into `Spark/conf/hdfs-site.xml`
 Put a file X into HDFS. Run Spark Shell:
 
     $ ./spark-shell
-    $ val s = sc.textFile("tachyon://localhost:9999/X")
+    $ val s = sc.textFile("tachyon://localhost:19998/X")
     $ s.count()
 
-Take a look at `localhost:9998`, there should be a dataset info there.
+Take a look at `localhost:19999`, there should be a dataset info there.
