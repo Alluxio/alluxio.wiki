@@ -123,32 +123,25 @@ The user configuration specifies values regarding file system access.
 </tr>
 <tr>
 <th> tachyon.user.quota.unit.bytes </th>
-<th> 128 MB </th>
-<th> The minimum number of bytes that will be requested from a worker at a time </th>
+<th> 8 MB </th>
+<th> The minimum number of bytes that will be requested from a client to a worker at a time </th>
 </tr>
 <tr>
 <th> tachyon.user.file.buffer.bytes </th>
 <th> 1 MB </th>
 <th> The size of the file buffer to use for file system reads/writes. </th>
 </tr>
-<tr>
-<th> tachyon.user.hdfs.address </th>
-<th> </th>
-<th> The path to the hadoop filesystem </th>
-</tr>
 </table>
 
 ## Example tachyon-env.sh File
 
 ```bash
-# Address of HDFS set to hdfs://localhost:8020
 # Worker size set to 512 MB 
 # Set worker folder to /Volumes/ramdist/tachyonworker
 # Set Master recovery log to <tachyon directory>/data/tachyon_log.data
 # TACHYON_HOME is set by default
 
 export TACHYON_JAVA_OPTS="
-  -Dtachyon.hdfs.address=hdfs://localhost:8020
   -Dtachyon.worker.memory.size=512MB 
   -Dtachyon.worker.data.folder=/Volumes/ramdisk/tachyonworker/
   -Dtachyon.master.log.file=$TACHYON_HOME/data/tachyon_log.data
