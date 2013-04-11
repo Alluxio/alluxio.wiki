@@ -31,13 +31,3 @@ Major changes are documented below:
 ### Simpler Deployment
 * We have significantly simplified the deployment process.
 * For example, [[Running Tachyon Locally]] contains a guide to launch Tachyon 0.2.0 locally in ~ 5 mins.
-
-### Credits
-
-Shark 0.2 was the work of a large set of new contributors from Berkeley and outside.
-* Ram Sriharsha from Yahoo contributed a patch for the Shark Thrift server.
-* Harvey Feng contributed the Hive 0.9 upgrade and improved map join implementation.
-* Antonio Lupher contributed the map side aggregation tuning implementation.
-* Denny Britz contributed support for ADD FILE and UDF/UDAF dynamic class loading.
-* Patrick Wendell contributed the revamped documentation and extensive testing.
-* Paul Ruan helped with testing. 
