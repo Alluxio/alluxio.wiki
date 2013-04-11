@@ -40,7 +40,7 @@ For the first sample program, you should be able to see following results:
     2013-04-10 20:35:06,360 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
 
 
-## Run Spark on Tachyon with HDFS
+## Run Spark on Tachyon with HDFS and Spark
 
 The prerequisite for this part is that you have [Java](http://www.java.com/en/), [Spark](http://spark-project.org/docs/latest/) (0.6 or later), and [Hadoop HDFS](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/) (version 1.0.4. You can use other Hadoop version by change pom.xml in Tachyon and recompile it.)
 
