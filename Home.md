@@ -11,8 +11,6 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Running Tachyon Locally]]: Get Tachyon up and running on a single node for a quick spin in ~ 5 mins.
 
-[[Running Tachyon on EC2]]: Launch a Tachyon cluster on Amazon EC2 in ~ 10 mins, including examples on how to query data in S3.
-
 [[Running Tachyon on a Cluster]]: Get Tachyon up and running on your own cluster.
 
 [[Configuration-Settings]]: How to configure Tachyon.
