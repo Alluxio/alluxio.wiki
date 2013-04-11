@@ -41,17 +41,17 @@ The master configuration (MasterConf.java) specifies information regarding the m
 <tr>
 <th> tachyon.master.checkpoint.file </th>
 <th> "tachyon.home"/data/tachyon_checkpoint.data </th>
-<th> The path to the file which stores checkpointing data. </th>
+<th> The path to the file which stores master's log checkpointing data. </th>
 </tr>
 <tr>
 <th> tachyon.master.log.file </th>
 <th> "tachyon.home"/data/tachyon_log.data </th>
-<th> The path to the file which stores the Master's recovery log. </th>
+<th> The path to the file which stores the Master's read-ahead log since the checkpoint data. </th>
 </tr>
 <tr>
 <th> tachyon.master.hostname </th>
 <th> localhost </th>
-<th> The hostname of Tachyon's internet address </th>
+<th> The hostname of Tachyon's master address </th>
 </tr>
 <tr>
 <th> tachyon.master.port </th>
@@ -66,12 +66,12 @@ The master configuration (MasterConf.java) specifies information regarding the m
 <tr>
 <th> tachyon.master.whitelist </th>
 <th> / </th>
-<th> The list of prefixes of the paths which are cacheable, separated by semi-colons. / means all files can be cached. </th>
+<th> The list of prefixes of the paths which are cacheable, separated by semi-colons. Tachyon will try to cache the cacheable file when it is read for the first time. </th>
 </tr>
 <tr>
 <th> tachyon.master.pinlist </th>
 <th> </th>
-<th> The list of files that will be cached if possible. The default does not give any file caching priority.</th>
+<th> The list of files that will remain in memory all the time. If the memory size is not sufficient, the exception will be raised for the last caching file's client.</th>
 </tr>
 </table>
 
