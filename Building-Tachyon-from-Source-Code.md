@@ -13,6 +13,7 @@ The Maven build system fetches its dependencies, compiles, runs system's unit te
 
 Once it is built, you can start the Tachyon:
 
+    $ ./bin/format.sh
     $ ./bin/start-local.sh
 
 Note: since Tachyon needs to setup RAMfs, start-local.sh will require users to input their root password for Linux based users (Mac users do not need it).
