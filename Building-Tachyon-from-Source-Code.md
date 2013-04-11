@@ -2,7 +2,7 @@ This guide describes how to compile Tachyon from the beginning.
 
 The only prerequisite for this guide is that you have [Java](http://www.java.com/en/), [Apache Maven](http://maven.apache.org/) and [thrift 0.7](http://thrift.apache.org/) installed.
 
-Clone the release-0.2 branch from Github, and package:
+Checkout v0.2.0 Tachyon release from Github, and package:
 
     $ git clone git://github.com/amplab/tachyon.git
     $ cd tachyon
@@ -15,9 +15,9 @@ Once it is built, you can start the Tachyon:
 
     $ ./bin/start-local.sh
 
-Note: since Tachyon needs to setup RAMfs, start-tachyon-local.sh will require users to input their root password for Linux based users (Mac users do not need it).
+Note: since Tachyon needs to setup RAMfs, start-local.sh will require users to input their root password for Linux based users (Mac users do not need it).
 
-To verify that Tachyon is running, you can visit http://localhost:9999, or see the log in the folder tachyon/logs. You can also run a simple program:
+To verify that Tachyon is running, you can visit http://localhost:19999, or see the log in the folder tachyon/logs. You can also run a simple program:
 
     $ ./bin/run-tests.sh Basic WRITE_CACHE
 
