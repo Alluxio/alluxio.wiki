@@ -11,7 +11,7 @@ Major changes are documented below:
 * Efficient support for memory mapped IO.
 * Provides InputStream, OutputStream API.
 
-### Native support for raw table:
+### Native support for raw tables:
 * Table data with hundreds or more columns is common in data warehouses. Tachyon provides native support for multi-columned data.
 * The user can choose only to put often queried columns in memory.
 
