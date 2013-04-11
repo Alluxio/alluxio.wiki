@@ -6,7 +6,7 @@ The new version brings better API, new features, performance improvements, enhen
 
 Major changes are documented below:
 
-### JAVA File API:
+### Java-like file API:
 * Tachyon has an API similar to JAVA file.
 * Efficient support for memory mapped IO.
 * Provides InputStream, OutputStream API.
