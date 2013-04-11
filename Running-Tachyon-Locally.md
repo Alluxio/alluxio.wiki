@@ -4,9 +4,9 @@ This guide describes how to get Tachyon running locally first, and how to run Sp
 
 The prerequisite for this part is that you have [Java](http://www.java.com/en/).
 
-Download the binary distribution of Tachyon 0.1:
+Download the binary distribution of Tachyon 0.2.0:
 
-    $ wget https://...
+    $ wget http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz
     $ tar xvfz tachyon-0.2.0-bin.tar.gz
 
 Then, you can format Tachyon FileSystem and start it:
