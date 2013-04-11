@@ -16,6 +16,10 @@ Then, you can format Tachyon FileSystem and start it:
     $ ./bin/start-local.sh
 
 Note: since Tachyon needs to setup RAMfs, start-local.sh requires users to input their root password for Linux based users (Mac users do not need it).
+Mac users will need to create a folder /mnt/ramdisk and set its permissions.
+
+    $ sudo mkdir mnt /mnt/ramdisk
+    $ sudo chmod a+w /mnt/ramdisk
 
 To verify that Tachyon is running, you can visit http://localhost:19999, or see the log in the folder tachyon/logs. You can also run a sample program:
 
