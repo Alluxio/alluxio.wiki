@@ -11,27 +11,22 @@ The common configuration (CommonConf.java) contains constants which specify path
 </tr>
 <tr>
 <th> tachyon.home </th>
-<th> Automatically set </th>
+<th> Tachyon installation folder. </th>
 <th> The path to the Tachyon directory. </th>
 </tr>
 <tr>
 <th> tachyon.underfs.address </th> 
 <th> "tachyon.home" </th> 
-<th> The path to the underlying file system. </th>
+<th> The path to the underlayer file system. </th>
 </tr>
 <tr>
 <th> tachyon.data.folder </th>
 <th> "tachyon.underfs.address"/tachyon/data </th>
-<th> The path to the data folder. </th>
+<th> The path to the data folder in the underlayer file system. </th>
 </tr>
 <th> tachyon.workers.folder </th>
 <th> "tachyon.underfs.address"/tachyon/workers </th>
-<th> The path to the workers folder. </th>
-</tr>
-<tr>
-<th> tachyon.logger.type </th>
-<th> Automatically set </th>
-<th> The name of the appender to use (see conf/log4j.properties). Client generated logs will be shown in the console. </th>
+<th> The path to the workers folder in the underlayer file system. </th>
 </tr>
 </table>
 ## Master Configuration
