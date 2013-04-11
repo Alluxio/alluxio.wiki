@@ -96,8 +96,13 @@ The worker configuration specifies information regarding the worker nodes, such 
 </tr>
 <tr>
 <th> tachyon.worker.data.folder </th>
-<th> /mnt/ramdist </th>
+<th> /mnt/ramdisk </th>
 <th> The path to the data folder for Tachyon's worker nodes. Note for macs the value should be "/Volumes/<name of folder>" </th>
+</tr>
+<tr>
+<th> tachyon.worker.memory.size </th>
+<th> 128 MB </th>
+<th> Memory capacity of each worker node. </th>
 </tr>
 </table>
 
@@ -118,7 +123,7 @@ The user configuration specifies values regarding file system access.
 </tr>
 <tr>
 <th> tachyon.user.quota.unit.bytes </th>
-<th> 8 MB </th>
+<th> 128 MB </th>
 <th> The minimum number of bytes that will be requested from a worker at a time </th>
 </tr>
 <tr>
