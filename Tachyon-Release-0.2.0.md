@@ -15,6 +15,9 @@ Major changes are documented below:
 * Table data with hundreds or more columns is common in data warehouses. Tachyon provides native support for multi-columned data.
 * The user can choose only to put often queried columns in memory.
 
+### Compatibility
+* Hadoop MapReduce and Spark can run with Tachyon without any modification.
+
 ### Pluggable underlayer file system:
 * Tachyon checkpoints in memory data into the underlayer file system. Tachyon has a generic interface to make plugging in an underlayer file system easy. 
 * Tachyon now supports HDFS, and single node local file system.
