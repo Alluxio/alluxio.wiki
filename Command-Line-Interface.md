@@ -2,7 +2,9 @@ Tachyon's command line interface gives users access to basic file system operati
 
     bin/tachyon
 
-Currently, the only command is tfs, TachyonFileSystem, for file system operations. All "path" variables must begin with tachyon://"master node address":"master node port"/.
+Currently, the only command is tfs, TachyonFileSystem, for file system operations. All "path" variables must begin with 
+
+    tachyon://<master node address>:<master node port>/.
 
 Operation|Syntax|Description
 ---------|------|-----------
