@@ -15,4 +15,4 @@ In terminal, issue the command `mvn -version`.
 4. Add the M2 environment variable, e.g. export M2=$M2_HOME/bin.
 5. Add M2 environment variable to your path, e.g. export PATH=$M2:$PATH.
 6. Make sure that JAVA_HOME is set to the location of your JDK, e.g. export JAVA_HOME=/usr/java/jdk1.5.0_02 and that $JAVA_HOME/bin is in your PATH environment variable.
-7. Run mvn --version to verify that it is correctly installed.
+7. Run `mvn --version` to verify that it is correctly installed.
