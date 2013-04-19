@@ -2,7 +2,9 @@ This guide describes how to get Tachyon running locally first, and how to run Sp
 
 ## Run Tachyon Standalone
 
-The prerequisite for this part is that you have [Java](http://www.java.com/en/).
+The prerequisite for this part is that you have 
+
+### [Java](http://www.java.com/en/).
 
 Download the binary distribution of Tachyon 0.2.0:
 
