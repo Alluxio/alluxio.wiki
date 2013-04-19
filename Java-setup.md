@@ -15,6 +15,7 @@
 3. Unpack the tarball and install the JDK.
 
     $ tar zxvf jdk-7u<version>-linux-x64.tar.gz
+
 The Java Development Kit files are installed in a directory called jdk1.7.0_<version> in the current directory.
 
 4. Delete the .tar.gz file if you want to save disk space.
