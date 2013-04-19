@@ -15,6 +15,8 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Configuration-Settings]]: How to configure Tachyon.
 
+[[Command-Line-Interface]]: Interact with Tachyon through command line.
+
 ## Downloads
 
 [tachyon-0.2.0-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
