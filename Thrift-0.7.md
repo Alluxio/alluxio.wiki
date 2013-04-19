@@ -1,0 +1,1 @@
+# Setup Thrift 0.7
