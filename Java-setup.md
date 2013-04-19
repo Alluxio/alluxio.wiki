@@ -11,3 +11,10 @@
 
 ## [Java on Linux](http://docs.oracle.com/javase/7/docs/webnotes/install/linux/linux-jdk.html)
 1. Download the latest Java JDK from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+2. Change directory to the location where you would like the JDK to be installed. Move the .tar.gz archive binary to the current directory.
+3. Unpack the tarball and install the JDK.
+
+    $ tar zxvf jdk-7u<version>-linux-x64.tar.gz
+The Java Development Kit files are installed in a directory called jdk1.7.0_<version> in the current directory.
+
+4. Delete the .tar.gz file if you want to save disk space.
