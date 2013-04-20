@@ -17,3 +17,14 @@ Use Homebrew to install autoconf, automake, libtool and pkg-config:
 Use Homebrew to install [Boost](http://www.boost.org/)
 
     brew install boost
+
+5. Open `thrift-0.7.0/compiler/cpp/src/thriftl.ll` with text editor
+
+Change this (around line 50):
+
+    #include "thrifty.h"
+
+to 
+
+    #include "thrifty.hh"
+
