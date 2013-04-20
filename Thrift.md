@@ -3,9 +3,9 @@
 1. Grab the latest Thrift distribution (currently 0.9.0) from http://thrift.apache.org/
 2. Install Xcode from the Mac App Store 
 3. Launch Xcode, open the Preferences, select Downloads, and install the “Command Line Tools for Xcode” component.
-4.
-Install Homebrew:
+4. Install [Homebrew](http://mxcl.github.io/homebrew/)
+
+Here the commands for Homebrew installation:
 
     ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
     brew doctor
-
