@@ -18,7 +18,7 @@ Use Homebrew to install [Boost](http://www.boost.org/)
 
     brew install boost
 
-* Open `thrift-0.7.0/compiler/cpp/src/thriftl.ll` with text editor
+Open `thrift-0.7.0/compiler/cpp/src/thriftl.ll` with text editor
 
 Change this (around line 50):
 
