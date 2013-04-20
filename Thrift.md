@@ -28,3 +28,9 @@ to
 
     #include "thrifty.hh"
 
+Now build Thrift 0.7.0:
+
+    bootstrap.sh
+    configure
+    make
+
