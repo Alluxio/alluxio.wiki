@@ -9,3 +9,9 @@ Here the commands for Homebrew installation:
 
     ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
     brew doctor
+
+Use Homebrew to install autoconf, automake, libtool and pkg-config:
+    brew install autoconf automake libtool pkg-config
+
+Use Homebrew to install [Boost](http://www.boost.org/)
+    brew install boost
