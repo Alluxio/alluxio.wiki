@@ -4,6 +4,5 @@
 2. Install Xcode from the Mac App Store 
 3. Launch Xcode, open the Preferences, select Downloads, and install the “Command Line Tools for Xcode” component.
 4. Install [Homebrew](http://mxcl.github.io/homebrew/) 
-
-     ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)" 
-    brew doctor
+`ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"`
+`brew doctor`
