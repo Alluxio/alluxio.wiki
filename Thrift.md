@@ -34,3 +34,8 @@ Then install the Java JDK of your choice. Type javac to see a list of available 
 Debian Lenny Users need some packages from backports
 
     sudo apt-get -t lenny-backports install automake libboost-test-dev
+
+[Build The Thrift](http://thrift.apache.org/docs/BuildingFromSource/)
+
+    ./configure --with-boost=/usr/local
+    make
