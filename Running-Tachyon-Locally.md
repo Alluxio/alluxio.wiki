@@ -2,7 +2,7 @@ This guide describes how to get Tachyon running locally first, and how to run Sp
 
 ## Run Tachyon Standalone
 
-The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/), [Maven](https://github.com/amplab/tachyon/wiki/Maven), [Thrift 0.7].
+The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/), [Maven](https://github.com/amplab/tachyon/wiki/Maven), [Thrift 0.7](https://github.com/amplab/tachyon/wiki/Thrift).
 
 Download the binary distribution of Tachyon 0.2.0:
 
