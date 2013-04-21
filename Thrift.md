@@ -22,3 +22,9 @@ Now build Thrift 0.7.0:
 
     ./configure --prefix=/usr/local/ --with-boost=/usr/local --with-libevent=/usr/local
     make
+
+## [Thrift Setup](http://thrift.apache.org/docs/install/) on Linux (Debian or Ubuntu)
+
+The following command install all the required tools and libraries to build and install the Apache Thrift compiler on a Debian/Ubuntu Linux based system.
+
+`sudo apt-get install libboost-dev libboost-test-dev libboost-program-options-dev libevent-dev automake libtool flex bison pkg-config g++ libssl-dev`
