@@ -12,25 +12,13 @@ Here the commands for Homebrew installation:
 
 Use Homebrew to install autoconf, automake, libtool and pkg-config:
 
-    brew install autoconf automake libtool pkg-config
+    brew install autoconf automake libtool pkg-config libevent
 
 Use Homebrew to install [Boost](http://www.boost.org/)
 
     brew install boost
 
-Open `thrift-0.7.0/compiler/cpp/src/thriftl.ll` with text editor
-
-Change this (around line 50):
-
-    #include "thrifty.h"
-
-to 
-
-    #include "thrifty.hh"
-
 Now build Thrift 0.7.0:
 
-    bootstrap.sh
-    configure
+    ./configure --prefix=/usr/local/ --with-boost=/usr/local --with-libevent=/usr/local
     make
-
