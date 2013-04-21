@@ -39,3 +39,4 @@ Debian Lenny Users need some packages from backports
 
     ./configure --with-boost=/usr/local
     make
+    make install
