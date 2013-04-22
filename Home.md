@@ -7,7 +7,7 @@ Tachyon caches working set files in memory, and enables different jobs/queries a
 
 ## User Documentation
 
-There is a small corpus of helpful documents on Tachyon. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. You can also use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) to report bugs.
+There is a small corpus of helpful documents on Tachyon. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. We use [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to track development / issues. You can either use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) or [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to report bugs.
 
 [[Running Tachyon Locally]]: Get Tachyon up and running on a single node for a quick spin in ~ 5 mins.
 
