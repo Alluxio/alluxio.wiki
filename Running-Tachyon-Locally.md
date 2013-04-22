@@ -59,7 +59,7 @@ Edit Spark `spark/conf/spark-env.sh`, add:
     SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
-Add the following into into `spark/conf/hdfs-site.xml`
+Add the following into into `spark/conf/core-site.xml`
 
     <property>
       <name>fs.tachyon.impl</name>
