@@ -1,6 +1,6 @@
 This guide describes how to compile Tachyon from the beginning.
 
-The only prerequisite for this guide is that you have [Java](http://www.java.com/en/), [Apache Maven](http://maven.apache.org/) and [thrift 0.7](http://thrift.apache.org/) installed.
+The prerequisite for this guide is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/), [Maven](https://github.com/amplab/tachyon/wiki/Maven), and [Thrift 0.7](https://github.com/amplab/tachyon/wiki/Thrift) installed.
 
 Checkout v0.2.0 Tachyon release from Github, and package:
 
