@@ -22,6 +22,7 @@ Now build Thrift 0.7.0:
 
     ./configure --prefix=/usr/local/ --with-boost=/usr/local --with-libevent=/usr/local
     make
+    make install
 
 ## [Thrift Setup](http://thrift.apache.org/docs/install/) on Linux (Debian or Ubuntu)
 
