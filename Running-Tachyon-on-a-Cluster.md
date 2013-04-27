@@ -1,7 +1,7 @@
 To run a Tachyon on a cluster, download Tachyon into a machine:
 
-    $ wget http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz
-    $ tar xvfz tachyon-0.2.0-bin.tar.gz
+    $ wget http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz
+    $ tar xvfz tachyon-0.2.1-bin.tar.gz
 
 Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_PORT`, and corresponding tachyon.master.hostname
 
@@ -19,7 +19,7 @@ To verify that Tachyon is running, you can visit http://tachyon.master.hostname:
 
 Edit Spark `/root/spark/conf/spark-env.sh`, add:
 
-    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.0.jar
+    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.1.jar
     SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
