@@ -4,10 +4,10 @@ This guide describes how to get Tachyon running locally first, and how to run Sp
 
 The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/).
 
-Download the binary distribution of Tachyon 0.2.0:
+Download the binary distribution of Tachyon 0.2.1:
 
-    $ wget http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz
-    $ tar xvfz tachyon-0.2.0-bin.tar.gz
+    $ wget http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz
+    $ tar xvfz tachyon-0.2.1-bin.tar.gz
 
 Then, you can format Tachyon FileSystem and start it:
 
@@ -21,7 +21,7 @@ Mac users will need to create a folder /mnt/ramdisk and set its permissions.
     $ sudo mkdir mnt /mnt/ramdisk
     $ sudo chmod a+w /mnt/ramdisk
 
-To verify that Tachyon is running, you can visit http://localhost:19999, or see the log in the folder tachyon/logs. You can also run a sample program:
+To verify that Tachyon is running, you can visit [http://localhost:19999](http://localhost:19999), or see the log in the folder tachyon/logs. You can also run a sample program:
 
     $ ./bin/run-tests.sh Basic WRITE_CACHE
 
@@ -55,7 +55,7 @@ Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDF
 
 Edit Spark `spark/conf/spark-env.sh`, add:
 
-    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.0-jar-with-dependencies.jar
+    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.1-jar-with-dependencies.jar
     SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
