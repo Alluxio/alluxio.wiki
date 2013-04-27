@@ -21,10 +21,36 @@ We are presented with three options that for distributing the jars as outlined b
 
 Assuming that Tachyon will be used prominently, it is best to ensure that the Tachyon jar will permanently reside on each node, so that we do not rely on the Hadoop DistributedCache to avoid the network costs of distributing the jar for each job (Option 1), and don't significantly increase our job jar size by packaging Tachyon with it (Option 2). For this reason, of the three options laid out, it is recommended to highly consider the third route, by installing the Tachyon jar on each node. 
 
-To do this, one must place the `tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar`, located in the `tachyon/target` directory, in the `$HADOOP_HOME/lib` directory of each node, and then restart all of the TaskTrackers. One downfall of this approach is that the jars must be installed again for each update to a new release.
+* For installing Tachyon on each node, one must place the `tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar`, located in the `tachyon/target` directory, in the `$HADOOP_HOME/lib` directory of each node, and then restart all of the TaskTrackers. One downfall of this approach is that the jars must be installed again for each update to a new release.
 
-One may also run a job by using the `-libjars` command line option when using `hadoop jar...`, and specifying `/path/to/tachyon/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar` as the argument. This will place the jar in the Hadoop DistributedCache, and is desirable only if one is updating the Tachyon jar a non-trivial amount of times. 
+* One may also run a job by using the `-libjars` command line option when using `hadoop jar...`, and specifying `/path/to/tachyon/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar` as the argument. This will place the jar in the Hadoop DistributedCache, and is desirable only if one is updating the Tachyon jar a non-trivial amount of times. 
 
-For those interested in the second option, please revisit the Cloudera guide for more assistance. One must simply package the Tachyon jar in the `lib` subdirectory of the job jar. This option is however most undesirable as for every change in Tachyon, we must recreate the job jar, and incurs a network cost for every job by increasing the size of the job jar. 
+* For those interested in the second option, please revisit the Cloudera guide for more assistance. One must simply package the Tachyon jar in the `lib` subdirectory of the job jar. This option is however most undesirable as for every change in Tachyon, we must recreate the job jar, and incurs a network cost for every job by increasing the size of the job jar. 
 
+In order to make the Tachyon executables available to the JobClient, one can also install the Tachyon jar in the `$HADOOP_HOME/lib` directory, or modify `HADOOP_CLASSPATH` by changing `hadoop-env.sh` to:
+
+    $ export HADOOP_CLASSPATH=/path/to/tachyon/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar
+
+This will allow the code that creates the Job and submits it to reference Tachyon if necessary.
+
+## Example
+
+For simplicity, we will assume a psuedo-distributed Hadoop cluster. 
+
+   $ cd $HADOOP_HOME
+   $ ./bin/stop-all.sh
+   $ cp /path/to/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar /lib
+   $ ./bin/start-all.sh
+
+Because we have a psuedo-distributed cluster, by copying the Tachyon jar into `$HADOOP_HOME/lib`, this makes the Tachyon executables available to both the TaskTrackers and the JobClient. We can now verify that it is working by the following:
+
+   $ cd $HADOOP_HOME
+   $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount tachyon://localhost:19998/X tachyon://localhost:19998/user/Achal/X-wc
+
+Where X is some file on Tachyon and, the results of the wordcount job is in the X-wc directory. 
+
+We may also try the DistributedCache without having to copy the Tachyon jar by the following command:
+
+    $ cd $HADOOP_HOME
+    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount -libjars /Users/Achal/Documents/amplab/tachyon-dev/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar tachyon://localhost:19998/X tachyon://localhost:19998/user/Achal/X-wc
 
