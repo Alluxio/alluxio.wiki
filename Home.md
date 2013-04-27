@@ -20,6 +20,7 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 ## Downloads
 
 [tachyon-0.2.1-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
+
 [tachyon-0.2.0-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
 
 ## Release Documentation
