@@ -19,13 +19,16 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 ## Downloads
 
+[tachyon-0.2.1-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
 [tachyon-0.2.0-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
 
 ## Release Documentation
 
 [[Tachyon Release 0.1.0]] - Dec 21, 2012
 
-[[Tachyon Release 0.2.0]] - Apr 10, 2013
+[[Tachyon Release 0.2.0|Tachyon Release 0.2]] - Apr 10, 2013
+
+[[Tachyon Release 0.2.1|Tachyon Release 0.2]] - Apr 26, 2013
 
 ## Developer Documentation
 
