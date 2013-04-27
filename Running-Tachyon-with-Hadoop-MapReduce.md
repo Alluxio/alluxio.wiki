@@ -52,5 +52,5 @@ Where X is some file on Tachyon and, the results of the wordcount job is in the 
 We may also try the DistributedCache without having to copy the Tachyon jar by the following command:
 
     $ cd $HADOOP_HOME
-    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount -libjars /Users/Achal/Documents/amplab/tachyon-dev/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar tachyon://localhost:19998/X tachyon://localhost:19998/user/Achal/X-wc
+    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount -libjars /path/to/tachyon-dev/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar tachyon://localhost:19998/X tachyon://localhost:19998/user/Achal/X-wc
 
