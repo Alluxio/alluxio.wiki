@@ -45,12 +45,12 @@ For simplicity, we will assume a psuedo-distributed Hadoop cluster.
 Because we have a psuedo-distributed cluster, by copying the Tachyon jar into `$HADOOP_HOME/lib`, this makes the Tachyon executables available to both the TaskTrackers and the JobClient. We can now verify that it is working by the following:
 
     $ cd $HADOOP_HOME
-    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount tachyon://localhost:19998/X tachyon://localhost:19998/user/Achal/X-wc
+    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount tachyon://localhost:19998/X tachyon://localhost:19998/X-wc
 
 Where X is some file on Tachyon and, the results of the wordcount job is in the X-wc directory. 
 
 We may also try the DistributedCache without having to copy the Tachyon jar by the following command:
 
     $ cd $HADOOP_HOME
-    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount -libjars /path/to/tachyon-dev/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar tachyon://localhost:19998/X tachyon://localhost:19998/user/Achal/X-wc
+    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount -libjars /path/to/tachyon-dev/target/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar tachyon://localhost:19998/X tachyon://localhost:19998/X-wc
 
