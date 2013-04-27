@@ -4,9 +4,11 @@ Release date: April 26, 2013
 
 Tachyon 0.2.1 is a maintenance release that contains several bug fixes and usability improvements. 
 
+* In addition to Hadoop 1, Tachyon can also build with Hadoop 2.
 * Allow changing raw table's metadata, for close integration with Shark.
-* Bug fixing.
 * Improved test coverage.
+* Better command line support.
+* Bug fixing.
 
 ## Tachyon 0.2.0 Release
 
