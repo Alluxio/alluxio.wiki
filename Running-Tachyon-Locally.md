@@ -72,4 +72,4 @@ Put a file X into HDFS. Run Spark Shell:
     $ val s = sc.textFile("tachyon://localhost:19998/X")
     $ s.count()
 
-Take a look at `localhost:19999`, there should be a dataset info there.
+Take a look at [http://localhost:19999](http://localhost:19999), there should be a dataset info there.
