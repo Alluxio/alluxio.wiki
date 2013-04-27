@@ -1,3 +1,13 @@
+## Tachyon 0.2.1 Release
+
+Release date: April 26, 2013
+
+Tachyon 0.2.1 is a maintenance release that contains several bug fixes and usability improvements. 
+
+* Allow changing raw table's metadata, for close integration with Shark.
+* Bug fixing.
+* Improved test coverage.
+
 ## Tachyon 0.2.0 Release
 
 Release date: April 10, 2013
