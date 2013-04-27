@@ -37,10 +37,10 @@ This will allow the code that creates the Job and submits it to reference Tachyo
 
 For simplicity, we will assume a psuedo-distributed Hadoop cluster. 
 
-   $ cd $HADOOP_HOME
-   $ ./bin/stop-all.sh
-   $ cp /path/to/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar /lib
-   $ ./bin/start-all.sh
+    $ cd $HADOOP_HOME
+    $ ./bin/stop-all.sh
+    $ cp /path/to/tachyon-0.2.1-SNAPSHOT-jar-with-dependencies.jar /lib
+    $ ./bin/start-all.sh
 
 Because we have a psuedo-distributed cluster, by copying the Tachyon jar into `$HADOOP_HOME/lib`, this makes the Tachyon executables available to both the TaskTrackers and the JobClient. We can now verify that it is working by the following:
 
