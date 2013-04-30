@@ -73,3 +73,5 @@ Put a file X into HDFS. Run Spark Shell:
     $ s.count()
 
 Take a look at [http://localhost:19999](http://localhost:19999), there should be a dataset info there.
+
+## [[Running Hadoop MapReduce on Tachyon|Running Hadoop MapReduce on Tachyon]]
