@@ -5,6 +5,8 @@ Tachyon caches working set files in memory, and enables different jobs/queries a
 * Different jobs/queries (Spark/Shark/StreamingSpark/Hadoop) accessing the same files will read it directly from memory, except the first time it is loaded from disk.
 * If a job that read a file crashes, the restarted job does not need to read the file again from disk, but can read it at memory speed from Tachyon. 
 
+[[image:https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon>>https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/||target='__new']]
+
 ## User Documentation
 
 There is a small corpus of helpful documents on Tachyon. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. We use [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to track development / issues. You can either use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) or [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to report bugs.
