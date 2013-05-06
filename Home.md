@@ -31,13 +31,13 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Tachyon Release 0.2.1|Tachyon Release 0.2]] - Apr 26, 2013
 
-## Developer Documentation
+## Developer Documentation [![Master Branch Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/)
 
 [[Building Tachyon from Source Code]]: How to build Tachyon from the scratch in ~ 5 mins.
 
 [[Developer Guide]]: For people who are interested in contributing. We don't have much here yet, but plan to add more content soon.
 
-Master Branch [![Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/)
+
 
 ## Acknowledgement
 Tachyon is developed in the [UC Berkeley AMP Lab](http://amplab.cs.berkeley.edu). The research and development is supported in part by NSF CISE Expeditions award CCF-1139158, gifts from Amazon Web Services, Google, SAP,  Blue Goji, Cisco, Cloudera, Ericsson, General Electric, Hewlett Packard, Huawei, Intel, Microsoft, NetApp, Oracle, Quanta, Splunk, VMware and by DARPA (contract #FA8650-11-C-7136).
