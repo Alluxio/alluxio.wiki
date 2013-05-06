@@ -31,7 +31,7 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Tachyon Release 0.2.1|Tachyon Release 0.2]] - Apr 26, 2013
 
-## Developer Documentation [![Master Branch Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/)
+## Developer Documentation (Master Branch [![Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/))
 
 [[Building Tachyon from Source Code]]: How to build Tachyon from the scratch in ~ 5 mins.
 
