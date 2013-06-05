@@ -17,26 +17,26 @@ A list of tasks that everyone should do before contributing to Shark.
 
     src/main/java/tachyon/WorkerClient.java
 
-    `src/main/java/tachyon/CommonUtils.java`
+    src/main/java/tachyon/CommonUtils.java
 
-    `src/main/java/tachyon/MasterInfo.java`
+    src/main/java/tachyon/MasterInfo.java
 
-    `src/main/java/tachyon/Pair.java`
+    src/main/java/tachyon/Pair.java
 
-    `src/main/java/tachyon/UserInfo.java`
+    src/main/java/tachyon/UserInfo.java
 
-    `src/main/java/tachyon/PrefixList.java`
+    src/main/java/tachyon/PrefixList.java
 
-    `src/main/java/tachyon/DataServerMessage.java`
+    src/main/java/tachyon/DataServerMessage.java
 
-    `src/main/java/tachyon/DataServer.java`
+    src/main/java/tachyon/DataServer.java
 
-    `src/main/java/tachyon/WorkerStorage.java`
+    src/main/java/tachyon/WorkerStorage.java
 
-    `src/main/java/tachyon/InodeFolder.java`
+    src/main/java/tachyon/InodeFolder.java
 
-    `src/main/java/tachyon/Users.java`
+    src/main/java/tachyon/Users.java
 
-    `src/main/java/tachyon/MasterWorkerInfo.java`
+    src/main/java/tachyon/MasterWorkerInfo.java
 
 #### The request will be reviewed. After being merged, you are a Tachyon contributor!
