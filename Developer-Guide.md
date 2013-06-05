@@ -1,5 +1,11 @@
 ## Setup
 
-Please setup by following the instruction in [[Building Tachyon from Source Code]].
+1. [[Running Tachyon Locally]]
 
-More info will come up soon.
+2. [[Running Tachyon on a Cluster]] (Optional)
+
+3. Read [[Configuration-Settings]] and play [[Command-Line-Interface]]
+
+4. Read and understand [an example](https://github.com/amplab/tachyon/blob/master/src/main/java/tachyon/examples/BasicOperations.java).
+
+5. [[Building Tachyon Master Branch]], and run ***mvn test.
