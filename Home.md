@@ -37,8 +37,6 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Building Tachyon Master Branch]]
 
-[[Startup Tasks for New Contributors]]
-
 ## Acknowledgement
 Tachyon is developed in the [UC Berkeley AMP Lab](http://amplab.cs.berkeley.edu). The research and development is supported in part by NSF CISE Expeditions award CCF-1139158, gifts from Amazon Web Services, Google, SAP,  Blue Goji, Cisco, Cloudera, Ericsson, General Electric, Hewlett Packard, Huawei, Intel, Microsoft, NetApp, Oracle, Quanta, Splunk, VMware and by DARPA (contract #FA8650-11-C-7136).
 
