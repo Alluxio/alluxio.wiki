@@ -1,4 +1,4 @@
-A list of tasks that everyone should do before contributing to Shark.
+A list of tasks that everyone should do before contributing to Tachyon.
 
 1. [[Running Tachyon Locally]]
 
