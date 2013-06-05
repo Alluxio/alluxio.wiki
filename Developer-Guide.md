@@ -41,4 +41,4 @@ A list of tasks that everyone should do before contributing to Shark.
     `src/main/java/tachyon/MasterWorkerInfo.java`
 ***
 
-### The request will be reviewed. After being merged, you become a Tachyon contributor!
+#### The request will be reviewed. After being merged, you are a Tachyon contributor!
