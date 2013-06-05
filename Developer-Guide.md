@@ -12,9 +12,11 @@ A list of tasks that everyone should do before contributing to Shark.
 
 6. Fork the repository, write/add unit tests/java doc for one or two files in the following list, and then submit a pull request.
 
-    `src/main/java/tachyon/Worker.java
+***
 
-    src/main/java/tachyon/WorkerClient.java`
+    `src/main/java/tachyon/Worker.java`
+
+    `src/main/java/tachyon/WorkerClient.java`
 
     `src/main/java/tachyon/CommonUtils.java`
 
