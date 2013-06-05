@@ -1,9 +1,9 @@
 Tachyon is a fault tolerant distributed ﬁle system enabling reliable file sharing at memory-speed across cluster frameworks, such as Spark and MapReduce. This is done by leveraging lineage information and using memory aggressively.
 
-Tachyon caches working set files in memory, and enables different jobs/queries and frameworks to access cached files at memory speed. Thus, Tachyon avoids going to disk to load datasets that is frequently read. It has following main use cases:
+Tachyon caches working set files in memory, and enables different jobs/queries and frameworks to access cached files at memory speed. Thus, Tachyon avoids going to disk to load datasets that are frequently read. It has the following main use cases:
 
-* Different jobs/queries (Spark/Shark/StreamingSpark/Hadoop) accessing the same files will read it directly from memory, except the first time it is loaded from disk.
-* If a job that read a file crashes, the restarted job does not need to read the file again from disk, but can read it at memory speed from Tachyon. 
+* Different jobs/queries (Spark/Shark/StreamingSpark/Hadoop) accessing the same files will read it directly from memory, except the first time they are loaded from disk.
+* If a job crashes after reading a file, the restarted job does not need to read the file again from disk. It can read the cached file at memory speed from Tachyon.
 
 ## User Documentation
 
@@ -42,6 +42,6 @@ Tachyon is developed in the [UC Berkeley AMP Lab](http://amplab.cs.berkeley.edu)
 
 ## Related Projects
 
-[Spark](http://www.spark-project.org): A in-memory cluster computing framework that can run on Tachyon.
+[Spark](http://www.spark-project.org): An in-memory cluster computing framework that can run on Tachyon.
 
 [Shark](http://shark.cs.berkeley.edu): A large-scale data warehouse system for Spark designed to be compatible with Apache Hive, can also run on Tachyon.
