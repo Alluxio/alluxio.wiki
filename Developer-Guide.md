@@ -10,9 +10,6 @@ A list of tasks that everyone should do before contributing to Shark.
 
 5. [[Building Tachyon Master Branch]], and run "mvn test".
 
-6. Understand these two files: https://github.com/amplab/tachyon/blob/master/src/test/java/tachyon/LocalTachyonCluster.java
-https://github.com/amplab/tachyon/blob/master/src/test/java/tachyon/client/TachyonClientTest.java
-
-7. Write/add unit tests/java doc for one or two files in the following list:
+6. Write/add unit tests/java doc for one or two files in the following list:
 
     abc.java
