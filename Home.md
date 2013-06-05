@@ -33,7 +33,7 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 ## Developer Documentation (Master Branch [![Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/))
 
-[[Developer Guide]]: For people who are interested in contributing.
+[[Startup Tasks for New Contributors]]: For people who are interested in contributing.
 
 [[Building Tachyon Master Branch]]
 
