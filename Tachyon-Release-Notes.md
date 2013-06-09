@@ -8,6 +8,8 @@ Tachyon 0.2.1 is a maintenance release that contains several bug fixes and usabi
 * Improved test coverage: increased the number of tests from 87 to 123.
 * Bug fixes.
 
+***
+
 ### Tachyon 0.2.0 Release (April 10, 2013)
 
 The new version brings better API, new features, performance improvements, enhenced UI, and stability to Tachyon. See the documentation on the Github wiki to get started: https://github.com/amplab/tachyon/wiki . Major changes are documented below:
@@ -39,6 +41,8 @@ The new version brings better API, new features, performance improvements, enhen
 **Simpler Deployment**
 * We have significantly simplified the deployment process.
 * For example, [[Running Tachyon Locally]] contains a guide to launch Tachyon 0.2.0 locally in ~ 5 mins.
+
+***
 
 ### Tachyon 0.1.0 Release (Dec 22, 2012)
 
