@@ -1,9 +1,20 @@
-Tachyon is a fault tolerant distributed ﬁle system enabling reliable file sharing at memory-speed across cluster frameworks, such as Spark and MapReduce. This is done by leveraging lineage information and using memory aggressively.
+Tachyon is a fault tolerant distributed file system enabling reliable file sharing at memory-speed across cluster frameworks, such as Spark and MapReduce. It achieves high performance by leveraging lineage information and using memory aggressively. Tachyon caches working set files in memory, and enables different jobs/queries and frameworks to access cached files at memory speed. Thus, Tachyon avoids going to disk to load datasets that are frequently read.
 
-Tachyon caches working set files in memory, and enables different jobs/queries and frameworks to access cached files at memory speed. Thus, Tachyon avoids going to disk to load datasets that are frequently read. It has the following main use cases:
+On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://github.com/amplab/tachyon/wiki/Tachyon-Release-0.2). The new version is more stable and also features performance improvements. It is, however, a soft release and we are working full time towards a full hard release that contains a stable version of the features that we expect will be core to Tachyon. Stay tuned.
 
-* Different jobs/queries (Spark/Shark/StreamingSpark/Hadoop) accessing the same files will read it directly from memory, except the first time they are loaded from disk.
-* If a job crashes after reading a file, the restarted job does not need to read the file again from disk. It can read the cached file at memory speed from Tachyon.
+## Current Features:
+
+* Java-like File API: Tachyon's native API is similar to JAVA file, providing InputStream, OutputStream interface, and efficient support for memory mapped I/O. Using this API would get best performance from Tachyon
+
+* Compatibility: Tachyon also implemented Hadoop FileSystem interface, therefore, Hadoop MapReduce and Spark can run with Tachyon without modification. However, close integration is required to fully take advantage of Tachyon and we are working towards that. End-to-end latency speedup depends on the workload and the framework, since various frameworks have different execution overhead.
+
+* Native support for raw tables: Table data with hundreds or more columns is common in data warehouses. Tachyon provides native support for multi-columned data. The user can choose to only put hot columns in memory.
+
+* Pluggable underlayer file system: Tachyon checkpoints in memory data into the underlayer file system. Tachyon has a generic interface to make plugging an underlayer file system easy. It currently supports HDFS, and single node local file system.
+
+* Web UI: Users can browse the file system easily through web UI. Under debug mode, administrators can view detailed information of each file, including locations, checkpoint path, etc.
+
+* Command line interaction: Users can use ./bin/tachyon tfs to interact with Tachyon, e.g. copy data in and out of the file system.
 
 ## User Documentation
 
@@ -17,6 +28,8 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Command-Line-Interface]]: Interact with Tachyon through command line.
 
+[Tachyon Developer Preview presentation](https://docs.google.com/viewer?url=http%3A%2F%2Ffiles.meetup.com%2F3138542%2FTachyon_2013-05-09_Spark_Meetup.pdf) at Spark User Meetup (May, 2013)
+
 ## Downloads
 
 [tachyon-0.2.1-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
@@ -25,11 +38,11 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 ## Release Documentation
 
-[[Tachyon Release 0.1.0]] - Dec 21, 2012
+[[Tachyon Release 0.2.1|Tachyon Release 0.2]] - Apr 26, 2013
 
 [[Tachyon Release 0.2.0|Tachyon Release 0.2]] - Apr 10, 2013
 
-[[Tachyon Release 0.2.1|Tachyon Release 0.2]] - Apr 26, 2013
+[[Tachyon Release 0.1.0]] - Dec 21, 2012
 
 ## Developer Documentation (Master Branch [![Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/))
 
@@ -38,10 +51,8 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 [[Building Tachyon Master Branch]]
 
 ## Acknowledgement
-Tachyon is developed in the [UC Berkeley AMP Lab](http://amplab.cs.berkeley.edu). The research and development is supported in part by NSF CISE Expeditions award CCF-1139158, gifts from Amazon Web Services, Google, SAP,  Blue Goji, Cisco, Cloudera, Ericsson, General Electric, Hewlett Packard, Huawei, Intel, Microsoft, NetApp, Oracle, Quanta, Splunk, VMware and by DARPA (contract #FA8650-11-C-7136).
+Tachyon is developed in the UC Berkeley AMP Lab. The research and development is supported in part by NSF CISE Expeditions award CCF-1139158 and DARPA XData Award FA8750-12-2-0331, and gifts from Amazon Web Services, Google, SAP, Blue Goji, Cisco, Clearstory Data, Cloudera, Ericsson, Facebook, General Electric, Hortonworks, Huawei, Intel, Microsoft, NetApp, Oracle, Quanta, Samsung, Splunk, VMware and Yahoo!.
 
 ## Related Projects
 
-[Spark](http://www.spark-project.org): An in-memory cluster computing framework that can run on Tachyon.
-
-[Shark](http://shark.cs.berkeley.edu): A large-scale data warehouse system for Spark designed to be compatible with Apache Hive, can also run on Tachyon.
+[Berkeley Data Analysis Stack (BDAS)](https://amplab.cs.berkeley.edu/bdas/) from AMPLab at Berkeley
