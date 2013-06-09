@@ -42,11 +42,11 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [[Tachyon Release 0.1.0]] - Dec 21, 2012
 
-## Developer Documentation (Master Branch [![Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/))
+## Developer Documentation
 
 [[Startup Tasks for New Contributors]]: For people who are interested in contributing.
 
-[[Building Tachyon Master Branch]]
+[[Building Tachyon Master Branch]] (Master Branch [![Build Status](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/badge/icon)](https://amplab.cs.berkeley.edu/jenkins/job/Tachyon-Hadoop1/))
 
 ## Support or Contact
 
