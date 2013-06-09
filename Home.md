@@ -36,11 +36,11 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 ## Release Documentation
 
-[[Tachyon Release 0.2.1|Tachyon Release 0.2]] - Apr 26, 2013
+[[Tachyon Release 0.2.1|Tachyon-Release-Notes#tachyon-021-release-april-26-2013]] - Apr 26, 2013
 
-[[Tachyon Release 0.2.0|Tachyon Release 0.2]] - Apr 10, 2013
+[[Tachyon Release 0.2.0|Tachyon-Release-Notes#tachyon-020-release-april-10-2013]] - Apr 10, 2013
 
-[[Tachyon Release 0.1.0]] - Dec 21, 2012
+[[Tachyon Release 0.1.0|Tachyon-Release-Notes#tachyon-021-release-april-26-2013]] - Dec 21, 2012
 
 ## Developer Documentation
 
