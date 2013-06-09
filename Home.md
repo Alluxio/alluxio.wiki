@@ -6,7 +6,7 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 * **Java-like File API**: Tachyon's native API is similar to JAVA file, providing InputStream, OutputStream interface, and efficient support for memory mapped I/O. Using this API would get best performance from Tachyon
 
-* **Compatibility**: Tachyon also implemented Hadoop FileSystem interface, therefore, Hadoop MapReduce and Spark can run with Tachyon without modification. However, close integration is required to fully take advantage of Tachyon and we are working towards that. End-to-end latency speedup depends on the workload and the framework, since various frameworks have different execution overhead.
+* **Compatibility**: Tachyon implements Hadoop FileSystem interface, therefore, Hadoop MapReduce and Spark can run with Tachyon without modification. However, close integration is required to fully take advantage of Tachyon and we are working towards that. End-to-end latency speedup depends on the workload and the framework, since various frameworks have different execution overhead.
 
 * **Native support for raw tables**: Table data with hundreds or more columns is common in data warehouses. Tachyon provides native support for multi-columned data. The user can choose to only put hot columns in memory.
 
