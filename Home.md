@@ -18,8 +18,6 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 ## User Documentation
 
-There is a small corpus of helpful documents on Tachyon. The [tachyon-users mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) is also very active and will be a helpful resource for beginners. We use [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to track development / issues. You can either use the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) or [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to report bugs.
-
 [[Running Tachyon Locally]]: Get Tachyon up and running on a single node for a quick spin in ~ 5 mins.
 
 [[Running Tachyon on a Cluster]]: Get Tachyon up and running on your own cluster.
@@ -50,7 +48,12 @@ There is a small corpus of helpful documents on Tachyon. The [tachyon-users mail
 
 [[Building Tachyon Master Branch]]
 
+## Support or Contact
+
+You are welcome to join our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users) to discuss questions and make suggestions. We use [JIRA](https://spark-project.atlassian.net/browse/TACHYON) to track development / issues. If you are interested in trying out Tachyon in your cluster, please contact [Haoyuan](mailto:haoyuan@cs.berkeley.edu).
+
 ## Acknowledgement
+
 Tachyon is developed in the UC Berkeley AMP Lab. The research and development is supported in part by NSF CISE Expeditions award CCF-1139158 and DARPA XData Award FA8750-12-2-0331, and gifts from Amazon Web Services, Google, SAP, Blue Goji, Cisco, Clearstory Data, Cloudera, Ericsson, Facebook, General Electric, Hortonworks, Huawei, Intel, Microsoft, NetApp, Oracle, Quanta, Samsung, Splunk, VMware and Yahoo!.
 
 ## Related Projects
