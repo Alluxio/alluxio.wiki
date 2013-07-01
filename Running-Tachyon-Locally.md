@@ -1,4 +1,9 @@
-This guide describes how to get Tachyon running locally first, and how to run Spark on Tachyon with HDFS as permanent storage.
+This guide describes:
+
+* Run Tachyon Standalone
+* Set HDFS under Tachyon
+* Run Spark on Tachyon
+* Run MapReduce on Tachyon
 
 ## Run Tachyon Standalone
 
@@ -43,15 +48,18 @@ For the first sample program, you should be able to see following results:
     2013-04-10 20:35:06,340 INFO   (BasicOperations.java:readFile) - Reading data...
     2013-04-10 20:35:06,360 INFO   (CommonUtils.java:printByteBuffer) - 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
 
+## Set HDFS under Tachyon
 
-## Run Spark on Tachyon and HDFS
-
-The prerequisite for this part is that you have [Java](http://www.java.com/en/), [Spark](http://spark-project.org/docs/latest/) (0.6 or later), and [Hadoop HDFS](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/) (version 1.0.4. You can use other Hadoop version by change pom.xml in Tachyon and recompile it.)
+The additional prerequisite for this part is [Hadoop HDFS](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/) (version 1.0.4. You can use other Hadoop version by change pom.xml in Tachyon and recompile it.)
 
     $ cd tachyon/conf
     $ cp tachyon-env.sh.template tachyon-env.sh
 
 Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP`. 
+
+## Run Spark on Tachyon and HDFS
+
+The additional prerequisite for this part is [Spark](http://spark-project.org/docs/latest/) (0.6 or later).
 
 Edit Spark `spark/conf/spark-env.sh`, add:
 
