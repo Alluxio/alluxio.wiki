@@ -2,7 +2,7 @@ This guide describes how to get Tachyon running with Hadoop MapReduce, so that o
 
 ## Prerequisites
 
-The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/). We also assume that the user is running on Tachyon 0.2.1 or later and have set up Tachyon and Hadoop in accordance to these guides [Local Mode|Running Tachyon Locally] or [Cluster Mode|Running Tachyon on a Cluster]
+The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/). We also assume that the user is running on Tachyon 0.2.1 or later and have set up Tachyon and Hadoop in accordance to these guides [[Local Mode|Running Tachyon Locally]] or [[Cluster Mode|Running Tachyon on a Cluster]]
 
 Ensure that the `core-site.xml` file in your Hadoop installation's conf directory has the following property added:
 
