@@ -13,28 +13,6 @@ Now, you can start Tachyon:
     $ ./bin/format.sh
     $ ./bin/start.sh
 
-To verify that Tachyon is running, you can visit http://tachyon.master.hostname:19999, or see the log in the folder tachyon/logs.
+To verify that Tachyon is running, you can visit http://tachyon.master.hostname:19999, or see the log in the folder tachyon/logs, or run a sample program:
 
-#Run with Spark
-
-Edit Spark `/root/spark/conf/spark-env.sh`, add:
-
-    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.1.jar
-    SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
-    export SPARK_JAVA_OPTS
-
-Edit Spark's `hdfs-site.xml`, add:
-
-    <property>
-      <name>fs.tachyon.impl</name>
-      <value>tachyon.hadoop.TachyonFileSystem</value>
-      <description></description>
-    </property>
-
-Put a file X into HDFS. Run Spark Shell:
-
-    $ ./spark-shell
-    $ val s = sc.textFile("tachyon://tachyon_master_host:19998/X")
-    $ s.count()
-
-Take a look at `MasterMachineHostName:9998`, there should be a dataset info there. The Tachyon will load `hdfs://HDFS_HOSTNAME:HDFS_PORT/X` into the system.
+    $ ./bin/run-all-tests.sh
