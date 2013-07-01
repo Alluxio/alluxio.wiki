@@ -2,8 +2,6 @@ This guide describes:
 
 * Run Tachyon Standalone
 * Set HDFS under Tachyon
-* Run Spark on Tachyon
-* Run MapReduce on Tachyon
 
 ## Run Tachyon Standalone
 
@@ -56,30 +54,3 @@ The additional prerequisite for this part is [Hadoop HDFS](http://www.michael-no
     $ cp tachyon-env.sh.template tachyon-env.sh
 
 Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP`. 
-
-## Run Spark on Tachyon and HDFS
-
-The additional prerequisite for this part is [Spark](http://spark-project.org/docs/latest/) (0.6 or later).
-
-Edit Spark `spark/conf/spark-env.sh`, add:
-
-    export SPARK_CLASSPATH+=/pathToTachyon/tachyon/target/tachyon-0.2.1-jar-with-dependencies.jar
-    SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
-    export SPARK_JAVA_OPTS
-
-Add the following into into `spark/conf/core-site.xml`
-
-    <property>
-      <name>fs.tachyon.impl</name>
-      <value>tachyon.hadoop.TachyonFileSystem</value>
-    </property>
-
-Put a file X into HDFS. Run Spark Shell:
-
-    $ ./spark-shell
-    $ val s = sc.textFile("tachyon://localhost:19998/X")
-    $ s.count()
-
-Take a look at [http://localhost:19999](http://localhost:19999), there should be a dataset info there.
-
-## [[Running Hadoop MapReduce on Tachyon|Running Hadoop MapReduce on Tachyon]]
