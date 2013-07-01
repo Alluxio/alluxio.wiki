@@ -24,7 +24,7 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [[Running Spark on Tachyon]]: Get Spark running on Tachyon
 
-[[Running MapReduce on Tachyon]]: Get MapReduce running on Tachyon
+[[Running Hadoop MapReduce on Tachyon]]: Get Hadoop MapReduce running on Tachyon
 
 [[Configuration-Settings]]: How to configure Tachyon.
 
