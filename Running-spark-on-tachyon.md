@@ -1,5 +1,4 @@
-
-The additional prerequisite for this part is [Spark](http://spark-project.org/docs/latest/) (0.6 or later).
+The additional prerequisite for this part is [Spark](http://spark-project.org/docs/latest/) (0.6 or later). We also assume that the user is running on Tachyon 0.2.1 or later and have set up Tachyon and Hadoop in accordance to these guides [[Local Mode|Running Tachyon Locally]] or [[Cluster Mode|Running Tachyon on a Cluster]].
 
 Edit Spark `spark/conf/spark-env.sh`, add:
 
