@@ -2,7 +2,7 @@ This guide describes how to get Tachyon running with Hadoop MapReduce, so that o
 
 ## Prerequisites
 
-The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/). We also assume that the user is running on Tachyon 0.2.1 or later and have set up Tachyon and Hadoop in accordance to this [guide](https://github.com/amplab/tachyon/wiki/Running-Tachyon-Locally).
+The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/). We also assume that the user is running on Tachyon 0.2.1 or later and have set up Tachyon and Hadoop in accordance to these guides [Local Mode|Running Tachyon Locally] or [Cluster Mode|Running Tachyon on a Cluster]
 
 Ensure that the `core-site.xml` file in your Hadoop installation's conf directory has the following property added:
 
@@ -53,4 +53,3 @@ We may also try the DistributedCache without having to copy the Tachyon jar by t
 
     $ cd $HADOOP_HOME
     $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount -libjars /path/to/tachyon-dev/target/tachyon-0.2.1-jar-with-dependencies.jar tachyon://localhost:19998/X tachyon://localhost:19998/X-wc
-
