@@ -22,6 +22,10 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [[Running Tachyon on a Cluster]]: Get Tachyon up and running on your own cluster.
 
+[[Running Spark on Tachyon]]: Get Spark running on Tachyon
+
+[[Running MapReduce on Tachyon]]: Get MapReduce running on Tachyon
+
 [[Configuration-Settings]]: How to configure Tachyon.
 
 [[Command-Line-Interface]]: Interact with Tachyon through command line.
