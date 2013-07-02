@@ -11,6 +11,13 @@ Ensure that the `core-site.xml` file in your Hadoop installation's conf director
       <value>tachyon.hadoop.TachyonFileSystem</value>
     </property>
 
+From 0.3.0-SNAPSHOT version, please use:
+
+    <property>
+      <name>fs.tachyon.impl</name>
+      <value>tachyon.hadoop.TFS</value>
+    </property>
+
 This will allow for your MapReduce jobs to use Tachyon for its input and output files. If you are using HDFS as the underlying store for Tachyon, it may be necessary to add this property to the `hdfs-site.xml` conf file as well.
 
 ## Distributing Tachyon Executables 
