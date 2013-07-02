@@ -30,6 +30,9 @@ The following command install all the required tools and libraries to build and 
 
     sudo apt-get install libboost-dev libboost-test-dev libboost-program-options-dev libevent-dev automake libtool flex bison pkg-config g++ libssl-dev
 
+or
+    sudo yum install automake libtool flex bison pkgconfig gcc-c++ boost-devel libevent-devel zlib-devel python-devel ruby-devel
+
 Then install the Java JDK of your choice. Type javac to see a list of available packages, pick the one you prefer and apt-get install it.
 
 Debian Lenny Users need some packages from backports
