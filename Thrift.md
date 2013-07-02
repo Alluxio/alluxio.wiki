@@ -1,4 +1,4 @@
-## [Thrift](http://thrift.apache.org/) Setup on Mac OS X
+## Setup on Mac OS X
 
 1. Grab the latest Thrift distribution (we only support 0.7.0) from http://archive.apache.org/dist/thrift/0.7.0/
 2. Install Xcode from the Mac App Store 
@@ -24,13 +24,14 @@ Now build Thrift 0.7.0:
     make
     make install
 
-## [Thrift Setup](http://thrift.apache.org/docs/install/) on Linux (Debian or Ubuntu)
+## [Thrift Setup](http://thrift.apache.org/docs/install/) on Linux
 
 The following command install all the required tools and libraries to build and install the Apache Thrift compiler on a Debian/Ubuntu Linux based system.
 
     sudo apt-get install libboost-dev libboost-test-dev libboost-program-options-dev libevent-dev automake libtool flex bison pkg-config g++ libssl-dev
 
 or
+
     sudo yum install automake libtool flex bison pkgconfig gcc-c++ boost-devel libevent-devel zlib-devel python-devel ruby-devel
 
 Then install the Java JDK of your choice. Type javac to see a list of available packages, pick the one you prefer and apt-get install it.
