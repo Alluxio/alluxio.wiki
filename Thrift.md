@@ -24,7 +24,7 @@ Now build Thrift 0.7.0:
     make
     make install
 
-## [Thrift Setup](http://thrift.apache.org/docs/install/) on Linux
+## Setup on Linux [Reference] (http://thrift.apache.org/docs/install/)
 
 The following command install all the required tools and libraries to build and install the Apache Thrift compiler on a Debian/Ubuntu Linux based system.
 
