@@ -26,7 +26,7 @@ Mac users will need to create a folder /mnt/ramdisk and set its permissions.
 
 To verify that Tachyon is running, you can visit [http://localhost:19999](http://localhost:19999), or see the log in the folder `tachyon/logs`. You can also run a sample program:
 
-    $ ./bin/run-tests.sh Basic WRITE_CACHE
+    $ ./bin/run-tests.sh Basic CACHE
 
 Or another sample program:
 
