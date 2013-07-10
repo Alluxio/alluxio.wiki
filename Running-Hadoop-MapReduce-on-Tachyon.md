@@ -54,7 +54,9 @@ Because we have a psuedo-distributed cluster, by copying the Tachyon jar into `$
     $ cd $HADOOP_HOME
     $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount tachyon://localhost:19998/X tachyon://localhost:19998/X-wc
 
-Where X is some file on Tachyon and, the results of the wordcount job is in the X-wc directory. 
+Where X is some file on Tachyon and, the results of the wordcount job is in the X-wc directory. If you have files in HDFS, the X could be /user/hduser/gutenberg.  So, the command could look like:
+
+    $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount tachyon://localhost:19998/user/hduser/gutenberg tachyon://localhost:19998/X-wc
 
 We may also try the DistributedCache without having to copy the Tachyon jar by the following command:
 
