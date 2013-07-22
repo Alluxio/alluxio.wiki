@@ -53,4 +53,4 @@ The additional prerequisite for this part is [Hadoop HDFS](http://www.michael-no
     $ cd tachyon/conf
     $ cp tachyon-env.sh.template tachyon-env.sh
 
-Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP`. 
+Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP` (or `TACHYON_UNDERFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP` after 0.3.0). 
