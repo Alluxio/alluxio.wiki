@@ -7,6 +7,7 @@ Edit Spark `spark/conf/spark-env.sh`, add:
     export SPARK_JAVA_OPTS
 
 Create a new file `spark/conf/core-site.xml` Add the following to it (for Tachyon 0.2.1 or before)
+
     <configuration>
       <property>
         <name>fs.tachyon.impl</name>
