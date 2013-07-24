@@ -7,20 +7,21 @@ Edit Spark `spark/conf/spark-env.sh`, add:
     export SPARK_JAVA_OPTS
 
 Create a new file `spark/conf/core-site.xml` Add the following to it (for Tachyon 0.2.1 or before)
-
-    <property>
-      <name>fs.tachyon.impl</name>
-      <value>tachyon.hadoop.TachyonFileSystem</value>
-    </property>
+    <configuration>
+      <property>
+        <name>fs.tachyon.impl</name>
+        <value>tachyon.hadoop.TachyonFileSystem</value>
+      </property>
+    </configuration>
 
 (for Tachyon 0.3.0-SNAPSHOT or after)
 
-<configuration>
-    <property>
-      <name>fs.tachyon.impl</name>
-      <value>tachyon.hadoop.TFS</value>
-    </property>
-</configuration>
+    <configuration>
+      <property>
+        <name>fs.tachyon.impl</name>
+        <value>tachyon.hadoop.TFS</value>
+      </property>
+    </configuration>
 
 Put a file X into HDFS. Run Spark Shell:
 
