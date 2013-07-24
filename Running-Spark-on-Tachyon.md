@@ -6,7 +6,7 @@ Edit Spark `spark/conf/spark-env.sh`, add:
     SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
-Add the following into into `spark/conf/core-site.xml` (for Tachyon 0.2.1 or before)
+Create a new file `spark/conf/core-site.xml` Add the following to it (for Tachyon 0.2.1 or before)
 
     <property>
       <name>fs.tachyon.impl</name>
@@ -15,10 +15,12 @@ Add the following into into `spark/conf/core-site.xml` (for Tachyon 0.2.1 or bef
 
 (for Tachyon 0.3.0-SNAPSHOT or after)
 
+<configuration>
     <property>
       <name>fs.tachyon.impl</name>
       <value>tachyon.hadoop.TFS</value>
     </property>
+</configuration>
 
 Put a file X into HDFS. Run Spark Shell:
 
