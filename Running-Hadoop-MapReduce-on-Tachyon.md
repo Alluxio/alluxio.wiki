@@ -56,11 +56,11 @@ Because we have a psuedo-distributed cluster, by copying the Tachyon jar into `$
 
 Where X is some file on Tachyon and, the results of the wordcount job is in the X-wc directory. 
 
-For example, you have files in HDFS directory `/user/hduser/gutenberg/`.  You can run the following:
+For example, you have text files in HDFS directory `/user/hduser/gutenberg/`.  You can run the following:
 
     $ ./bin/hadoop jar hadoop-examples-1.0.4.jar wordcount tachyon://localhost:19998/user/hduser/gutenberg /user/hduser/output
 
-Thus, the above command tell the wordcount to load the files from HDFS directory `/user/hduser/gutenberg/` to Tachyon and save the output result to HDFS `/user/hduser/output/`
+Thus, the above command tell the wordcount to load the files from HDFS directory `/user/hduser/gutenberg/` to Tachyon and then save the output result to HDFS `/user/hduser/output/`
 
 We may also try the DistributedCache without having to copy the Tachyon jar by the following command:
 
