@@ -29,5 +29,6 @@ Put a file X into HDFS. Run Spark Shell:
     $ ./spark-shell
     $ val s = sc.textFile("tachyon://localhost:19998/X")
     $ s.count()
+    $ s.saveAsTextFile("tachyon://localhost:19998/Y")
 
 Take a look at [http://localhost:19999](http://localhost:19999), there should be a dataset info there.
