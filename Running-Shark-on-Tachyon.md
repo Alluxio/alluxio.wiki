@@ -14,6 +14,7 @@ In order to use Spark on Tachyon, you need to setup `Tachyon 0.2.1` first, eithe
 Then, edit `shark-env.sh` and add
 
     export TACHYON_MASTER="TachyonMasterHost:TachyonMasterIp"
+    export TACHYON_WAREHOUSE_PATH=/sharktables
 
 ### Cache Shark table in Tachyon
 
