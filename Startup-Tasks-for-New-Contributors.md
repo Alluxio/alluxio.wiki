@@ -48,4 +48,6 @@ A list of tasks that everyone should do before contributing to Tachyon.
 * Follow the style of the existing codebase. Specifically, we use [Sun's conventions](http://www.oracle.com/technetwork/java/codeconv-138413.html), with the following changes:
  * Indent two spaces per level, not four.
  * Maximum line length of 100 characters.
+ * "i ++" instead of "i++"
+ * "i + j" instead of "i+j"
 * Make sure that your code passes the unit tests.
