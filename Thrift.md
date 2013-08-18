@@ -34,7 +34,7 @@ The following command install all the required tools and libraries to build and 
 
 or
 
-    sudo yum install automake libtool flex bison pkgconfig gcc-c++ boost-devel libevent-devel zlib-devel python-devel ruby-devel ant
+    sudo yum install automake libtool flex bison pkgconfig gcc-c++ boost-devel libevent-devel zlib-devel python-devel ruby-devel ant python-dev
 
 Then install the Java JDK of your choice. Type javac to see a list of available packages, pick the one you prefer and apt-get install it.
 
