@@ -3,7 +3,6 @@ The additional prerequisite for this part is [Spark](http://spark-project.org/do
 Edit Spark `spark/conf/spark-env.sh`, add:
 
     export SPARK_CLASSPATH=/pathToTachyon/tachyon/target/tachyon-0.2.1-jar-with-dependencies.jar
-    SPARK_JAVA_OPTS+=" -Dspark.default.parallelism=1 "
     export SPARK_JAVA_OPTS
 
 Create a new file `spark/conf/core-site.xml` Add the following to it (for Tachyon 0.2.1 or before)
