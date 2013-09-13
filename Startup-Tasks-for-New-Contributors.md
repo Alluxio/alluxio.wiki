@@ -21,11 +21,7 @@ A list of tasks that everyone should do before contributing to Tachyon.
 
     src/main/java/tachyon/MasterInfo.java
 
-    src/main/java/tachyon/Pair.java
-
     src/main/java/tachyon/UserInfo.java
-
-    src/main/java/tachyon/PrefixList.java
 
     src/main/java/tachyon/DataServerMessage.java
 
