@@ -14,7 +14,7 @@ Download the binary distribution of Tachyon 0.3.0:
 
 Then, you can format Tachyon FileSystem and start it:
 
-    $ cd tachyon
+    $ cd tachyon-0.3.0
     $ ./bin/format.sh
     $ ./bin/start-local.sh
 
