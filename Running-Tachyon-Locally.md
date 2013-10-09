@@ -7,10 +7,10 @@ This guide describes:
 
 The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/).
 
-Download the binary distribution of Tachyon 0.2.1:
+Download the binary distribution of Tachyon 0.3.0:
 
-    $ wget http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz
-    $ tar xvfz tachyon-0.2.1-bin.tar.gz
+    $ wget http://tachyon-project.org/downloads/tachyon-0.3.0-bin.tar.gz
+    $ tar xvfz tachyon-0.3.0-bin.tar.gz
 
 Then, you can format Tachyon FileSystem and start it:
 
@@ -53,4 +53,4 @@ The additional prerequisite for this part is [Hadoop HDFS](http://www.michael-no
     $ cd tachyon/conf
     $ cp tachyon-env.sh.template tachyon-env.sh
 
-Edit `tachyon-env.sh` file. Setup `TACHYON_HDFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP` (or `TACHYON_UNDERFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP` after 0.3.0). 
+Edit `tachyon-env.sh` file. Setup `TACHYON_UNDERFS_ADDRESS=hdfs://HDFS_HOSTNAME:HDFS_IP` 
