@@ -34,7 +34,7 @@ Mac OS X:
 
 To verify that Tachyon is running, you can visit [http://localhost:19999](http://localhost:19999), or see the log in the folder `tachyon/logs`. You can also run a sample program:
 
-    $ ./bin/run-tests.sh Basic WRITE_CACHE
+    $ ./bin/run-tests.sh Basic TRY_CACHE
 
 Or another sample program:
 
