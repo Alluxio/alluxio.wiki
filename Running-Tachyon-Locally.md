@@ -22,10 +22,12 @@ Note: since Tachyon needs to setup RAMfs, start-local.sh requires users to input
 Mac users will need to create a folder /Volumes/ramdisk and set its permissions.
 
 Linux:
+
     $ sudo mkdir -p /mnt/ramdisk
     $ sudo chmod a+w /mnt/ramdisk
 
 Mac OS X:
+
     $ sudo mkdir -p /Volumes/ramdisk
     $ sudo chmod a+w /Volumes/ramdisk
 
