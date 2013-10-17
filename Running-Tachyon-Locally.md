@@ -5,7 +5,7 @@ This guide describes:
 
 ## Run Tachyon Standalone
 
-The prerequisite for this part is that you have [Java](https://github.com/amplab/tachyon/wiki/Java-setup/).
+The prerequisite for this part is that you have [Java 7](https://github.com/amplab/tachyon/wiki/Java-setup/).
 
 Download the binary distribution of Tachyon 0.3.0:
 
