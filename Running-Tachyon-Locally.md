@@ -28,8 +28,8 @@ Linux:
 
 Mac OS X:
 
-    $ sudo mkdir -p /Volumes/tachyon
-    $ sudo chmod a+w /Volumes/tachyon
+    $ sudo mkdir -p /Volumes/ramdisk
+    $ sudo chmod a+w /Volumes/ramdisk
 
 
 To verify that Tachyon is running, you can visit [http://localhost:19999](http://localhost:19999), or see the log in the folder `tachyon/logs`. You can also run a sample program:
