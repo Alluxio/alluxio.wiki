@@ -1,5 +1,3 @@
-# Syncing the Underlying Filesystem
-
 Often times, there is already data in the underlying store, but when Tachyon is started, it will not have knowledge about the preexisting files.
 
 Use the tachyon shell command loadufs to sync the filesystems.
