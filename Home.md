@@ -36,12 +36,6 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [Tachyon Presentation](http://ampcamp.berkeley.edu/wp-content/uploads/2013/07/Tachyon_2013-08-30_AMPCamp2013.pdf) at AMPCamp 2013 (August, 2013)
 
-## Downloads
-
-[tachyon-0.2.1-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.1-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
-
-[tachyon-0.2.0-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
-
 ## Developer Documentation
 
 [[Startup Tasks for New Contributors]]: For people who are interested in contributing.
