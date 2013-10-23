@@ -17,8 +17,7 @@ The master configuration specifies information regarding the master node, such a
 
 Property Name                 |Default                                    |Represents
 ------------------------------|-------------------------------------------|----------
-tachyon.master.checkpoint.file|"tachyon.home"/data/tachyon_checkpoint.data|The path to the file which stores master's log checkpointing data.
-tachyon.master.log.file       |"tachyon.home"/data/tachyon_log.data       |The path to the file which stores the Master's read-ahead log since the checkpoint data.
+tachyon.master.journal.folder |"tachyon.home"/journal/                    |The folder to store master journal log
 tachyon.master.hostname       |localhost                                  |The hostname of Tachyon's master address
 tachyon.master.port           |19998                                      |The port Tachyon's master node runs on.
 tachyon.master.web.port       |19999                                      |The port Tachyon's web interface runs on.
