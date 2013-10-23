@@ -2,6 +2,8 @@ Tachyon is a fault tolerant distributed file system enabling reliable file shari
 
 On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://github.com/amplab/tachyon/wiki/Tachyon-Release-0.2). The new version is more stable and also features performance improvements. It is, however, a soft release and we are working full time towards a full hard release that contains a stable version of the features that we expect will be core to Tachyon. Stay tuned.
 
+[Releases and Downloads](https://github.com/amplab/tachyon/releases) | [User Documentation](wiki#user-documentation) | [Developer Documentation](wiki#developer-documentation) | [Acknowledgement](wiki#acknowledgement)
+
 ## Current Features
 
 * **Java-like File API**: Tachyon's native API is similar to JAVA file, providing InputStream, OutputStream interface, and efficient support for memory mapped I/O. Using this API would get best performance from Tachyon
