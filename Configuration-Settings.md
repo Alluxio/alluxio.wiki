@@ -50,7 +50,6 @@ tachyon.user.file.buffer.bytes          |1 MB   |The size of the file buffer to 
 ```bash
 # Worker size set to 512 MB 
 # Set worker folder to /Volumes/ramdist/tachyonworker
-# TACHYON_HOME is set by default
 
 export TACHYON_JAVA_OPTS="
   -Dtachyon.worker.memory.size=512MB 
