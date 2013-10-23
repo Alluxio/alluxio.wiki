@@ -42,14 +42,6 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [tachyon-0.2.0-bin.tar.gz](http://tachyon-project.org/downloads/tachyon-0.2.0-bin.tar.gz) — Tachyon 0.2.0 binary with Hadoop1/CDH3
 
-## Release Documentation
-
-[[Tachyon Release 0.2.1|Tachyon-Release-Notes#tachyon-021-release-april-26-2013]] - Apr 26, 2013
-
-[[Tachyon Release 0.2.0|Tachyon-Release-Notes#tachyon-020-release-april-10-2013]] - Apr 10, 2013
-
-[[Tachyon Release 0.1.0|Tachyon-Release-Notes#tachyon-010-release-dec-22-2012]] - Dec 21, 2012
-
 ## Developer Documentation
 
 [[Startup Tasks for New Contributors]]: For people who are interested in contributing.
