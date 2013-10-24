@@ -34,6 +34,8 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [[Command-Line-Interface]]: Interact with Tachyon through command line.
 
+[[Syncing the Underlying Filesystem]]:
+
 [Tachyon Presentation](http://ampcamp.berkeley.edu/wp-content/uploads/2013/07/Tachyon_2013-08-30_AMPCamp2013.pdf) at AMPCamp 2013 (August, 2013)
 
 ## Developer Documentation
