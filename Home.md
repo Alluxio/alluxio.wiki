@@ -34,7 +34,7 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [[Command-Line-Interface]]: Interact with Tachyon through command line.
 
-[[Tachyon Master Tolerance]]: Master tolerance using ZooKeeper.
+[[Tachyon Master Fault Tolerance]]: Master tolerance using ZooKeeper.
 
 [[Syncing the Underlying Filesystem]]: Make Tachyon understand an existing underlayer filesystem.
 
