@@ -1,7 +1,7 @@
 ## Prerequisites ##
 
 There are two prerequisites to set up a fault tolerant Tachyon
-cluster, [HDFS](Fault-Tolerant-Tachyon-Cluster#hdfs) and [ZooKeeper](Fault-Tolerant-Tachyon-Cluster#zookeeper).  Also, please see
+cluster, [ZooKeeper](Fault-Tolerant-Tachyon-Cluster#zookeeper), and a shared reliable under filesystem.  Currently [HDFS](Fault-Tolerant-Tachyon-Cluster#hdfs) and S3 can be used as under layers.  Also, please see
 [[Configuration-Settings]] for a more succinct description of all the
 configuration options Tachyon has.
 
