@@ -24,6 +24,8 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 
 [[Running Tachyon on a Cluster]]: Get Tachyon up and running on your own cluster.
 
+[[Fault Tolerant Tachyon Cluster]]: Make your cluster fault tolerant.
+
 [[Running Spark on Tachyon]]: Get Spark running on Tachyon
 
 [[Running Shark on Tachyon]]: Get Shark running on Tachyon
@@ -33,8 +35,6 @@ On April 10th, 2013, we put out a soft release of [Tachyon 0.2.0 Alpha](https://
 [[Configuration-Settings]]: How to configure Tachyon.
 
 [[Command-Line-Interface]]: Interact with Tachyon through command line.
-
-[[Tachyon Master Fault Tolerance]]: Master tolerance using ZooKeeper.
 
 [[Syncing the Underlying Filesystem]]: Make Tachyon understand an existing underlayer filesystem.
 
