@@ -1,7 +1,7 @@
 ## Prerequisites ##
 
 There are two prerequisites to set up a fault tolerant Tachyon
-cluster, [HDFS](Fault-Tolerant-Tachyon-Cluster#HDFS) and [ZooKeeper](Fault-Tolerant-Tachyon-Cluster#ZooKeeper).  Also, please see
+cluster, [HDFS](Fault-Tolerant-Tachyon-Cluster#hdfs) and [ZooKeeper](Fault-Tolerant-Tachyon-Cluster#zookeeper).  Also, please see
 [[Configuration-Settings]] for a more succinct description of all the
 configuration options Tachyon has.
 
