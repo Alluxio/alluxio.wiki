@@ -14,8 +14,8 @@ The Maven build system fetches its dependencies, compiles, runs system's unit te
 
 Once it is built, you can start the Tachyon:
 
-    $ ./bin/format.sh
-    $ ./bin/start-local.sh
+    $ ./bin/tachyon format
+    $ ./bin/tachyon-start.sh local
 
 Note: since Tachyon needs to setup RAMfs, start-local.sh will require users to input their root password for Linux based users (Mac users do not need it).
 Mac users will need to create a folder /mnt/ramdisk and set its permissions.
@@ -25,7 +25,7 @@ Mac users will need to create a folder /mnt/ramdisk and set its permissions.
 
 To verify that Tachyon is running, you can visit [http://localhost:19999](http://localhost:19999), or see the log in the folder tachyon/logs. You can also run a simple program:
 
-    $ ./bin/run-tests.sh Basic TRY_CACHE
+    $ ./bin/tachyon runTest Basic TRY_CACHE
 
 You should be able to see results similar to the following:
 
@@ -43,4 +43,4 @@ You should be able to see results similar to the following:
 
 You can also stop the system by using:
 
-    $ ./bin/stop.sh
+    $ ./bin/tachyon-stop.sh
