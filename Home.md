@@ -1,5 +1,5 @@
 * [Project Homepage](http://www.tachyonproject.org)
 * [Previous Releases](https://github.com/amplab/tachyon/tags)
-* [JIRA](tachyon.atlassian.net)
+* [JIRA](https://tachyon.atlassian.net)
 * [User Mailing List](https://groups.google.com/forum/?fromgroups#!forum/tachyon-users)
 * [Bay Area Meetup Group](http://www.meetup.com/Tachyon/)
