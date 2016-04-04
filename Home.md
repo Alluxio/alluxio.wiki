@@ -1,5 +1,5 @@
 * [Project Homepage](http://www.alluxio.org)
 * [Previous Releases](https://github.com/alluxio/alluxio/tags)
-* [JIRA](https://tachyon.atlassian.net)
+* [JIRA](https://alluxio.atlassian.net)
 * [User Mailing List](https://groups.google.com/forum/?fromgroups#!forum/alluxio-users)
 * [Bay Area Meetup Group](http://www.meetup.com/Alluxio/)
