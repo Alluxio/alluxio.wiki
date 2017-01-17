@@ -15,7 +15,7 @@ To execute a heartbeat periodically.
 |MASTER_LOST_FILES_DETECTION      |FileSystemMaster          |SleepingTimer|LostFilesDetectionHeartbeatExecutor |1000          |
 |MASTER_CHECKPOINT_SCHEDULING     |LineageMaster             |SleepingTimer|CheckpointSchedulingExecutor        |300000        |
 |MASTER_FILE_RECOMPUTATION        |LineageMaster             |SleepingTimer|CheckpointSchedulingExecutor        |300000        |
-|heartbeat-thread-test-thread-name|DummyHeartbeatTestCallable|ScheduledTimer|DummyHeartbeatExecutor             |调度 |
+|heartbeat-thread-test-thread-name|DummyHeartbeatTestCallable|ScheduledTimer|DummyHeartbeatExecutor             |sechdule |
 |WORKER_SPACE_RESERVER            |SpaceReserverTest         |SleepingTimer|SpaceReserver                       |0 |
 
 
