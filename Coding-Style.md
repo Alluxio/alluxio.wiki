@@ -8,6 +8,8 @@ Many contributor commit code from many area around the whole world and they use 
 * License header must in every file.
 # Language
 
+## document
+* Do not add prefix doller in the bash code block.
 ## java
 * package comment
 New a java class file named 'package-info.java', what you can write a package description here.
