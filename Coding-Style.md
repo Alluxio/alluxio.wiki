@@ -33,6 +33,26 @@ New a java class file named 'package-info.java', what you can write a package de
    */
   BlockInfo getBlockInfo(final long blockId) throws AlluxioException, IOException;
 ```
+
+* 'package' should be separated from previous statement.
+
+* Class should define a constructor.
+
+* Member name must match pattern '^m[A-Z][a-zA-Z0-9]*$'.
+
+* Forbidden to use keyword this when it is not necessary.
+
+* After import group must give a blank line.
+
+* Using the '.*' form of import should be avoided.
+
+* Line is longer than 100 characters.
+
+* 'if' and 'else' construct must use '{}'s.
+
+* 'if' and 'else' must followed by whitespace.
+
+* Forbidden to have extra newline.
 ## jsp
 
 ## javascript
