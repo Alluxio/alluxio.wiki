@@ -58,6 +58,23 @@ New a java class file named 'package-info.java', what you can write a package de
 * 'if' and 'else' must followed by whitespace.
 
 * Forbidden to have extra newline.
+
+* After https://alluxio.atlassian.net/browse/ALLUXIO-1819, we never use Lists.newArrayList, Maps.newHashMap, etc, preferring to use the Java 7 diamond operator.
+
+* @Test method names end with "Test"
+
+* The tests for file AbcDef go in "AbcDefTest"
+
+* Test javadoc doesn't require exceptions.
+
+* Mark classes which aren't intended for extension as final
+
+* some util/conventions in Alluxio code base, including how to write integration tests (those resources, temp dir), how to access private members and etc
+
+* Thrift types should be immediately converted to wire types for internal use
+
+* Comments start with a capital letter and end with a period: // This is a comment.
+
 ## jsp
 
 ## javascript
