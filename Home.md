@@ -5,3 +5,4 @@
 * [Bay Area Meetup Group](http://www.meetup.com/Alluxio/)
 * [Coding Style](Coding-Style)
 * [Translation Terms](Translation-Terms)
+* [Alluxio IDE](Alluxio-IDE)
