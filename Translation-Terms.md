@@ -9,4 +9,5 @@
 |tier|层||
 |journal|记录||
 |lineage|世系||
-|file persist|||
+|persist|保存||
+|store|存储||
