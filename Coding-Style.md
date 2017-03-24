@@ -11,7 +11,7 @@ mvn checkstyle:checkstyle
 * Max character per-line is 100.
 * Indent is 2.
 * License header must in every file.
-* If you want to avoid accidental subclass extension, mark a class `final`.
+
 
 # Language
 
@@ -22,6 +22,8 @@ mvn checkstyle:checkstyle
 * Use double quotes in path in shell scripts to avoid spaces in path.
 
 ## java
+* If you want to avoid accidental subclass extension, mark a class `final`.
+
 * package comment
 New a java class file named 'package-info.java', what you can write a package description here.
 * class comment
@@ -90,6 +92,4 @@ New a java class file named 'package-info.java', what you can write a package de
 
 ## proto
 
-## thrift
-
-## shell 
+## thrift 
