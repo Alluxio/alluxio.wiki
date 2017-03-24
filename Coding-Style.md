@@ -11,10 +11,15 @@ mvn checkstyle:checkstyle
 * Max character per-line is 100.
 * Indent is 2.
 * License header must in every file.
+* If you want to avoid accidental subclass extension, mark a class `final`.
+
 # Language
 
 ## document
-* Do not add prefix doller in the bash code block.
+
+
+## shell script
+* Use double quotes in path in shell scripts to avoid spaces in path.
 
 ## java
 * package comment
