@@ -32,6 +32,14 @@ New a java class file named 'package-info.java', what you can write a package de
  * What type of netty channel to use. {@link #NIO} and {@link #EPOLL} are supported currently.
  */
 ```
+
+* Constructor comment
+```java
+/**
+ * Creates a new instance of {@link XXX}.
+ */
+```
+
 * Function comment
 
 ```java
