@@ -3,6 +3,6 @@
 * [JIRA](https://alluxio.atlassian.net)
 * [User Mailing List](https://groups.google.com/forum/?fromgroups#!forum/alluxio-users)
 * [Bay Area Meetup Group](http://www.meetup.com/Alluxio/)
-* [Coding Style](Coding-Style)
+* [Source Layout Rules](Coding-Style)
 * [Translation Terms](Translation-Terms)
 * [Alluxio IDE](Alluxio-IDE)
