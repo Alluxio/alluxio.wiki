@@ -1,13 +1,13 @@
 # Why?
 
-Many contributor commit code from many area around the whole world and they use all kind of OS. So we need a consistent coding style.
+Many contributor commit code from many area around the whole world and they use all kind of OS. So we need a consistent source layout rules.
 
 You can use checkstyle to check you code style before you commit your code.
 ```shell
 mvn checkstyle:checkstyle
 ```
 
-# Common Code Style
+# Common source layout rules
 * Max character per-line is 100.
 * Indent is 2.
 * License header must in every file.
