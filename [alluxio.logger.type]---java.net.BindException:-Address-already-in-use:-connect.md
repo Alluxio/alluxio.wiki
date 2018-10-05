@@ -1,3 +1,4 @@
+```
 2016-04-01 14:49:32,429 ERROR [alluxio.logger.type] - java.net.BindException: Address already in use: connect
 alluxio.org.apache.thrift.transport.TTransportException: java.net.BindException: Address already in use: connect
 	at alluxio.org.apache.thrift.transport.TSocket.open(TSocket.java:226)
@@ -53,3 +54,4 @@ java.io.IOException: Failed to connect to the worker
 	at org.apache.avro.file.DataFileStream.<init>(DataFileStream.java:84)
 	at alluxio.Test.testRead(Test.java:45)
 	at alluxio.Test.main(Test.java:33)
+```
