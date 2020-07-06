@@ -1,5 +1,5 @@
 Updated 07/01/2020
-## Project Management Committee members
+## Project Management Committee Members
 
 | #   |      Name      |  Github Profile | Affiliation |
 |----------|:-------------:|------:|-----------------------------:|
@@ -23,7 +23,7 @@ Updated 07/01/2020
 | 18 | Jie Huang |   [GraceH](https://github.com/GraceH)  | Paypal Inc. |
 | 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
 
-## Committers
+## Top Contributors
 
 |      Name      |  Github Profile |
 |:-------------:|------:|
