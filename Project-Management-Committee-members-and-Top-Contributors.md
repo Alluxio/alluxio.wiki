@@ -1,26 +1,27 @@
 Updated 07/01/2020
-## Project Management Consultant
-| #   |      Name      |  Github Profile | Info |
+## Project Management Committee members
+
+| #   |      Name      |  Github Profile | Affiliation |
 |----------|:-------------:|------:|-----------------------------:|
-| 1 |  Calvin Jia | [calvinjia](https://github.com/calvinjia) | Alluxio Founding Engineer |
-| 2 |    Bin Fan   |   [apc999](https://github.com/apc999) | Alluxio Founding Engineer, VP Open Source|
-| 3 | Andrew Audiber |    [aaudiber](https://github.com/aaudiber) | Software Engineer at Alluxio |
-| 4 | Haoyuan Li |    [haoyuan](https://github.com/haoyuan) | Founder and CEO of Alluxio |
-| 5 | Gene Pang |    [gpang](https://github.com/gpang) | Software Engineer at Alluxio |
-| 6 | Jiri Simsa |    [jsimsa](https://github.com/jsimsa) | Software Engineer at Alluxio (2015-2017) |
-| 7 | Pei Sun |    [peisun1115](https://github.com/peisun1115) | Software Engineer at Alluxio (2016-2017) |
-| 8 | Yupeng Fu |    [yupeng9](https://github.com/yupeng9) | Founding Member of Engineering (2015-2018) | 
-| 9 | Cheng Chang |    [cheng-chang](https://github.com/cheng-chang) | Alluxio PMC |
-| 10 | Adit Madan |   [madanadit](https://github.com/madanadit)  | Software Engineer at Alluxio |
-| 11 | Shimingfei |   [shimingfei](https://github.com/shimingfei)  | Alluxio PMC |
-| 12 | Baolong mao |   [maobaolong](https://github.com/maobaolong)  | Alluxio PMC |
-| 13 | Rong Gu |   [RongGu](https://github.com/RongGu)  | Alluxio PMC |
-| 14 | Saverio Veltri |   [saveveltri](https://github.com/saveveltri)  | Alluxio PMC |
-| 15 | Li Luo |   [luoli523](https://github.com/luoli523)  | Alluxio PMC |
-| 16 | Chen Tian |   [chen-tian](https://github.com/chen-tian)  | Alluxio PMC |
-| 17 | Andrea Reale |   [andreareale](https://github.com/andreareale)  | Alluxio PMC |
-| 18 | Jie Huang |   [GraceH](https://github.com/GraceH)  | Alluxio PMC |
-| 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | Alluxio PMC |
+| 1 |  Calvin Jia | [calvinjia](https://github.com/calvinjia) | Alluxio |
+| 2 |    Bin Fan   |   [apc999](https://github.com/apc999) | Alluxio |
+| 3 | Andrew Audiber |    [aaudiber](https://github.com/aaudiber) | Google |
+| 4 | Haoyuan Li |    [haoyuan](https://github.com/haoyuan) | Alluxio |
+| 5 | Gene Pang |    [gpang](https://github.com/gpang) | Alluxio |
+| 6 | Jiri Simsa |    [jsimsa](https://github.com/jsimsa) | Google |
+| 7 | Pei Sun |    [peisun1115](https://github.com/peisun1115) | Google |
+| 8 | Yupeng Fu |    [yupeng9](https://github.com/yupeng9) | Uber | 
+| 9 | Cheng Chang |    [cheng-chang](https://github.com/cheng-chang) | Facebook |
+| 10 | Adit Madan |   [madanadit](https://github.com/madanadit)  | Alluxio |
+| 11 | Shimingfei |   [shimingfei](https://github.com/shimingfei)  | Alibaba Inc. |
+| 12 | Baolong Mao |   [maobaolong](https://github.com/maobaolong)  | Alibaba Inc. |
+| 13 | Rong Gu |   [RongGu](https://github.com/RongGu)  | Nanjing University |
+| 14 | Saverio Veltri |   [saveveltri](https://github.com/saveveltri)  | RadicalBit |
+| 15 | Li Luo |   [luoli523](https://github.com/luoli523)  | Shopee |
+| 16 | Chen Tian |   [chen-tian](https://github.com/chen-tian)  | Huawei |
+| 17 | Andrea Reale |   [andreareale](https://github.com/andreareale)  | IBM |
+| 18 | Jie Huang |   [GraceH](https://github.com/GraceH)  | Paypal Inc. |
+| 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
 
 ## Committers
 
