@@ -22,6 +22,7 @@ Updated 07/01/2020
 | 17 | Andrea Reale |   [andreareale](https://github.com/andreareale)  | IBM |
 | 18 | Jie Huang |   [GraceH](https://github.com/GraceH)  | Paypal Inc. |
 | 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
+| 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Cloud |
 
 ## Top Contributors
 
