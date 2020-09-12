@@ -14,7 +14,7 @@ Updated 07/01/2020
 | 9 | Cheng Chang |    [cheng-chang](https://github.com/cheng-chang) | Facebook |
 | 10 | Adit Madan |   [madanadit](https://github.com/madanadit)  | Alluxio |
 | 11 | Shimingfei |   [shimingfei](https://github.com/shimingfei)  | Alibaba Inc. |
-| 12 | Baolong Mao |   [maobaolong](https://github.com/maobaolong)  | Alibaba Inc. |
+| 12 | Baolong Mao |   [maobaolong](https://github.com/maobaolong)  | Tencent Inc. |
 | 13 | Rong Gu |   [RongGu](https://github.com/RongGu)  | Nanjing University |
 | 14 | Saverio Veltri |   [saveveltri](https://github.com/saveveltri)  | RadicalBit |
 | 15 | Li Luo |   [luoli523](https://github.com/luoli523)  | Shopee |
@@ -22,7 +22,7 @@ Updated 07/01/2020
 | 17 | Andrea Reale |   [andreareale](https://github.com/andreareale)  | IBM |
 | 18 | Jie Huang |   [GraceH](https://github.com/GraceH)  | Paypal Inc. |
 | 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
-| 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Cloud |
+| 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Inc. |
 
 ## Top Contributors
 
