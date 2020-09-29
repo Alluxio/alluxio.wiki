@@ -1,13 +1,13 @@
-Updated 07/01/2020
+Updated 09/28/2020
 
-## Who is the owner of Alluxio Open Source Community?
+## Who is the owner of the Alluxio Open Source Community?
 Alluxio Open Source Foundation
-## Who oversees the management and operation of Alluxio Open Source Community?
+## Who oversees the management and operation of the Alluxio Open Source Community?
 Alluxio Project Management Committee (PMC)
 ##  Why do we need PMC?
-* Provide security and acknowledgement to major stakeholders of this project
+* Provide security and acknowledgment to major stakeholders of this project
 * Provide a venue to discuss and the grand rules to resolve conflict from different parties
-* Provide an explicitly growth path for external members who want to participate and involve deeper
+* Provide an explicit growth path for external members who want to participate and involve deeper
 * An approach to empower people who contribute significantly to Alluxio
 ## What do PMC Members do? 
 * Manage & develop Alluxio open source project
@@ -23,26 +23,26 @@ Alluxio Project Management Committee (PMC)
 * Enforce the rules and procedures of the PMC
 * PMC Chairs are PMC Members as well
 ### PMC Maintainer
-* A role that is not life time and only bound to people who are still actively contributing to Alluxio
+* A role that is not lifetime and only bound to people who are still actively contributing to Alluxio
 * Can vote for features 
 * Can vote for and merge PRs
 * Can nominate and vote for new PMC members
 * PMC Maintainer is a PMC Member as well
 ### PMC Member
-* Life-time title bound to a person who may or may not be contributing to Alluxio
+* Lifetime title bound to a person who may or may not be contributing to Alluxio
 * Can vote for PRs
 * Can vote for new PMC members
 ### Community Manager: Jasmine Wang
-* Responsible for the day-to-day operations of the project; none-technical responsibilities
+* Responsible for the day-to-day operations of the project; non-technical responsibilities
 * Facilitating communications amongst all the contributors; helping new contributors; growing the community; establish and update community operational infrastructure; etc. 
 ## How can I become a PMC Member? 
-### From contributor to PMC Member:
+### From a contributor to PMC Member:
 * At least 1 Major feature or 2 sizeable features
-* At least 5 minor bug or doc fix
+* At least 5 minor bugs or doc fix
 * At least 1 public presentation or blog
 * Nominated by a PMC maintainer
 ### From PMC member to PMC maintainer:
-* Actively contributing to Alluxio in past 12 months
+* Actively contributing to Alluxio in the past 12 months
 * At least 3 major features
 * At least 15 minor bug fixes
 * Nominated by a PMC maintainer
