@@ -19,10 +19,10 @@ Alluxio Project Management Committee (PMC)
 
 ## What is the structure of Alluxio PMC?
 
-### [BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life): Haoyuan Li 
+### [BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life): [Haoyuan Li](mailto:haoyuan@alluxio.com)
 * Approves philosophies, system design, policies all need to, has final say over all project-related decisions.
 
-### PMC Co-chairs: [Bin Fan](apc999) / [Calvin Jia](https://github.com/calvinjia)
+### PMC Co-chairs: [Bin Fan](mailto:binfan@alluxio.com) / [Calvin Jia](mailto:calvin@alluxio.com)
 * Grow community, set community strategy
 * Preside over and sets the agenda for PMC meetings 
 * Moderate meetings to make sure progress is made
@@ -41,7 +41,7 @@ Alluxio Project Management Committee (PMC)
 * Can vote for PRs
 * Can vote for new PMC members
 
-### Community Manager: Jasmine Wang
+### Community Manager: [Jasmine Wang](mailto:jasmine@alluxio.com)
 * Responsible for the day-to-day operations of the project; non-technical responsibilities
 * Facilitating communications amongst all the contributors; helping new contributors; growing the community; establish and update community operational infrastructure; etc.
 
