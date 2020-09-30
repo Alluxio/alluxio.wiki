@@ -9,8 +9,8 @@ Alluxio Project Management Committee (PMC)
 ##  Why do we need PMC?
 * Provide security and acknowledgment to major stakeholders of this project
 * Provide a venue to discuss and the grand rules to resolve conflict from different parties
-* Provide an explicit growth path for external members who want to participate and involve deeper
-* An approach to empower people who contribute significantly to Alluxio
+* Provide an explicit growth path for community members who want to participate and involve deeper
+* An approach to empower community users who contribute significantly to Alluxio
 
 ## What do PMC Members do? 
 * Manage & develop Alluxio open source project
