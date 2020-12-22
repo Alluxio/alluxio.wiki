@@ -102,6 +102,7 @@ Alluxio Project Management Committee (PMC)
 | 18 | Jie Huang |   [GraceH](https://github.com/GraceH)  | Paypal Inc. |
 | 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
 | 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Inc. |
+| 21 | Ce Zhang |   [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | China Unicom |
 
 ## Top Contributors
 
