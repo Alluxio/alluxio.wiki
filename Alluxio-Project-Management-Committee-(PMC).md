@@ -103,12 +103,12 @@ Alluxio Project Management Committee (PMC)
 | 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
 | 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Inc. |
 | 21 | Ce Zhang |   [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | China Unicom |
+| 22 | Bin Feng | [bf8086](https://github.com/bf8086) | Alluxio |
 
 ## Top Contributors
 
 |      Name      |  Github Profile |
 |:-------------:|------:|
-| Bin Feng | [bf8086](https://github.com/bf8086) |
 | Chaomin Lin  | [ifcharming](https://github.com/ifcharming) |
 | Zac Blanco | [ZacBlanco](https://github.com/ZacBlanco) |
 |  Du Li   | [Du-Li](https://github.com/Du-Li) |
