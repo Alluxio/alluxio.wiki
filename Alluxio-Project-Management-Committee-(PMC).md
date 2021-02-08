@@ -104,13 +104,13 @@ Alluxio Project Management Committee (PMC)
 | 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Inc. |
 | 21 | Ce Zhang |   [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | China Unicom |
 | 22 | Bin Feng | [bf8086](https://github.com/bf8086) | Alluxio |
+| 23 | Zac Blanco | [ZacBlanco](https://github.com/ZacBlanco) | UCSD |
 
 ## Top Contributors
 
 |      Name      |  Github Profile |
 |:-------------:|------:|
-| Chaomin Lin  | [ifcharming](https://github.com/ifcharming) |
-| Zac Blanco | [ZacBlanco](https://github.com/ZacBlanco) |
+| Chaomin Yu  | [ifcharming](https://github.com/ifcharming) |
 |  Du Li   | [Du-Li](https://github.com/Du-Li) |
 | Jan Hentschel | [HorizonNet](https://github.com/HorizonNet) |
 | Lu Qiu | [LuQQiu](https://github.com/LuQQiu) |
