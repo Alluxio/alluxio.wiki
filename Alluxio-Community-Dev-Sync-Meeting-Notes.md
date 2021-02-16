@@ -1,3 +1,6 @@
+## Feb 15 2021 SIG: FUSE & Alluxio
+- discussed Alluxio JNI test results (via VDBench) - [raw results](https://drive.google.com/file/d/1iSyFZABSt8E54a8QXawPzPl2n-Z663lS/view?usp=sharing)
+
 ## Feb 09 2021 SIG: Presto & Alluxio
 - @hycsam discussed their use case in Robinhood and test embedded journal with 2.4.1-2
 
