@@ -1,12 +1,12 @@
 ## Feb 22 2021 SIG: FUSE & Alluxio
 - @LuQQiu updated the latest effort to implement combined FUSE and Worker
 - @maobaolong presented the latest effort to make JNI-FUSE an independent module [pull/12883](https://github.com/Alluxio/alluxio/pull/12883)
-- discussed Alluxio JNI test results (via VDBench) - [raw results](https://drive.google.com/file/d/1oEBt7ebGce2q8kAL9NK97Vu8JjuM8D4f/view?usp=sharing)
+- Stephen Pu discussed Alluxio JNI test results (via VDBench) - [raw results](https://drive.google.com/file/d/1oEBt7ebGce2q8kAL9NK97Vu8JjuM8D4f/view?usp=sharing)
     - @apc999 will resolve the confusing message on master logs
     - @LuQQiu will follow up embedded journal issue
 
 ## Feb 15 2021 SIG: FUSE & Alluxio
-- discussed Alluxio JNI test results (via VDBench) - [raw results](https://drive.google.com/file/d/1iSyFZABSt8E54a8QXawPzPl2n-Z663lS/view?usp=sharing)
+- Stephen Pu discussed Alluxio JNI test results (via VDBench) - [raw results](https://drive.google.com/file/d/1iSyFZABSt8E54a8QXawPzPl2n-Z663lS/view?usp=sharing)
 
 ## Feb 09 2021 SIG: Presto & Alluxio
 - @hycsam discussed their use case in Robinhood and test embedded journal with 2.4.1-2
