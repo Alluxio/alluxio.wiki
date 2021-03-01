@@ -1,3 +1,8 @@
+## Feb 23 2021 SIG: Presto & Alluxio
+- Robinhood team discussed embedded journal, raised code-read performance issue. Alluxio team will investigate
+- distributedLoadTable CLI to load table: phase1 merged contributed by @JySongWithZhangCe
+- dispatch conf file on mount by @maobaolong: blocked by review
+
 ## Feb 22 2021 SIG: FUSE & Alluxio
 - @LuQQiu updated the latest effort to implement combined FUSE and Worker
 - @maobaolong presented the latest effort to make JNI-FUSE an independent module [pull/12883](https://github.com/Alluxio/alluxio/pull/12883)
