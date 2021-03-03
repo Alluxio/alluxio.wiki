@@ -1,3 +1,7 @@
+## Mar 02 2021 SIG: FUSE & Alluxio
+- Stephen Pu and @LuQQiu/@apc999 discussed tests plan for Alluxio JNI test results (via VDBench)
+- aim to have improved read path ready to test by next week 
+
 ## Feb 23 2021 SIG: Presto & Alluxio
 - Robinhood team discussed embedded journal, raised code-read performance issue. Alluxio team will investigate
 - distributedLoadTable CLI to load table: phase1 merged contributed by @JySongWithZhangCe
