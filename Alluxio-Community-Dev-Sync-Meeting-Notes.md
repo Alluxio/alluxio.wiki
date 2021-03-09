@@ -1,4 +1,4 @@
-## Mar 09 2021 SIG: FUSE & Alluxio
+## Mar 08 2021 SIG: FUSE & Alluxio
 - @maobaolong reported JNI-fuse@2.4.1-3 was verified using hcfs; also proposed a UGI module for FUSE to get user/group info.
 - @apcc999 presented the latest progress of FUSE on Worker: read path (complete), write path (WIP)
 - @apc999: 2.5.0-1 release in plan with a lot of fuse enhancement in a week or two
