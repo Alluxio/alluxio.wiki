@@ -1,3 +1,13 @@
+Alluxio core team is currently maintaining regular meetings with community users and developers in two special interest groups
+1. Running AI workloads on Alluxio: subscribe [public calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MmZmbTE1dGhlOWc2ZzlvdjRzNGEwOWRzMGZfMjAyMTAzMDlUMDEzMDAwWiBhbGx1eGlvLmNvbV9nOWVjOGFnazI3YmFxdTJudTY5MmZ0MW0zc0Bn&tmsrc=alluxio.com_g9ec8agk27baqu2nu692ft1m3s%40group.calendar.google.com&scp=ALL)
+1. Running Presto workloads on Alluxio: subscribe [public calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MW9zcWluMW5jdG90bDJ1cjJwOGh0dHRxNzFfMjAyMTAzMTBUMDEzMDAwWiBhbGx1eGlvLmNvbV9nOWVjOGFnazI3YmFxdTJudTY5MmZ0MW0zc0Bn&tmsrc=alluxio.com_g9ec8agk27baqu2nu692ft1m3s%40group.calendar.google.com&scp=ALL)
+
+In these meetings, users often report their issues and developers also update their progress in feature development and issue fix.
+See meeting notes below
+
+## Mar 09 2021 SIG: Presto & Alluxio
+- Robinhood team reported embedded journal (2.4.1-2) works, raising a question on 30MB size limit of `alluxio.master.embedded.journal.entry.size.max`
+
 ## Mar 08 2021 SIG: FUSE & Alluxio
 - @maobaolong reported JNI-fuse@2.4.1-3 was verified using hcfs; also proposed a UGI module for FUSE to get user/group info.
 - @apcc999 presented the latest progress of FUSE on Worker: read path (complete), write path (WIP)
