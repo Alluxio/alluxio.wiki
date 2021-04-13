@@ -5,6 +5,13 @@ Alluxio core team is currently maintaining regular meetings with community users
 In these meetings, users often report their issues and developers also update their progress in feature development and issue fix.
 See meeting notes below
 
+## April 5 2021 SIG: AI & Alluxio
+- Alluxio team (Bin/Lu): Keep optimizing FUSE on Worker
+    - TODO(Bin/Lu): enable FUSE on worker on docker
+    - TODO(Bin): release v2.5.0-2
+- MSFT Bing: issue created: https://github.com/Alluxio/alluxio/issues/13166
+- Tencent: Ceph FS as UFS (https://github.com/ceph/cephfs-hadoop)
+
 ## Mar 15 2021 SIG: AI & Alluxio
 - Tencent reported "FUSE Boundary [issue/13050](https://github.com/Alluxio/alluxio/issues/13050)": resolved by https://github.com/Alluxio/alluxio/pull/13064 and https://github.com/Alluxio/alluxio/pull/13085
 - MSFT Bing: will contribute back Support flush, close
