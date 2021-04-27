@@ -5,12 +5,50 @@ Alluxio core team is currently maintaining regular meetings with community users
 In these meetings, users often report their issues and developers also update their progress in feature development and issue fix.
 See meeting notes below
 
+
+## April 26 2021 SIG: AI & Alluxio
+- DONE(@LuQQiu/@apc999): Fix issues
+   - lock leak for Fuse on Worker https://github.com/Alluxio/alluxio/pull/13282
+   - enable touch https://github.com/Alluxio/alluxio/pull/13256
+   - caching for gid/uid <-> group/username https://github.com/Alluxio/alluxio/pull/13268
+- TODO(@LuQQiu/@apc999): Alluxio-Fuse basics presentation https://go.alluxio.io/community-alluxio-day-2021
+- TODO(@LuQQiu/@apc999): Reference architecture of running ML workloads on alluxio
+- TODO(@LuQQiu/@apc999): GRPC optimization on remote cache hit
+- TODO(@apc999): reported by Binyang: https://github.com/Alluxio/alluxio/issues/13166: Bin will take a look after 2.5.0-2 release;
+- TODO(@maobaolong): will fix shaded modules
+- discussion: client write on worker failures
+
+## April 19 2021 SIG: AI & Alluxio
+- DONE: FUSE on worker more docs
+- DONE: release v2.5.0-2 by Thursday
+- Binyang: https://github.com/Alluxio/alluxio/issues/13166: Bin will take a look after 2.5.0-2 release; 
+- Check with Qianxi: adding retry on worker for writes
+- Chao: onboard 77TB new data set, 17K files, 64MB blocks -> v2.5.0-2; benchmarking 2.5.0-2
+- DONE(@maobaolong): JNIFuse touch https://github.com/Alluxio/alluxio/pull/13218/
+- DONE(@maobaolong): CephFS-Hadoop as UFS
+- DONE(@maobaolong): support overwrite (special case)
+- Discussion: Ratis based HA, added to Channel, job service
+
+## April 12 2021 SIG: AI & Alluxio
+- Alluxio team: Optimizing FUSE on Worker
+    - DONE(Bin): enable FUSE on worker on docker https://github.com/Alluxio/alluxio/pull/13204
+    - DONE(Lu): FUSE on worker w. more metrics https://github.com/Alluxio/alluxio/pull/13204
+    - TODO(Bin/Lu): FUSE on worker more docs
+    - TODO(Bin): release v2.5.0-2 by Thursday
+- MSFT team:
+    - Binyang: https://github.com/Alluxio/alluxio/issues/13166: - Bin will take a look after 2.5.0-2 release; 
+    - Binyang: adding retry on worker for writes
+    - Chao: a new oppo: 77TB new data set, 17K files, 64MB blocks -> v2.5.0-2
+- Tencent team:
+    - Baolong is working on a issue: JNIFuse touch https://github.com/Alluxio/alluxio/pull/13218/
+    - Baolong plans to add CephFS as UFS"
+
 ## April 5 2021 SIG: AI & Alluxio
-- Alluxio team (Bin/Lu): Keep optimizing FUSE on Worker
-    - TODO(Bin/Lu): enable FUSE on worker on docker
-    - TODO(Bin): release v2.5.0-2
-- MSFT Bing: issue created: https://github.com/Alluxio/alluxio/issues/13166
-- Tencent: Ceph FS as UFS (https://github.com/ceph/cephfs-hadoop)
+- Alluxio team (@apc999/@LuQQiu): Keep optimizing FUSE on Worker
+    - TODO(@apc999/@LuQQiu): enable FUSE on worker on docker
+    - TODO(@apc999): release v2.5.0-2
+- MSFT Bing: a new issue created: https://github.com/Alluxio/alluxio/issues/13166
+- Tencent: making Ceph FS as UFS
 
 ## Mar 15 2021 SIG: AI & Alluxio
 - Tencent reported "FUSE Boundary [issue/13050](https://github.com/Alluxio/alluxio/issues/13050)": resolved by https://github.com/Alluxio/alluxio/pull/13064 and https://github.com/Alluxio/alluxio/pull/13085
