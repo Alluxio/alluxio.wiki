@@ -1,10 +1,11 @@
 Alluxio core team is currently maintaining regular meetings with community users and developers in two special interest groups
-1. Weekly dev sync on "Running AI workloads on Alluxio": subscribe [public calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MmZmbTE1dGhlOWc2ZzlvdjRzNGEwOWRzMGZfMjAyMTAzMDlUMDEzMDAwWiBhbGx1eGlvLmNvbV9nOWVjOGFnazI3YmFxdTJudTY5MmZ0MW0zc0Bn&tmsrc=alluxio.com_g9ec8agk27baqu2nu692ft1m3s%40group.calendar.google.com&scp=ALL) for meeting details
-1. Dev sync every other week on "Running Presto workloads on Alluxio": subscribe [public calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MW9zcWluMW5jdG90bDJ1cjJwOGh0dHRxNzFfMjAyMTAzMTBUMDEzMDAwWiBhbGx1eGlvLmNvbV9nOWVjOGFnazI3YmFxdTJudTY5MmZ0MW0zc0Bn&tmsrc=alluxio.com_g9ec8agk27baqu2nu692ft1m3s%40group.calendar.google.com&scp=ALL) for meeting details
+1. Dev sync on "Running AI workloads on Alluxio" every week; and
+1. Dev sync on "Running Presto workloads on Alluxio" every other week
 
 In these meetings, users often report their issues and developers also update their progress in feature development and issue fix.
-See meeting notes below
+See meeting notes below.
 
+Subscribe our [public calendar](https://calendar.google.com/calendar/embed?src=alluxio.com_g9ec8agk27baqu2nu692ft1m3s%40group.calendar.google.com&ctz=America%2FLos_Angeles) to join us.
 
 ## April 26 2021 SIG: AI & Alluxio
 - DONE(@LuQQiu/@apc999): Fix issues
