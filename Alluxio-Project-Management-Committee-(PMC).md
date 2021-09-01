@@ -47,14 +47,26 @@ Alluxio Project Management Committee (PMC)
 
 ## How can I become a PMC Member?
 
-### From a contributor to PMC Member
+### Step1: Become an Alluxio contributor
+
+* Any contribution
+
+### Step2: From a contributor to a committer
+
+* At least 10 merged PRs and 1000+ lines of code
+* Present and advocate Alluxio open source community in the public channel (e.g., presentation in meetups, personal blogs, etc)
+* Help review code and help other community users in channels like Slack, Github, DingTalk, Wechat and etc.
+* Nominated by a PMC maintainer
+
+### Step3: From a committer to a PMC Member:
 
 * At least 1 Major feature or 2 sizeable features
 * At least 5 minor bugs or doc fix
-* At least 1 public presentation or blog
+* At least 2 public presentations and 2 blogs in any language
+* Serve Community duties
 * Nominated by a PMC maintainer
 
-### From PMC member to PMC maintainer
+### Step4: From PMC member to PMC maintainer
 
 * Actively contributing to Alluxio in the past 12 months
 * At least 3 major features
@@ -133,58 +145,5 @@ Alluxio Project Management Committee (PMC)
 | Shouwei Chen | [Shouwei Chen](https://github.com/HelloHorizon) |
 
 
-
-## Top Contributors
-
-|      Name      |  Github Profile |
-|:-------------:|------:|
-| Chaomin Yu  | [ifcharming](https://github.com/ifcharming) |
-|  Du Li   | [Du-Li](https://github.com/Du-Li) |
-| Jan Hentschel | [HorizonNet](https://github.com/HorizonNet) |
-| Lu Qiu | [LuQQiu](https://github.com/LuQQiu) |
-| David Zhu | [yuzhu](https://github.com/yuzhu) |
-| Gokturk Gezer | [ggeze](https://github.com/ggeze) |
-| William Zapata | [WilliamZapata](https://github.com/WilliamZapata) |
-| Jiacheng Liu | [Jiacheng Liu](https://github.com/jiacheliu3) |
-| Rico Chiu | [Rico Chiu](https://github.com/Xenorith) |
-| Bradley Yoo | [Bradley Yoo](https://github.com/bradyoo) |
-| Nakkul Sreenivas | [Nakkul Sreenivas](https://github.com/ns1123) |
-| Jason Tieu | [Jason Tieu](https://github.com/tieujason330) |
-| Shouwei Chen | [Shouwei Chen](https://github.com/HelloHorizon) |
-| Michael Pedersen | [Michael Pedersen](https://github.com/pedersen) |
-| Ce Zhang | [Zhang Ce](https://github.com/JySongWithZhangCe) |
-| Yang Che | [cheyang](https://github.com/cheyang) |
-| riversand9 | [riversand9](https://github.com/riversand9) |
-| gjhkael | [gjhkael](https://github.com/gjhkael) |
-| saltylin | [saltylin](https://github.com/saltylin) |
-| dcapwell | [dcapwell](https://github.com/dcapwell) |
-| hsaputra | [hsaputra](https://github.com/hsaputra) |
-| manugoyal | [manugoyal](https://github.com/manugoyal)| 
-| Lichongjie | [Lichongjie](https://github.com/Lichongjie)| 
-| carsonwang | [carsonwang](https://github.com/carsonwang)| 
-| miasantreble | [miasantreble](https://github.com/miasantreble)| 
-| dongche | [dongche](https://github.com/dongche)| 
-| pfxuan | [pfxuan](https://github.com/pfxuan)| 
-| caadecarvalho | [caadecarvalho](https://github.com/caadecarvalho)| 
-| rvesse | [rvesse](https://github.com/rvesse)| 
-| xhad1234 | [xhad1234](https://github.com/xhad1234)| 
-| TeddyBear1314 | [TeddyBear1314](https://github.com/TeddyBear1314)| 
-| chenminzoe | [chenminzoe](https://github.com/chenminzoe)| 
-| summerDG | [summerDG](https://github.com/summerDG)| 
-| waltonryan | [waltonryan](https://github.com/waltonryan)| 
-| rootfs | [rootfs](https://github.com/rootfs)| 
-| ParanoiaW | [ParanoiaW](https://github.com/ParanoiaW)| 
-| siyangy | [siyangy](https://github.com/siyangy)| 
-| fanshiqing | [fanshiqing](https://github.com/fanshiqing)| 
-| Yours-shupeng | [Yours-shupeng](https://github.com/Yours-shupeng)| 
-| minihippo | [minihippo](https://github.com/minihippo)| 
-| biaos | [biaos](https://github.com/biaos)| 
-| Popeye13 | [Popeye13](https://github.com/Popeye13)| 
-| shizihao123 | [shizihao123](https://github.com/shizihao123)| 
-| yindaren | [yindaren](https://github.com/yindaren)| 
-| whatbeg | [whatbeg](https://github.com/whatbeg)| 
-| shuhuai007 | [shuhuai007](https://github.com/shuhuai007)| 
-| ooq | [ooq](https://github.com/ooq)| 
-| swatDong | [swatDong](https://github.com/swatDong)| 
  
 
