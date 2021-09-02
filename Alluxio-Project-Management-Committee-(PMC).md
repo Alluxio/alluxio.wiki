@@ -49,7 +49,12 @@ Alluxio Project Management Committee (PMC)
 
 ### Step1: Become an Alluxio contributor
 
-* Any contribution
+* Any contribution to the Alluxio Open Source project and Alluxio Open Source community
+* Code contributions include PullRequest, Git issue, etc.
+* Community contributions include helping other users with their questions, leading technical group discussions or special interest group weekly syncs, Beta test Alluxio feature release, etc. 
+* Content contributions include blog, tutorial, workshop, demo, etc. 
+* Event contributions include presenting, hosting, or moderating at an Alluxio community event, and speaking at other meetup representing the Alluxio OS community, etc.
+* Other contributions such as advocating Alluxio OS on social media, spreading awareness of the Alluxio OS community, encouraging others to adopt Alluxio, etc.
 
 ### Step2: From a contributor to a committer
 
@@ -60,7 +65,7 @@ Alluxio Project Management Committee (PMC)
 
 ### Step3: From a committer to a PMC Member:
 
-* At least 1 Major feature or 2 sizeable features
+* At least 1 Major feature or 2 sizable features
 * At least 5 minor bugs or doc fix
 * At least 2 public presentations and 2 blogs in any language
 * Serve Community duties
