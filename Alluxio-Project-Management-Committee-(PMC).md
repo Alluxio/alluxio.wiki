@@ -126,26 +126,24 @@ Alluxio Project Management Committee (PMC)
 
 ## Top Contributors of the Month (May, June, July 2021)
 
-|      Name      |  Github Profile | Score (May) 
-|:-------------:|------:|---------:|
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 180 |
-| Jieliang Li| [l-shen](https://github.com/ljl1988com) |
-| Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) |
-| Qinghua Kuang| [kqhzz](https://github.com/kuszz) |
-| Peter Roelants| [Peter Roelants](https://github.com/peterroelants) |
-| Binyang Li| [Binyang2014](https://github.com/Binyang2014) |
-| Chenliang Lu| [yabola](https://github.com/yabola) |
-| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) |
-| Yantao Xue| [Yantao xue](https://github.com/jhonxue) |
-| Chenliang Lu| [chenliang.lu](https://github.com/yabola) |
-| Frank Hu| [frankobe](https://github.com/frankobe) |
+|      Name      |  Github Profile | Score (June) | Score (July) | Score (Aug) |
+|:-------------:|------------------:|---------:|---------------:|----------:|
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 58 | 110 | 122 |
+| Jieliang Li| [l-shen](https://github.com/ljl1988com) | 50 | 35 | 35|
+| Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 54 | 0 | 20 |
+| Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 20 | 39 | 11 |
+| Peter Roelants| [Peter Roelants](https://github.com/peterroelants) | 1 | 0 | 10 |
+| Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 0 | 11 | 21 |
+| Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 0 | 25 |
+| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 11 | 31 | 35 |
+| Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 10 | 0 | 0 |
+| Chenliang Lu| [chenliang.lu](https://github.com/yabola) | 0 | 0 | 25 |
+| Frank Hu| [frankobe](https://github.com/frankobe) | 25 | 5 | 20 |
 | Lu Qiu | [LuQQiu](https://github.com/LuQQiu) |
 | David Zhu | [yuzhu](https://github.com/yuzhu) |
 | Gokturk Gezer | [ggeze](https://github.com/ggeze) |
 | Jiacheng Liu | [Jiacheng Liu](https://github.com/jiacheliu3) |
 | Rico Chiu | [Rico Chiu](https://github.com/Xenorith) |
-| Bradley Yoo | [Bradley Yoo](https://github.com/bradyoo) |
-| Nakkul Sreenivas | [Nakkul Sreenivas](https://github.com/ns1123) |
 | Jason Tieu | [Jason Tieu](https://github.com/tieujason330) |
 | Shouwei Chen | [Shouwei Chen](https://github.com/HelloHorizon) |
 
