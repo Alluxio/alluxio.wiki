@@ -128,7 +128,7 @@ Alluxio Project Management Committee (PMC)
 
 |      Name      |  Github Profile | Score (June) | Score (July) | Score (Aug) |
 |:-------------:|------------------:|---------:|---------------:|----------:|
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 58 | 110 | 122 |
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 51 | 110 | 122 |
 | Jieliang Li| [l-shen](https://github.com/ljl1988com) | 50 | 35 | 35|
 | Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 54 | 0 | 20 |
 | Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 20 | 39 | 11 |
@@ -139,7 +139,8 @@ Alluxio Project Management Committee (PMC)
 | Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 10 | 0 | 0 |
 | Chenliang Lu| [chenliang.lu](https://github.com/yabola) | 0 | 0 | 25 |
 | Frank Hu| [frankobe](https://github.com/frankobe) | 25 | 5 | 20 |
-| Lu Qiu | [LuQQiu](https://github.com/LuQQiu) |
+| Lei Qian | [LuQQiu](https://github.com/qian0817) | 20 | 35 | 5 |
+| Lu Qiu | [qian0817](https://github.com/LuQQiu) |
 | David Zhu | [yuzhu](https://github.com/yuzhu) |
 | Gokturk Gezer | [ggeze](https://github.com/ggeze) |
 | Jiacheng Liu | [Jiacheng Liu](https://github.com/jiacheliu3) |
