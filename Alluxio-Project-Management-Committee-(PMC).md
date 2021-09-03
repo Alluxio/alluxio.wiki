@@ -126,9 +126,9 @@ Alluxio Project Management Committee (PMC)
 
 ## Top Contributors of the Month (May, June, July 2021)
 
-|      Name      |  Github Profile | 
-|:-------------:|------:|
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) |
+|      Name      |  Github Profile | Score (May) 
+|:-------------:|------:|---------:|
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 180 |
 | Jieliang Li| [l-shen](https://github.com/ljl1988com) |
 | Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) |
 | Qinghua Kuang| [kqhzz](https://github.com/kuszz) |
