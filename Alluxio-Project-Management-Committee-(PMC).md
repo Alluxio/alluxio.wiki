@@ -124,7 +124,7 @@ Alluxio Project Management Committee (PMC)
 | 23 | Zac Blanco | [ZacBlanco](https://github.com/ZacBlanco) | UCSD |
 
 
-## Top Contributors of the Month (May, June, July 2021)
+## Top Contributors of the Month (June, July, August 2021)
 
 |      Name      |  Github Profile | Score (June) | Score (July) | Score (Aug) |
 |:-------------:|------------------:|---------:|---------------:|----------:|
