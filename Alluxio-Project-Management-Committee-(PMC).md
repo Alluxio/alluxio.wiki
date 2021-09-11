@@ -139,8 +139,8 @@ Alluxio Project Management Committee (PMC)
 | Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 10 | 0 | 0 |
 | Chenliang Lu| [chenliang.lu](https://github.com/yabola) | 0 | 0 | 25 |
 | Frank Hu| [frankobe](https://github.com/frankobe) | 25 | 5 | 20 |
-| Lei Qian | [LuQQiu](https://github.com/qian0817) | 20 | 35 | 5 |
-| Lu Qiu | [qian0817](https://github.com/LuQQiu) |
+| Lei Qian | [qian0817](https://github.com/qian0817) | 20 | 35 | 5 |
+| Lu Qiu | [LuQQiu](https://github.com/LuQQiu) |
 | David Zhu | [yuzhu](https://github.com/yuzhu) |
 | Gokturk Gezer | [ggeze](https://github.com/ggeze) |
 | Jiacheng Liu | [Jiacheng Liu](https://github.com/jiacheliu3) |
