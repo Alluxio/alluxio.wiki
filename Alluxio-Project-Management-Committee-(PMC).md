@@ -155,7 +155,7 @@ Alluxio Project Management Committee (PMC)
 | Tom Lee| [tomscut](https://github.com/tomscut) | 10 | 11 | 0 |
 | Houliang Qi| [neuyilan](https://github.com/neuyilan) | 10 | 0 | 0 |
 | Kaijie Chen| [kaijchen](https://github.com/kaijchen) | 10 | 0 | 0 |
-| Zheng Han| [](https://github.com/yuyang733) | 10 | 0 | 0 |
+| Zheng Han| [jayzhenghan](https://github.com/jayzhenghan) | 10 | 0 | 0 |
 
 
 
