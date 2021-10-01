@@ -126,28 +126,37 @@ Alluxio Project Management Committee (PMC)
 
 ## Top Contributors of the Month (June, July, August 2021)
 
-|      Name      |  Github Profile | Score (June) | Score (July) | Score (Aug) |
+|      Name      |  Github Profile | Score (July) | Score (Aug) | Score (Sep) |
 |:-------------:|------------------:|---------:|---------------:|----------:|
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 51 | 110 | 122 |
-| Jieliang Li| [l-shen](https://github.com/ljl1988com) | 50 | 35 | 35|
-| Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 54 | 0 | 20 |
-| Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 20 | 39 | 11 |
-| Peter Roelants| [Peter Roelants](https://github.com/peterroelants) | 1 | 0 | 10 |
-| Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 0 | 11 | 21 |
-| Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 0 | 25 |
-| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 11 | 31 | 35 |
-| Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 10 | 0 | 0 |
-| Chenliang Lu| [chenliang.lu](https://github.com/yabola) | 0 | 0 | 25 |
-| Frank Hu| [frankobe](https://github.com/frankobe) | 25 | 5 | 20 |
-| Lei Qian | [qian0817](https://github.com/qian0817) | 20 | 35 | 5 |
-| Lu Qiu | [LuQQiu](https://github.com/LuQQiu) |
-| David Zhu | [yuzhu](https://github.com/yuzhu) |
-| Gokturk Gezer | [ggeze](https://github.com/ggeze) |
-| Jiacheng Liu | [Jiacheng Liu](https://github.com/jiacheliu3) |
-| Rico Chiu | [Rico Chiu](https://github.com/Xenorith) |
-| Jason Tieu | [Jason Tieu](https://github.com/tieujason330) |
-| Shouwei Chen | [Shouwei Chen](https://github.com/HelloHorizon) |
+| Bing Zheng | [bzheng888](https://github.com/bzheng888) | 1 | 20 | 91 |
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 110 | 122 | 84 |
+| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 31 | 35 | 51 |
+| Jieliang Li| [l-shen](https://github.com/ljl1988com) | 35 | 35| 37 |
+| Lei Qian | [qian0817](https://github.com/qian0817) | 35 | 5 | 25 |
+| Xi Chen| [xichen01](https://github.com/xichen01) | 0 | 0 | 25 |
+| Liwei Wang | [jffree](https://github.com/jffree) | 0 | 0 | 21 |
+ | Yili Luo| [iluoeli](https://github.com/iluoeli) | 0 | 20 | 5 |
+| Zhizheng Pan| []() | 0 | 0 | 20 |
+| Steven Cho| [Stevenchooo](https://github.com/Stevenchooo) | 0 | 0 | 11 |
+| Yang Yu| [yuyang733](https://github.com/yuyang733) | 0 | 0 | 11 |
+| Nan Lu| [lunan517](https://github.com/lunan517) | 0 | 0 | 11 |
+| Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 25 | 10 |
+| Kevin Cai| [kevincai](https://github.com/kevincai) | 0 | 0 | 10 |
+| Peijie Zhou| [lilyzhoupeijie](https://github.com/lilyzhoupeijie) | 0 | 24 | 5 |
+| Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 0 | 0 | 5 |
+| Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 11 | 21 | 0 |
+| Frank Hu| [frankobe](https://github.com/frankobe) | 5 | 20 | 0 |
+| Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 0 | 20 | 0 |
+| Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 39 | 11 | 0 |
+| Peter Roelants| [Peter Roelants](https://github.com/peterroelants) | 0 | 10 | 0 |
+| langlaile| [](https://github.com/yuyang733) | 20 | 0 | 0 |
+| shenghuihe| [shenghui361](https://github.com/shenghui361) | 16 | 0 | 0 |
+| Zhongting Hu| [BlueStalker](https://github.com/BlueStalker) | 12 | 0 | 0 |
+| Tom Lee| [tomscut](https://github.com/tomscut) | 10 | 11 | 0 |
+| Houliang Qi| [neuyilan](https://github.com/neuyilan) | 10 | 0 | 0 |
+| Kaijie Chen| [kaijchen](https://github.com/kaijchen) | 10 | 0 | 0 |
+| Zheng Han| [](https://github.com/yuyang733) | 10 | 0 | 0 |
 
 
- 
+
 
