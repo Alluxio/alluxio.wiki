@@ -1,4 +1,4 @@
-Updated 09/28/2020
+Updated 09/30/2021
 
 ## Who is the owner of the Alluxio Open Source Community?
 Alluxio Open Source Foundation
@@ -40,6 +40,10 @@ Alluxio Project Management Committee (PMC)
 * Lifetime title bound to a person who may or may not be contributing to Alluxio
 * Can vote for PRs
 * Can vote for new PMC members
+
+### Committer
+* Lifetime title bound to a person who may or may not be contributing to Alluxio
+* Can vote for PRs
 
 ### Community Manager: [Jasmine Wang](mailto:jasmine@alluxio.com)
 * Responsible for the day-to-day operations of the project; non-technical responsibilities
