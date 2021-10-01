@@ -135,7 +135,6 @@ Alluxio Project Management Committee (PMC)
 | Lei Qian | [qian0817](https://github.com/qian0817) | 35 | 5 | 25 |
 | Xi Chen| [xichen01](https://github.com/xichen01) | 0 | 0 | 25 |
 | Liwei Wang | [jffree](https://github.com/jffree) | 0 | 0 | 21 |
- | Yili Luo| [iluoeli](https://github.com/iluoeli) | 0 | 20 | 5 |
 | Zhizheng Pan| []() | 0 | 0 | 20 |
 | Steven Cho| [Stevenchooo](https://github.com/Stevenchooo) | 0 | 0 | 11 |
 | Yang Yu| [yuyang733](https://github.com/yuyang733) | 0 | 0 | 11 |
@@ -143,6 +142,7 @@ Alluxio Project Management Committee (PMC)
 | Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 25 | 10 |
 | Kevin Cai| [kevincai](https://github.com/kevincai) | 0 | 0 | 10 |
 | Peijie Zhou| [lilyzhoupeijie](https://github.com/lilyzhoupeijie) | 0 | 24 | 5 |
+ | Yili Luo| [iluoeli](https://github.com/iluoeli) | 0 | 20 | 5 |
 | Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 0 | 0 | 5 |
 | Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 11 | 21 | 0 |
 | Frank Hu| [frankobe](https://github.com/frankobe) | 5 | 20 | 0 |
