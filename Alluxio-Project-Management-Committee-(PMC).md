@@ -46,8 +46,8 @@ Alluxio Project Management Committee (PMC)
 * Can vote for PRs
 
 ### Community Manager: [Jasmine Wang](mailto:jasmine@alluxio.com)
-* Responsible for the operations of the project; non-technical responsibilities
-* Facilitating communications amongst all the contributors; helping new contributors; growing the community; establish and update community operational infrastructure; etc.
+* Responsible for all non-technical operations of the Alluxio Open Source project;
+* Facilitating communications amongst all the contributors; helping new contributors with community engagement and growth; growing the community; establish and update community operational infrastructure; etc.
 
 ## How can I become a PMC Member?
 
