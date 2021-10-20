@@ -3,6 +3,7 @@ Alluxio core team is currently maintaining regular meetings with community users
 - Dev sync on "Running AI workloads on Alluxio" every week; 
   - In this meeting, Alluxio developers discuss issues when running ML/AI workloads on top of Alluxio. 
 - Dev sync on "Running Presto workloads on Alluxio" every other week
+- Dev sync on "Core Alluxio Issues" every week
 
 In these meetings, users often report their issues and developers also update their progress in feature development and issue fix.
 See meeting notes below.
@@ -12,3 +13,4 @@ Subscribe our [public calendar](https://calendar.google.com/calendar/embed?src=a
 Meeting notes are recorded and tracked here:
 - [Meeting notes of "Running AI workloads on Alluxio"](https://docs.google.com/spreadsheets/d/1OlprIiUkGjMuZJ_6cLTJYVJpTGpnTWkFhHzX16tYNDQ/)
 - [Meeting notes of "Running Presto workloads on Alluxio"](https://docs.google.com/spreadsheets/d/1V-fxqfG_oj3B1ZWSgbRWVuTHFvjL3pq6uXgAL-xvFQA/)
+- [Meeting notes of "Improving core functionalities of Alluxio"](https://docs.google.com/spreadsheets/d/1df5B33pzbRBVNziugJizZlHh4gWoStbRKvPb5zHO-Z8/)
