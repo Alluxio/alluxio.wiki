@@ -126,9 +126,9 @@ Alluxio Project Management Committee (PMC)
 | 21 | Ce Zhang |   [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | China Unicom |
 | 22 | Bin Feng | [bf8086](https://github.com/bf8086) | Alluxio |
 | 23 | Zac Blanco | [ZacBlanco](https://github.com/ZacBlanco) | UCSD |
-| 24 | Lu Qiu | [LuQQiu](https://github.com/Alluxio/alluxio/pulls/LuQQiu) | Alluxio |
-| 25 | David Zhu | [yuzhu](https://github.com/Alluxio/alluxio/pulls/yuzhu) | Alluxio |
-
+| 24 | Lu Qiu | [LuQQiu](https://github.com/LuQQiu) | Alluxio |
+| 25 | David Zhu | [yuzhu](https://github.com/yuzhu) | Alluxio |
+| 26 | Jiacheng Liu | [jiacheliu3](https://github.com/jiacheliu3) | Alluxio |
 
 ## Top Contributors of the Month (July, Aug, Sep 2021)
 
