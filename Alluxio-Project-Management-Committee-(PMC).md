@@ -63,6 +63,7 @@ Alluxio Project Management Committee (PMC)
 ### Step2: From a contributor to a committer
 
 * At least 10 merged PRs and 1000+ lines of code
+* Complete at least 1 medium-level task 
 * Present and advocate Alluxio open source community in the public channel (e.g., presentation in meetups, personal blogs, etc)
 * Help review code and help other community users in channels like Slack, Github, DingTalk, Wechat and etc.
 * Nominated by a PMC maintainer
