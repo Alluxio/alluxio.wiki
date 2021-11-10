@@ -55,6 +55,8 @@ Alluxio Project Management Committee (PMC)
 
 * Any contribution to the Alluxio Open Source project and Alluxio Open Source community
 * Code contributions include PullRequest, Git issue, etc.
+* [Startup tasks for new contributors](https://github.com/Alluxio/alluxio/wiki/Startup-Tasks-for-New-Contributors)
+* Once familiar, try out some [easy level tasks](https://github.com/Alluxio/alluxio/issues?q=is%3Aissue+is%3Aopen+label%3Atask-easy)
 * Community contributions include helping other users with their questions, leading technical group discussions or special interest group weekly syncs, Beta test Alluxio feature release, etc. 
 * Content contributions include blog, tutorial, workshop, demo, etc. 
 * Event contributions include presenting, hosting, or moderating at an Alluxio community event, and speaking at other meetup representing the Alluxio OS community, etc.
@@ -63,7 +65,7 @@ Alluxio Project Management Committee (PMC)
 ### Step2: From a contributor to a committer
 
 * At least 10 merged PRs and 1000+ lines of code
-* Complete at least 1 medium-level task 
+* At least 1 [medium level task](https://github.com/Alluxio/alluxio/issues?q=is%3Aissue+is%3Aopen+label%3Atask-medium)
 * Present and advocate Alluxio open source community in the public channel (e.g., presentation in meetups, personal blogs, etc)
 * Help review code and help other community users in channels like Slack, Github, DingTalk, Wechat and etc.
 * Nominated by a PMC maintainer
@@ -72,6 +74,7 @@ Alluxio Project Management Committee (PMC)
 
 * At least 1 Major feature or 2 sizable features
 * At least 5 minor bugs or doc fix
+* At least 1 [hard level task](https://github.com/Alluxio/alluxio/issues?q=is%3Aissue+is%3Aopen+label%3Atask-hard)
 * At least 2 public presentations and 2 blogs in any language
 * Serve Community duties
 * Nominated by a PMC maintainer
