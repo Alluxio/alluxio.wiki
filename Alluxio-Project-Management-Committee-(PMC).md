@@ -153,7 +153,7 @@ Alluxio Project Management Committee (PMC)
 | Baolong Mao| [maobaolong](https://github.com/maobaolong) | 84 | 52 | 41 |
 | Lei Qian | [qian0817](https://github.com/qian0817) | 25 | 20 | 36 |
 | Jieliang Li| [l-shen](https://github.com/ljl1988com) | 37 | 10 | 25 |
-| Tianbao Ding| [flaming archer](https://github.com/flaming-archer) | 0 | 0 | 22 |
+| dtb| [flaming archer](https://github.com/flaming-archer) | 0 | 0 | 22 |
 | Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 51 | 92| 10 |
 | Dong Meng| []() | 0 | 0 | 20 |
 | Karthikyan Rajandra| []() | 0 | 0 | 20 |
