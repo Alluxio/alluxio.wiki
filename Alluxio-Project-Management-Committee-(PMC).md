@@ -156,7 +156,7 @@ Alluxio Project Management Committee (PMC)
 | Tianbao Ding| [flaming archer](https://github.com/flaming-archer) | 0 | 0 | 22 |
 | Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 51 | 92| 10 |
 | Dong Meng| []() | 0 | 0 | 20 |
-| Karthikyan Rajandra []() | 0 | 0 | 20 |
+| Karthikyan Rajandra| []() | 0 | 0 | 20 |
 | Liwei Wang | [jffree](https://github.com/jffree) | 21 | 41 | 19 |
 | Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 5 | 0 | 15 |
 | Zheng Han| [jayzhenghan](https://github.com/jayzhenghan) | 0 | 0 | 13 |
