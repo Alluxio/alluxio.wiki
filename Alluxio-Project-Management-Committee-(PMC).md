@@ -170,7 +170,6 @@ Alluxio Project Management Committee (PMC)
 | Yazheng Chen| [Chen YaZheng](https://github.com/cyz14) | 0 | 0 | 5 |
 | Bingxing Liu| [qiuyuren](https://github.com/liubingxing) | 1 | 1 | 5 |
 | adol001| [adol001](https://github.com/adol001) | 3 | 0 | 4 |
-
 | Dongdong Lv| [ldd91] (https://github.com/ldd91) | 0 | 25 | 0 | 
 | Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 0 | 20 | 0 |
 | Xi Chen| [xichen01](https://github.com/xichen01) | 25 | 10 | 0 |
