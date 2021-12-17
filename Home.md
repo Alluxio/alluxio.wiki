@@ -1,4 +1,12 @@
-[![logo](https://raw.githubusercontent.com/Alluxio/alluxio/master/docs/resources/alluxio_logo.png "Alluxio")](https://www.alluxio.io)
+### Alluxio v2.7.1 (Stable Version)
+
+<a href="https://linkify.me/qxABXwr"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/qxABXwr">Alluxio for Windows</a>
+
+<a href="https://docs.alluxio.io/os/user/stable/en/Overview.html"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://docs.alluxio.io/os/user/stable/en/Overview.html">Alluxio for Mac</a>
+
+<a href="https://docs.alluxio.io/os/user/stable/en/Overview.html"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://docs.alluxio.io/os/user/stable/en/Overview.html">Alluxio for Linux</a>
+
+
 
 [![Slack](https://img.shields.io/badge/slack-alluxio--community-blue.svg?logo=slack)](https://www.alluxio.io/slack)
 [![Release](https://img.shields.io/github/release/alluxio/alluxio/all.svg)](https://www.alluxio.io/download)
