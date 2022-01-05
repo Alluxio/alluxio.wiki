@@ -141,7 +141,7 @@ Alluxio Project Management Committee (PMC)
 |      Name      |  Github Profile | Affiliation |
 |:-------------:|------:|-----------------------------:|
 |  Yaolong Liu | [Yaolong Liu](https://github.com/codings-dan)| Tencent |
-
+| Bing Zheng | [bzheng888](https://github.com/bzheng888) | Tencent |
 
 
 ## Top Contributors of the Month (Sep, Oct, Nov 2021)
