@@ -152,42 +152,43 @@ Alluxio Project Management Committee (PMC)
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | 45 | 65 | 61 |
 | Lei Qian | [qian0817](https://github.com/qian0817) | 20 | 36 | 32 |
 | Dongdong Lv| [ldd91](https://github.com/ldd91) | 25 | 0 | 20 |
+| Liwei Wang | [jffree](https://github.com/jffree) | 41 | 19 | 17 |
 | Curt Hu| [BlueStalker](https://github.com/BlueStalker) | 20 | 0 | 20 |
+| dtb| [flaming archer](https://github.com/flaming-archer) | 6 | 22 | 15｜
 | Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 10 | 0 | 20 |
 | Qingsong Liu| []() | 20 | 0 | 20 |
+| Kevin Cai| [kevincai](https://github.com/kevincai) | 9 | 12 | 11｜
+| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 92| 10 | 11｜
 | Qianxi Zhang| | 0 | 0 | 20 |
 | Chen Liang | | 0 | 0 | 20 |
 | Jackson Wang| [Jackson Wang](https://github.com/Jackson-Wang-7) | 0 | 6 | 19 |
-| Liwei Wang | [jffree](https://github.com/jffree) | 41 | 19 | 17 |
-| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 0 | 0 | 15 |
-| dtb| [flaming archer](https://github.com/flaming-archer) | 0 | 22 | 15 ｜
-| Kevin Cai| [kevincai](https://github.com/kevincai) | 9 | 12 | 11 ｜
-| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 92| 10 | 11 ｜
+| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 0 | 0 | 15|
+| Tao He | [Tao He](https://github.com/sighingnow) | 0 | 11 | 10 |
 | ccy00808 | [ccy00808](https://github.com/ccy00808) | 0 | 0 | 11 |
+| Tom Lee| [tomscut](https://github.com/tomscut) | 10 | 0 | 10 |
+| Jieliang Li| [l-shen](https://github.com/ljl1988com) | 10 | 25 | 5 |
+| Peijie Zhou| [lilyzhoupeijie](https://github.com/lilyzhoupeijie) | 8 | 57 | 4 |
+| Bingxing Liu| [qiuyuren](https://github.com/liubingxing) | 1 | 5 | 5 |
 |Ao Wang| [wangao1236](https://github.com/wangao1236) | 0 | 0 | 10 |
 | Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | 0 | 0 | 10 |
 | Lingyu Zhu | [lynus](https://github.com/lynus) | 0 | 0 | 10 |
-| Tao He | [Tao He](https://github.com/sighingnow) | 0 | 11 | 10 |
-| Tom Lee| [tomscut](https://github.com/tomscut) | 10 | 0 | 10 |
 | Nizifan | [Nizifan](https://github.com/Nizifan) | 0 | 0 | 6 |
 | Zhichao Zhang | [zzcclp](https://github.com/zzcclp) |0 | 0 | 6 |
-| Jieliang Li| [l-shen](https://github.com/ljl1988com) | 10 | 25 | 5 |
 | Yazheng Chen| [Chen YaZheng](https://github.com/cyz14) | 0 | 5 | 5 |
 | Yuchen Fan| [adios666](https://github.com/adios666) | 0 | 0 | 5 |
-| Bingxing Liu| [qiuyuren](https://github.com/liubingxing) | 1 | 5 | 5 |
-| Peijie Zhou| [lilyzhoupeijie](https://github.com/lilyzhoupeijie) | 8 | 57 | 4 |
 | striverpan| [striverpan](https://github.com/striverpan) | 0 | 0 | 5 |
 | Xingmao Zheng|[]() | 0 | 0 | 4 |
-| Dong Meng| []() | 0 | 0 | 20 |
-| Karthikyan Rajandra| []() | 0 | 0 | 20 |
-| Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 5 | 0 | 15 |
-| Zheng Han| [jayzhenghan](https://github.com/jayzhenghan) | 0 | 0 | 13 |
-| Haobo Zhang| [hfutatzhanghb](https://github.com/hfutatzhanghb) | 6 | 2 | 11 | 
-| Martin Grigorov | [martin-g](https://github.com/martin-g) | 0 | 0 | 10 |
-| Jeff R| [Jeff.r](https://github.com/StefanXiepj) | 0 | 5 | 0 |
 | Jin Zhou| [Zhoujin](https://github.com/Xaprice) | 0 | 5 | 5 |
 |Paulino Calderon | [cldrn](https://github.com/cldrn) |0 | 0| 5|
-| adol001| [adol001](https://github.com/adol001) | 3 | 0 | 4 |
+| Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 0 | 1 |
+| Dong Meng| []() | 0 | 20 | 0 |
+| Karthikyan Rajandra| []() | 0 | 20 | 0 |
+| Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 0 | 15 | 0 |
+| Zheng Han| [jayzhenghan](https://github.com/jayzhenghan) | 0 | 13 | 0 |
+| Haobo Zhang| [hfutatzhanghb](https://github.com/hfutatzhanghb) | 2 | 11 | 0|
+| Martin Grigorov | [martin-g](https://github.com/martin-g) | 0 | 10 |0|
+| Jeff R| [Jeff.r](https://github.com/StefanXiepj) | 0 | 5 | 0 |
+| adol001| [adol001](https://github.com/adol001) | 0 | 4 | 0 |
 | Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 0 | 20 | 0 |
 | Xi Chen| [xichen01](https://github.com/xichen01) | 25 | 10 | 0 |
 | Nan Lu| [lunan517](https://github.com/lunan517) | 11 | 5 | 0 |
@@ -201,12 +202,10 @@ Alluxio Project Management Committee (PMC)
 | Jie Lu| [lujiefsi](https://github.com/lujiefsi) | 0 | 10 | 0 |
 | Ryan Zang| [ryantotti](https://github.com/ryantotti) | 0 | 10 | 0 |
 | Hui Fei| [ferhui](https://github.com/ferhui) | 0 | 6 | 0 |
-| xuesong| [flaming-archer](https://github.com/flaming-archer) | 0 | 6 | 0 |
-| Darryl Ouye| [sumokiama](https://github.com/sumokiama) | 0 | 5 | 0 |
-| Yang Yu| [yuyang733](https://github.com/yuyang733) | 11 | 1 | 0 |
-| Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 0 | 1 |
-| Zhizheng Pan| []() | 20 | 0 | 0 |
-| Steven Cho| [Stevenchooo](https://github.com/Stevenchooo) | 11 | 0 | 0 |
+| Darryl Ouye| [sumokiama](https://github.com/sumokiama) | 5 | 0 | 0|
+| Yang Yu| [yuyang733](https://github.com/yuyang733) | 1 | 0 | 0|
+| Zhizheng Pan| []() | 0 | 0 | 0 |
+| Steven Cho| [Stevenchooo](https://github.com/Stevenchooo) | 0| 0 | 0 |
 | Frank Hu| [frankobe](https://github.com/frankobe) | 0 | 0 | 0 |
 | Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 0 | 0 | 0 |
 | Peter Roelants| [Peter Roelants](https://github.com/peterroelants) | 0 | 0 | 0 | 
