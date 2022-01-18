@@ -154,11 +154,11 @@ Alluxio Project Management Committee (PMC)
 | Dongdong Lv| [ldd91](https://github.com/ldd91) | 25 | 0 | 20 |
 | Liwei Wang | [jffree](https://github.com/jffree) | 41 | 19 | 17 |
 | Curt Hu| [BlueStalker](https://github.com/BlueStalker) | 20 | 0 | 20 |
-| dtb| [flaming archer](https://github.com/flaming-archer) | 6 | 22 | 15｜
+| dtb| [flaming archer](https://github.com/flaming-archer) | 6 | 22 | 15 |
 | Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 10 | 0 | 20 |
 | Qingsong Liu| []() | 20 | 0 | 20 |
-| Kevin Cai| [kevincai](https://github.com/kevincai) | 9 | 12 | 11｜
-| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 92| 10 | 11｜
+| Kevin Cai| [kevincai](https://github.com/kevincai) | 9 | 12 | 11 |
+| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 92| 10 | 11 |
 | Qianxi Zhang| | 0 | 0 | 20 |
 | Chen Liang | | 0 | 0 | 20 |
 | Jackson Wang| [Jackson Wang](https://github.com/Jackson-Wang-7) | 0 | 6 | 19 |
@@ -175,11 +175,11 @@ Alluxio Project Management Committee (PMC)
 | Nizifan | [Nizifan](https://github.com/Nizifan) | 0 | 0 | 6 |
 | Zhichao Zhang | [zzcclp](https://github.com/zzcclp) |0 | 0 | 6 |
 | Yazheng Chen| [Chen YaZheng](https://github.com/cyz14) | 0 | 5 | 5 |
+| Jin Zhou| [Zhoujin](https://github.com/Xaprice) | 0 | 5 | 5 |
 | Yuchen Fan| [adios666](https://github.com/adios666) | 0 | 0 | 5 |
 | striverpan| [striverpan](https://github.com/striverpan) | 0 | 0 | 5 |
-| Xingmao Zheng|[]() | 0 | 0 | 4 |
-| Jin Zhou| [Zhoujin](https://github.com/Xaprice) | 0 | 5 | 5 |
 |Paulino Calderon | [cldrn](https://github.com/cldrn) |0 | 0| 5|
+| Xingmao Zheng|[]() | 0 | 0 | 4 |
 | Chenliang Lu| [yabola](https://github.com/yabola) | 0 | 0 | 1 |
 | Dong Meng| []() | 0 | 20 | 0 |
 | Karthikyan Rajandra| []() | 0 | 20 | 0 |
