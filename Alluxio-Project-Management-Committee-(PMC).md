@@ -146,12 +146,18 @@ Alluxio Project Management Committee (PMC)
 
 ## Top Contributors of the Month (Sep, Oct, Nov 2021)
 
-|      Name      |  Github Profile | Score (Set) | Score (Oct) | Score (Nov) |
+|      Name      |  Github Profile | Score (Oct) | Score (Nov) | Score (Dec) 
 |:-------------:|------------------:|---------:|---------------:|----------:|
-| Bing Zheng | [bzheng888](https://github.com/bzheng888) | 91 | 45 | 65 |
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 52 | 41 | 71 |
+| Bing Zheng | [bzheng888](https://github.com/bzheng888) | 45 | 65 | 61 |
+| Lei Qian | [qian0817](https://github.com/qian0817) | 20 | 36 | 32 |
+| Dongdong Lv| [ldd91](https://github.com/ldd91) | 25 | 0 | 20 |
+| Curt Hu| [BlueStalker](https://github.com/BlueStalker) | 20 | 0 | 20 |
+| Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 10 | 0 | 20 |
+| Qianxi Zhang| | 0 | 0 | 20 |
+| Chen Liang | | 0 | 0 | 20 |
+| Qingsong Liu| []() | 20 | 0 | 20 |
 | Peijie Zhou| [lilyzhoupeijie](https://github.com/lilyzhoupeijie) | 5 | 8 | 57 |
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 84 | 52 | 41 |
-| Lei Qian | [qian0817](https://github.com/qian0817) | 25 | 20 | 36 |
 | Jieliang Li| [l-shen](https://github.com/ljl1988com) | 37 | 10 | 25 |
 | dtb| [flaming archer](https://github.com/flaming-archer) | 0 | 0 | 22 |
 | Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 51 | 92| 10 |
@@ -170,16 +176,12 @@ Alluxio Project Management Committee (PMC)
 | Yazheng Chen| [Chen YaZheng](https://github.com/cyz14) | 0 | 0 | 5 |
 | Bingxing Liu| [qiuyuren](https://github.com/liubingxing) | 1 | 1 | 5 |
 | adol001| [adol001](https://github.com/adol001) | 3 | 0 | 4 |
-| Dongdong Lv| [ldd91] (https://github.com/ldd91) | 0 | 25 | 0 | 
 | Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 0 | 20 | 0 |
 | Xi Chen| [xichen01](https://github.com/xichen01) | 25 | 10 | 0 |
-| Binyang Li| [Binyang2014](https://github.com/Binyang2014) | 0 | 10 | 0 |
 | Nan Lu| [lunan517](https://github.com/lunan517) | 11 | 5 | 0 |
 | Yili Luo| [iluoeli](https://github.com/iluoeli) | 5 | 0 | 0 |
-| Curt Hu| [BlueStalker](https://github.com/BlueStalker) | 0 | 20 | 0 |
 | Tom Lee| [tomscut](https://github.com/tomscut) | 0 | 10 | 0 |
-| Ke Wang| [kewang1024] (https://github.com/kewang1024) | 0 | 20 | 0 |
-| Qingsong Liu| []() | 0 | 20 | 0 |
+| Ke Wang| [kewang1024](https://github.com/kewang1024) | 0 | 20 | 0 |
 | Raymond Xu| []() | 0 | 20 | 0 |
 | Vino Yang| []() | 0 | 20 | 0 |
 | Vinoth Chandar| []() | 0 | 20 | 0 |
