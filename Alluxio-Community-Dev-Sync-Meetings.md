@@ -10,6 +10,6 @@ See meeting notes below.
 Subscribe our [public calendar](https://calendar.google.com/calendar/embed?src=alluxio.com_g9ec8agk27baqu2nu692ft1m3s%40group.calendar.google.com&ctz=America%2FLos_Angeles) to join us.
 
 Meeting notes are recorded and tracked here:
-- [Meeting notes of "Running AI workloads on Alluxio"](https://docs.google.com/spreadsheets/d/1OlprIiUkGjMuZJ_6cLTJYVJpTGpnTWkFhHzX16tYNDQ/)
-- [Meeting notes of "Running Presto workloads on Alluxio"](https://docs.google.com/spreadsheets/d/1V-fxqfG_oj3B1ZWSgbRWVuTHFvjL3pq6uXgAL-xvFQA/)
+- [Meeting notes of "Running AI workloads on Alluxio"](https://docs.google.com/spreadsheets/d/1V-fxqfG_oj3B1ZWSgbRWVuTHFvjL3pq6uXgAL-xvFQA/)
+- [Meeting notes of "Running Presto workloads on Alluxio"](https://docs.google.com/spreadsheets/d/1OlprIiUkGjMuZJ_6cLTJYVJpTGpnTWkFhHzX16tYNDQ/)
 - [Meeting notes of "Improving core functionalities of Alluxio"](https://docs.google.com/spreadsheets/d/1df5B33pzbRBVNziugJizZlHh4gWoStbRKvPb5zHO-Z8/)
