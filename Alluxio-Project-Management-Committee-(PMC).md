@@ -160,7 +160,7 @@ Alluxio Project Management Committee (PMC)
 | Kevin Cai| [kevincai](https://github.com/kevincai) | 9 | 12 | 11 |
 | Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 92| 10 | 11 |
 | Qianxi Zhang| | 0 | 0 | 20 |
-| Chen Liang | | 0 | 0 | 20 |
+| Chen Liang | [chliang71](https://github.com/chliang71) | 0 | 0 | 20 |
 | Jackson Wang| [Jackson Wang](https://github.com/Jackson-Wang-7) | 0 | 6 | 19 |
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 0 | 0 | 15|
 | Tao He | [Tao He](https://github.com/sighingnow) | 0 | 11 | 10 |
