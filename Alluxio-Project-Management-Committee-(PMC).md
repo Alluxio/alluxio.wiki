@@ -107,15 +107,15 @@ Alluxio Project Management Committee (PMC)
 
 | #   |      Name      |  Github Profile | Affiliation |
 |----------|:-------------:|------:|-----------------------------:|
-| 1 |  Calvin Jia | [calvinjia](https://github.com/calvinjia) | Alluxio |
+| 1 |  Calvin Jia | [calvinjia](https://github.com/calvinjia) | Google |
 | 2 |    Bin Fan   |   [apc999](https://github.com/apc999) | Alluxio |
 | 3 | Andrew Audiber |    [aaudiber](https://github.com/aaudiber) | Google |
 | 4 | Haoyuan Li |    [haoyuan](https://github.com/haoyuan) | Alluxio |
 | 5 | Gene Pang |    [gpang](https://github.com/gpang) | Alluxio |
 | 6 | Jiri Simsa |    [jsimsa](https://github.com/jsimsa) | Google |
-| 7 | Pei Sun |    [peisun1115](https://github.com/peisun1115) | Google |
+| 7 | Pei Sun |    [peisun1115](https://github.com/peisun1115) | Waymo |
 | 8 | Yupeng Fu |    [yupeng9](https://github.com/yupeng9) | Uber | 
-| 9 | Cheng Chang |    [cheng-chang](https://github.com/cheng-chang) | Facebook |
+| 9 | Cheng Chang |    [cheng-chang](https://github.com/cheng-chang) | Google |
 | 10 | Adit Madan |   [madanadit](https://github.com/madanadit)  | Alluxio |
 | 11 | Shimingfei |   [shimingfei](https://github.com/shimingfei)  | Alibaba Inc. |
 | 12 | Baolong Mao |   [maobaolong](https://github.com/maobaolong)  | Tencent Inc. |
@@ -128,7 +128,7 @@ Alluxio Project Management Committee (PMC)
 | 19 | Gil Vernik |   [gilv](https://github.com/gilv)  | IBM |
 | 20 | Yang Che |   [cheyang](https://github.com/cheyang)  | Alibaba Inc. |
 | 21 | Ce Zhang |   [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | China Unicom |
-| 22 | Bin Feng | [bf8086](https://github.com/bf8086) | Alluxio |
+| 22 | Bin Feng | [bf8086](https://github.com/bf8086) | Databricks |
 | 23 | Zac Blanco | [ZacBlanco](https://github.com/ZacBlanco) | UCSD |
 | 24 | Lu Qiu | [LuQQiu](https://github.com/LuQQiu) | Alluxio |
 | 25 | David Zhu | [yuzhu](https://github.com/yuzhu) | Alluxio |
