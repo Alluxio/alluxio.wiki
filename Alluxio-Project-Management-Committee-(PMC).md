@@ -111,7 +111,7 @@ Alluxio Project Management Committee (PMC)
 | 2 |    Bin Fan   |   [apc999](https://github.com/apc999) | Alluxio |
 | 3 | Andrew Audiber |    [aaudiber](https://github.com/aaudiber) | Google |
 | 4 | Haoyuan Li |    [haoyuan](https://github.com/haoyuan) | Alluxio |
-| 5 | Gene Pang |    [gpang](https://github.com/gpang) | Alluxio |
+| 5 | Gene Pang |    [gpang](https://github.com/gpang) | Databricks |
 | 6 | Jiri Simsa |    [jsimsa](https://github.com/jsimsa) | Google |
 | 7 | Pei Sun |    [peisun1115](https://github.com/peisun1115) | Waymo |
 | 8 | Yupeng Fu |    [yupeng9](https://github.com/yupeng9) | Uber | 
