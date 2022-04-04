@@ -208,7 +208,6 @@ Alluxio Project Management Committee (PMC)
 | Steven Cho| [Stevenchooo](https://github.com/Stevenchooo) | 0| 0 | 0 |
 | Frank Hu| [frankobe](https://github.com/frankobe) | 0 | 0 | 0 |
 | Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 0 | 0 | 0 |
-| Peter Roelants| [Peter Roelants](https://github.com/peterroelants) | 0 | 0 | 0 | 
 
 
 
