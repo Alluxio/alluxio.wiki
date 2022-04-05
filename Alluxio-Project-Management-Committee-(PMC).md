@@ -148,83 +148,63 @@ Alluxio Project Management Committee (PMC)
 
 |      Name      |  Github Profile | Score (Jan) | Score (Feb) | Score (Mar) |
 |:--------------:|----------------:|------------:|------------:|------------:|
-| Xi Chen | [xichen01](https://github.com/xichen01) | _ | _ | 70 |
-| Lei Li | [] () | _ | _ | 60 |
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) | _ | _ | 56 |
+| Xi Chen | [xichen01](https://github.com/xichen01) | _ | 15 | 70 |
+| Lei Li | []() | _ | _ | 60 |
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | _ | 35 | 56 |
 | Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | _ | _ | 51 |
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | _ | _ | 51 |
 | Nizifan | [Nizifan](https://github.com/Nizifan) | _ | _ | 46 |
-| Feifei Cai | [ffcai] (https://github.com/ffcai) | _ | _ | 40 |
+| Feifei Cai | [ffcai](https://github.com/ffcai) | _ | _ | 40 |
 | Kevin Cai | [kevincai](https://github.com/kevincai) | _ | _ | 31 |
-| YorkJ | [YorkJ] (https://github.com/yorkj) | _ | _ | 25 |
+| YorkJ | [YorkJ](https://github.com/yorkj) | _ | _ | 25 |
 | dtb | [flaming archer](https://github.com/flaming-archer) | _ | _ | 25 |
-| Changsheng Gu | [] () | _ | _ | 24 |
-| yangy | [harris233] (https://github.com/harris233) | _ | _ | 21 |
-| Zheng Wang | [] () | _ | _ | 20 |
+| Changsheng Gu | []() | _ | _ | 24 |
+| yangy | [harris233](https://github.com/harris233) | _ | _ | 21 |
+| Zheng Wang | []() | _ | _ | 20 |
 | Chen Liang | [chliang71](https://github.com/chliang71) | _ | _ | 20 |
-| Hao Zhu | [] () | _ | _ | 20 |
-| Jinhui Li | [] () | _ | _ | 20 |
-| Kan Zhao | [] () | _ | _ | 20 |
+| Hao Zhu | []() | _ | _ | 20 |
+| Jinhui Li | []() | _ | _ | 20 |
+| Kan Zhao | []() | _ | _ | 20 |
 | Yuchen Fan| [adios666](https://github.com/adios666) | _ | _ | 20 |
-| Zifan Ni | [] () | _ | _ | 20 |
-| heyingquan0030 | [heyingquan0030] (https://github.com/heyingquan0030) | _ | _ | 20 |
+| Zifan Ni | []() | _ | _ | 20 |
+| heyingquan0030 | [heyingquan0030](https://github.com/heyingquan0030) | _ | _ | 20 |
 | Lei Qian | [qian0817](https://github.com/qian0817) | _ | _ | 15 |
-| Hainan Zhao | [] () | _ | _ | 12 |
-| Jack | [IDJack] (https://github.com/IDJack) | _ | _ | 10 |
-| jier | [kyo-tom] (https://github.com/kyo-tom) | _ | _ | 10 |
-| Jianxiang Liang | [] () | _ | _ | 8 |
-| Lingyu Zhu | [lynus](https://github.com/lynus) | _ | _ | 8 |
-| Zhaoming Chen | [] () | _ | _ | 8 |
+| Hainan Zhao | []() | _ | _ | 12 |
+| Jack | [IDJack](https://github.com/IDJack) | _ | _ | 10 |
+| jier | [kyo-tom](https://github.com/kyo-tom) | _ | _ | 10 |
+| Jianxiang Liang | []() | _ | _ | 8 |
+| Lingyu Zhu | [lynus](https://github.com/lynus) | _ | 40 | 8 |
+| Zhaoming Chen | []() | _ | _ | 8 |
 | Binyang Li| [Binyang2014](https://github.com/Binyang2014) | _ | _ | 5 |
+| Chenliang Lu| [yabola](https://github.com/yabola) | _ | 10 | 5 |
+| Archon | []() | _ | _ | 4 |
+| Guoqiang Li | [witgo](https://github.com/witgo) | _ | _ | 4 |
+| Heart to bodhi | []() | _ | _ | 4 |
+| Hongqiang Yang | []() | _ | _ | 4 |
+| Joe | []() | _ | _ | 4 |
+| Li Peng Hui | []() | _ | _ | 4 |
+| Liang She | []() | _ | _ | 4 |
+| Qingmiao Yu | []() | _ | _ | 4 |
+| Shaomin Ji | [wukong1992](https://github.com/wukong1992) | _ | 12 | 4 |
+| Shuai Chen | []() | _ | _ | 4 |
+| Songhe Fu | []() | _ | _ | 4 |
+| Tingqin Zhao | []() | _ | _ | 4 |
+| Tingqing Liu | []() | _ | _ | 4 |
+| Wei Liu | []() | _ | _ | 4 |
+| Xinchun Wang | []() | _ | _ | 4 |
+| Yang Lan | []() | _ | _ | 4 |
+| Yuan Lin | []() | _ | _ | 4 |
+| lisa | []() | _ | _ | 4 |
+| lucaspeng12138 | [lucaspeng12138](https://github.com/lucaspeng12138) | _ | 15 |  3 |
+| ruiliang | [liangrui1988](https://github.com/liangrui1988) | _ | _ | 3 |
+| Ray Gao | [hairongGao](https://github.com/hairongGao) | _ | _ | 1 |
+| Sansiro Wang | [SansiroWang](https://github.com/SansiroWang) | _ | _ | 1 |
+| Tanmay Krishna | [Aka-shi](https://github.com/Aka-shi) | _ | _ | 1 |
+| lichar-cheng | [lichar-cheng](https://github.com/lichar-cheng) | _ | _ | 1 |
+| yoketong-t | [yoketong-t](https://github.com/yoketong-t) | _ | _ | 1 |
 
 
-| Bing Zheng | [bzheng888](https://github.com/bzheng888) | 45 | 65 | 61 |
-| Dongdong Lv| [ldd91](https://github.com/ldd91) | 25 | 0 | 20 |
-| Liwei Wang | [jffree](https://github.com/jffree) | 41 | 19 | 17 |
-| Curt Hu| [BlueStalker](https://github.com/BlueStalker) | 20 | 0 | 20 |
-| Qingsong Liu| []() | 20 | 0 | 20 |
-| Yaolong Liu| [Yaolong Liu](https://github.com/codings-dan) | 92| 10 | 11 |
-| Qianxi Zhang| | 0 | 0 | 20 |
-| Jackson Wang| [Jackson Wang](https://github.com/Jackson-Wang-7) | 0 | 6 | 19 |
-| Tao He | [Tao He](https://github.com/sighingnow) | 0 | 11 | 10 |
-| ccy00808 | [ccy00808](https://github.com/ccy00808) | 0 | 0 | 11 |
-| Tom Lee| [tomscut](https://github.com/tomscut) | 10 | 0 | 10 |
-| Jieliang Li| [l-shen](https://github.com/ljl1988com) | 10 | 25 | 5 |
-| Peijie Zhou| [lilyzhoupeijie](https://github.com/lilyzhoupeijie) | 8 | 57 | 4 |
-| Bingxing Liu| [qiuyuren](https://github.com/liubingxing) | 1 | 5 | 5 |
-|Ao Wang| [wangao1236](https://github.com/wangao1236) | 0 | 0 | 10 |
-| Zhichao Zhang | [zzcclp](https://github.com/zzcclp) |0 | 0 | 6 |
-| Yazheng Chen| [Chen YaZheng](https://github.com/cyz14) | 0 | 5 | 5 |
-| Jin Zhou| [Zhoujin](https://github.com/Xaprice) | 0 | 5 | 5 |
-| striverpan| [striverpan](https://github.com/striverpan) | 0 | 0 | 5 |
-|Paulino Calderon | [cldrn](https://github.com/cldrn) |0 | 0| 5|
-| Xingmao Zheng|[]() | 0 | 0 | 4 |
-| Dong Meng| []() | 0 | 20 | 0 |
-| Karthikyan Rajandra| []() | 0 | 20 | 0 |
-| Yantao Xue| [Yantao xue](https://github.com/jhonxue) | 0 | 15 | 0 |
-| Zheng Han| [jayzhenghan](https://github.com/jayzhenghan) | 0 | 13 | 0 |
-| Haobo Zhang| [hfutatzhanghb](https://github.com/hfutatzhanghb) | 2 | 11 | 0|
-| Martin Grigorov | [martin-g](https://github.com/martin-g) | 0 | 10 |0|
-| Jeff R| [Jeff.r](https://github.com/StefanXiepj) | 0 | 5 | 0 |
-| adol001| [adol001](https://github.com/adol001) | 0 | 4 | 0 |
-| Yunlong Kong| [BUPTAnderson](https://github.com/BUPTAnderson) | 0 | 20 | 0 |
-| Nan Lu| [lunan517](https://github.com/lunan517) | 11 | 5 | 0 |
-| Yili Luo| [iluoeli](https://github.com/iluoeli) | 5 | 0 | 0 |
-| Ke Wang| [kewang1024](https://github.com/kewang1024) | 0 | 20 | 0 |
-| Raymond Xu| []() | 0 | 20 | 0 |
-| Vino Yang| []() | 0 | 20 | 0 |
-| Vinoth Chandar| []() | 0 | 20 | 0 |
-| Xiaowen Wu| [EveyWu](https://github.com/EveyWu) | 0 | 20 | 0 |
-| Zhenyu Song| []() | 0 | 20 | 0 |
-| Jie Lu| [lujiefsi](https://github.com/lujiefsi) | 0 | 10 | 0 |
-| Ryan Zang| [ryantotti](https://github.com/ryantotti) | 0 | 10 | 0 |
-| Hui Fei| [ferhui](https://github.com/ferhui) | 0 | 6 | 0 |
-| Darryl Ouye| [sumokiama](https://github.com/sumokiama) | 5 | 0 | 0|
-| Yang Yu| [yuyang733](https://github.com/yuyang733) | 1 | 0 | 0|
-| Zhizheng Pan| []() | 0 | 0 | 0 |
-| Steven Cho| [Stevenchooo](https://github.com/Stevenchooo) | 0| 0 | 0 |
-| Frank Hu| [frankobe](https://github.com/frankobe) | 0 | 0 | 0 |
-| Qinghua Kuang| [kqhzz](https://github.com/kuszz) | 0 | 0 | 0 |
+
 
 
 
