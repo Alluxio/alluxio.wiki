@@ -148,16 +148,16 @@ Alluxio Project Management Committee (PMC)
 
 |      Name      |  Github Profile | Score (Jan) | Score (Feb) | Score (Mar) |
 |:--------------:|----------------:|------------:|------------:|------------:|
-| Xi Chen | [xichen01](https://github.com/xichen01) | _ | 15 | 70 |
+| Xi Chen | [xichen01](https://github.com/xichen01) | 38 | 15 | 70 |
 | Lei Li | []() | _ | _ | 60 |
-| Baolong Mao| [maobaolong](https://github.com/maobaolong) | _ | 35 | 56 |
-| Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | _ | _ | 51 |
-| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | _ | _ | 51 |
-| Nizifan | [Nizifan](https://github.com/Nizifan) | _ | _ | 46 |
+| Baolong Mao| [maobaolong](https://github.com/maobaolong) | 51 | 35 | 56 |
+| Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | 17 | 6 | 51 |
+| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 6 | _ | 51 |
+| Nizifan | [Nizifan](https://github.com/Nizifan) | 3 | _ | 46 |
 | Feifei Cai | [ffcai](https://github.com/ffcai) | _ | _ | 40 |
-| Kevin Cai | [kevincai](https://github.com/kevincai) | _ | _ | 31 |
+| Kevin Cai | [kevincai](https://github.com/kevincai) | 6 | 1 | 31 |
 | YorkJ | [YorkJ](https://github.com/yorkj) | _ | _ | 25 |
-| dtb | [flaming archer](https://github.com/flaming-archer) | _ | _ | 25 |
+| dtb | [flaming archer](https://github.com/flaming-archer) | 21 | _ | 25 |
 | Changsheng Gu | []() | _ | _ | 24 |
 | yangy | [harris233](https://github.com/harris233) | _ | _ | 21 |
 | Zheng Wang | []() | _ | _ | 20 |
@@ -168,15 +168,15 @@ Alluxio Project Management Committee (PMC)
 | Yuchen Fan| [adios666](https://github.com/adios666) | _ | _ | 20 |
 | Zifan Ni | []() | _ | _ | 20 |
 | heyingquan0030 | [heyingquan0030](https://github.com/heyingquan0030) | _ | _ | 20 |
-| Lei Qian | [qian0817](https://github.com/qian0817) | _ | _ | 15 |
+| Lei Qian | [qian0817](https://github.com/qian0817) | 10 | _ | 15 |
 | Hainan Zhao | []() | _ | _ | 12 |
 | Jack | [IDJack](https://github.com/IDJack) | _ | _ | 10 |
 | jier | [kyo-tom](https://github.com/kyo-tom) | _ | _ | 10 |
 | Jianxiang Liang | []() | _ | _ | 8 |
-| Lingyu Zhu | [lynus](https://github.com/lynus) | _ | 40 | 8 |
-| Zhaoming Chen | []() | _ | _ | 8 |
+| Lingyu Zhu | [lynus](https://github.com/lynus) | 2 | 40 | 8 |
+| Zhaoming Chen | []() | _ | 4 | 8 |
 | Binyang Li| [Binyang2014](https://github.com/Binyang2014) | _ | _ | 5 |
-| Chenliang Lu| [yabola](https://github.com/yabola) | _ | 10 | 5 |
+| Chenliang Lu| [yabola](https://github.com/yabola) | 5 | 10 | 5 |
 | Archon | []() | _ | _ | 4 |
 | Guoqiang Li | [witgo](https://github.com/witgo) | _ | _ | 4 |
 | Heart to bodhi | []() | _ | _ | 4 |
@@ -185,7 +185,7 @@ Alluxio Project Management Committee (PMC)
 | Li Peng Hui | []() | _ | _ | 4 |
 | Liang She | []() | _ | _ | 4 |
 | Qingmiao Yu | []() | _ | _ | 4 |
-| Shaomin Ji | [wukong1992](https://github.com/wukong1992) | _ | 12 | 4 |
+| Shaomin Ji | [wukong1992](https://github.com/wukong1992) | 3 | 12 | 4 |
 | Shuai Chen | []() | _ | _ | 4 |
 | Songhe Fu | []() | _ | _ | 4 |
 | Tingqin Zhao | []() | _ | _ | 4 |
@@ -196,7 +196,7 @@ Alluxio Project Management Committee (PMC)
 | Yuan Lin | []() | _ | _ | 4 |
 | lisa | []() | _ | _ | 4 |
 | lucaspeng12138 | [lucaspeng12138](https://github.com/lucaspeng12138) | _ | 15 |  3 |
-| ruiliang | [liangrui1988](https://github.com/liangrui1988) | _ | _ | 3 |
+| ruiliang | [liangrui1988](https://github.com/liangrui1988) | 1 | _ | 3 |
 | Ray Gao | [hairongGao](https://github.com/hairongGao) | _ | _ | 1 |
 | Sansiro Wang | [SansiroWang](https://github.com/SansiroWang) | _ | _ | 1 |
 | Tanmay Krishna | [Aka-shi](https://github.com/Aka-shi) | _ | _ | 1 |
