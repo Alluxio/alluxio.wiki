@@ -166,7 +166,6 @@ Alluxio Project Management Committee (PMC)
 | Jinhui Li | []() | _ | _ | 20 |
 | Kan Zhao | []() | _ | _ | 20 |
 | Yuchen Fan| [adios666](https://github.com/adios666) | _ | _ | 20 |
-| Zifan Ni | []() | _ | _ | 20 |
 | heyingquan0030 | [heyingquan0030](https://github.com/heyingquan0030) | _ | _ | 20 |
 | Lei Qian | [qian0817](https://github.com/qian0817) | 10 | _ | 15 |
 | Hainan Zhao | []() | _ | _ | 12 |
@@ -230,7 +229,7 @@ Alluxio Project Management Committee (PMC)
 | githubjianli | []() | _ | 1 | _ |
 | Tao Liu | []() | 30 | _ | _ |
 | Fanbo Nie | []() | 20 | _ | _ |
-| Pan Liu | []() | 20 | _ | _ |
+| Pan Liu | [liupan664021](https://github.com/liupan664021) | 20 | _ | _ |
 | Yuhui Luo | []() | 20 | _ | _ |
 | liuyongqing | [liuyongqing](https://github.com/liuyongqing) | 11 | _ | _ |
 | Dachuan Wang | []() | 10 | _ | _ |
