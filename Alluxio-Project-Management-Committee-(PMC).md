@@ -158,7 +158,7 @@ Alluxio Project Management Committee (PMC)
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 1 | 51 | 21 |
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | 4 | _ | 20 |
 | Dongdong Lv | [Idd91](https://github.com/Idd91) | _ | _ | 20 |
-| Richard | [Sucran](httsp://github.com/Sucran) | _ | _ | 20 |
+| Richard | [Sucran](https://github.com/Sucran) | _ | _ | 20 |
 | Yuhui Luo | []() | _ | _ | 20 |
 | Baolong Mao| [maobaolong](https://github.com/maobaolong) | 35 | 56 | 16 |
 | Lei Qian | [qian0817](https://github.com/qian0817) | _ | 15 | 15 |
