@@ -153,7 +153,7 @@ Alluxio Project Management Committee (PMC)
 | Liwei Wang | [jffree](https://github.com/jffree) | _ | _ | 30 |
 | Pengfei Chang | []() | _ | _ | 30 |
 | Yunlong Kong | [BUPTAnderson](https://github.com/BUPTAnderson) | _ | _ | 30 |
-| Akun Xiang | | []()| _ | _ | 25 |
+| Akun Xiang | []()| _ | _ | 25 |
 | Rong Gu | [RongGu](https://github.com/RongGu) | _ | _ | 25 |
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 1 | 51 | 21 |
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | 4 | _ | 20 |
