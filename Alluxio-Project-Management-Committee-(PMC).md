@@ -168,7 +168,8 @@ Alluxio Project Management Committee (PMC)
 | Heart to bodhi | []() | 4 | 8 |
 | Joe | []() | 4 | 8 |
 | cangyin | [cangyin](https://github.com/cangyin) | _ | 7 |
-| lucaspeng12138 | [lucaspeng12138](https://github.com/lucaspeng12138) | 3 | 6 | secfree | [secfree](https://github.com/secfree) | _ | 6 |
+| lucaspeng12138 | [lucaspeng12138](https://github.com/lucaspeng12138) | 3 | 6 |
+| secfree | [secfree](https://github.com/secfree) | _ | 6 |
 | Chen Liang | [chliang71](https://github.com/chliang71) | 20 | 5 |
 | Dachuan Wang | []() | _ | 5 |
 | Justin Chen | [jchen8460](https://github.com/jchen8460) | _ | 5 |
