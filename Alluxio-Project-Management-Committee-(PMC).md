@@ -149,9 +149,9 @@ Alluxio Project Management Committee (PMC)
 |      Name      |  Github Profile | Score (Mar) | Score (Apr) | Score (Jun) |
 |:--------------:|----------------:|------------:|------------:|------------:|
 | Baolong Mao| [maobaolong](https://github.com/maobaolong) | 56 | 16 | 63 |
+| Xi Chen | [xichen01](https://github.com/xichen01) | 70 | 87 | 45 |
 | Zhichao Zhang | [zzcclp](https://github.com/zzcclp) | _ | _ | 45 |
 | Zhaoming Chen | []() | 8 | _ | 28 | 
-| Xi Chen | [xichen01](https://github.com/xichen01) | 70 | 87 | 25 |
 | Yanbin Zhang | []() | _ | _ | 24 |
 | Yang Yang | []() | _ | _ | 24 |
 | Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe)  | 51 | _ | 23 |
