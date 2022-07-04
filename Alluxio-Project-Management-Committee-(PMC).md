@@ -109,7 +109,7 @@ Alluxio Project Management Committee (PMC)
 |----------|:-------------:|------:|-----------------------------:|
 | 1 |  Calvin Jia | [calvinjia](https://github.com/calvinjia) | Google |
 | 2 |    Bin Fan   |   [apc999](https://github.com/apc999) | Alluxio |
-| 3 | Andrew Audiber |    [aaudiber](https://github.com/aaudiber) | Google |
+| 3 | Andrew Audibert |    [aaudiber](https://github.com/aaudiber) | Google |
 | 4 | Haoyuan Li |    [haoyuan](https://github.com/haoyuan) | Alluxio |
 | 5 | Gene Pang |    [gpang](https://github.com/gpang) | Databricks |
 | 6 | Jiri Simsa |    [jsimsa](https://github.com/jsimsa) | Google |
