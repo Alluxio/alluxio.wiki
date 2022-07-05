@@ -144,7 +144,7 @@ Alluxio Project Management Committee (PMC)
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | Tencent |
 
 
-## Top Contributors of the Month (Jan, Feb, Mar 2022)
+## Top Contributors of the Month (Mar, Apr, Jun 2022)
 
 |      Name      |  Github Profile | Score (Mar) | Score (Apr) | Score (Jun) |
 |:--------------:|----------------:|------------:|------------:|------------:|
