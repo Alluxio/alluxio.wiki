@@ -2,7 +2,7 @@ Alluxio core team is currently maintaining regular meetings with community users
 
 - Dev sync on "Running AI workloads on Alluxio" every other week. In this meeting, Alluxio developers discuss issues when running ML/AI workloads on top of Alluxio. 
 - Dev sync on "Running Presto workloads on Alluxio" every other week. This meeting focuses on issues running Presto analytics on Alluxio.
-- Dev sync on "Core Alluxio Issues" every week. This meeting focuses on the development of Alluxio core components, like scalability, performance and etc.
+- Dev sync on "Core Alluxio Issues" every week. In this meeting people discuss feature requests/issues/improvements of Alluxio core components.
 
 In these meetings, users often report their issues and developers also update their progress in feature development and issue fix.
 See meeting notes below.
