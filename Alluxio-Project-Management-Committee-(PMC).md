@@ -162,7 +162,7 @@ Alluxio Project Management Committee (PMC)
 | XuanlinGuan | [XuanlinGuan](https://github.com/XuanlinGuan) | _ | _ | 11 |
 | Akun Xiang | []() | _ | _ | 10 |
 | Chen Wang | []() | _ | _ | 10 |
-| Chenyu Fan | []]() | _ | _ | 10 |
+| Chenyu Fan | []() | _ | _ | 10 |
 | Huan Cao | []() | _ | _ | 10 |
 | Huawei Li | []() | _ | _ | 10 |
 | Hui Fei | [ferhui](https://github.com/ferhui) | _ | _ | 10 |
