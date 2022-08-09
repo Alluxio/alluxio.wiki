@@ -148,47 +148,46 @@ Alluxio Project Management Committee (PMC)
 
 |      Name      |  Github Profile | Score (May) | Score (Jun) | Score (Jul) |
 |:--------------:|----------------:|------------:|------------:|------------:|
-| Baolong Mao | [maobaolong](https://github.com/maobaolong) | 63 | 61 | 56 |
-| Zhengyu Chen  | []() | _ | _ | 40 |
+| Baolong Mao | [maobaolong](https://github.com/maobaolong) | 63 | 71 | 108 |
+| Zhaoqun Deng | [secfree](https://github.com/secfree) | 17 | 35 | 43 |
+| Xiaoye Wang | []() | _ | _ | 40 |
 | Wei Deng | []() | _ | _ | 35 |
-| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 1 | 28 | 32 |
+| Yanbin Zhang | [singer-bin](https://github.com/singer-bin) | 39 | 20 | 35 |
+| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 1 | 28 | 35 |
 | Peng Jie | []() | _ | _ | 25 |
-| Zhaoqun Deng | [secfree](https://github.com/secfree) | 17 | 35 | 21 |
+| XuanlinGuan | [XuanlinGuan](https://github.com/XuanlinGuan) | _ | _ | 22 |
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | 25 | 10 | 20 |
-| Chunlin Zhao | []() | _ | _ | 20 |
-| Yanbin Zhang | [singer-bin](https://github.com/singer-bin) | 39 | 20 | 20 |
+| Chen Liang | [chliang71](https://github.com/chliang71) | 40 | _ | 20 | 
+| Jian Li | []() | _ | 4 | 20 | 
+| Qisheng | []() | _ | _ | 20 |
+| Yanbing Zhang | []() | _ | _ | 20 |
+| Zhengyu Chen  | []() | _ | _ | 20 |
 | Kan Zhao | []() | _ | _ | 16 |
+| LiuJiahao0001 | [LiuJiahao0001](https://github.com/LiuJiahao0001) | _ | _ | 15 |
 | Xinli Shang | [shangxinli](https://github.com/shangxinli) | _ | 25 | 15 |
-| XuanlinGuan | [XuanlinGuan](https://github.com/XuanlinGuan) | _ | _ | 11 |
-| Akun Xiang | []() | _ | _ | 10 |
 | Chen Wang | []() | _ | _ | 10 |
 | Chenyu Fan | []() | _ | _ | 10 |
-| Huan Cao | []() | _ | _ | 10 |
+| Chunlin Zhao | []() | _ | _ | 10 |
 | Huawei Li | []() | _ | _ | 10 |
-| Hui Fei | [ferhui](https://github.com/ferhui) | _ | _ | 10 |
-| Hui Liu | []() | _ | _ | 10 |
-| Jin Zhou | [Xaprice](https://github.com/Xaprice) | _ | _ | 10 |
-| Ke Wang | [kewang1024](https://github.com/kewang1024) | _ | _ | 10 |
-| LiuJiahao0001 | [LiuJiahao0001](https://github.com/LiuJiahao0001) | _ | _ | 10 |
-| Luo Li | []() | _ | _ | 10 |
-| Mike Ferguson | []() | _ | _ | 10 |
-| Qingwu Fu | [JulySouthWind](https://github.com/JulySouthWind) | _ | 26 | 10 |
-| Xiyang Qu | []() | _ | _ | 10 |
+| LingBin | [lingbin](https://github.com/lingbin) | 5 | 20 | 10 |
+| Pan Liu | [liupan664021](https://github.com/liupan664021) | _ | _ | 10 |
+| Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | 1 | 5 | 10 |
 | Yuchen Fan | [adios666](https://github.com/adios666) | _ | _ | 10 |
 | CandyCloud | []() | _ | _ | 8 |
 | Q | []() | _ | _ | 8 |
 | Lei Qian | [qian0817](https://github.com/qian0817) | 6 | _ | 6 |
 | Yang Yang | [harris233](https://github.com/harris233) | 24 | 25 | 6 |
 | xuen | [bigbigxu](https://github.com/bigbigxu) | _ | _ | 6 |
-| Bob Bai | [bobbai00](https://github.com/bobbai00) | _ | _ | 5 |
 | Byron Zhang | [packageman](https://github.com/packageman) | _ | 1 | 5 |
 | Dachuan Wang | []() | _ | _ | 5 |
 | Dongdong Lv | [Idd91](https://github.com/Idd91) | _ | 10 | 5 |
-| LingBin | [lingbin](https://github.com/lingbin) | 5 | 20 | 5 |
-| Shuai Wuyue | [shuaiwuyue](https://github.com/shuaiwuyue) | _ | _ | 5 |
+| Frank Hu | [frankobe](https://github.com/frankobe) | _ | _ | 5 |
+| Omid | []() | 5 | 5 | 5 |
+| Teyza Ponce | []() | _ | _ | 5 |
 | Wei Guo | []() | _ | _ | 5 |
 | Yang Che | [cheyang](https://github.com/cheyang) | 2 | _ | 5 |
-| Withered Wood | [witheredwood](https://github.com/witheredwood) | _ | 20 | 5 |
+| adol001 | [adol001](https://github.com/adol001) | _ | 16 | 5|
+| witheredwood | [witheredwood](https://github.com/witheredwood) | _ | 20 | 5 |
 | xpbob | [xpbob](https://github.com/xpbob) | _ | 10 | 5 |
 | Yiichan | []() | _ | 12 | 5 |
 | Amos | []() | _ | _ | 4 |
@@ -203,6 +202,7 @@ Alluxio Project Management Committee (PMC)
 | Abid Mohammed | [abmo-x](https://github.com/abmo-x) | _ | _ | 1 |
 | Angel Aleksandrov | []() | _ | _ | 1 |
 | Cathy | []() | _ | _ | 1 |
+| Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe) | 42 | 6 | 1 | 
 | Kostadin Georgiev | []() | _ | _ | 1 |
 | Liang Huang | []() | _ | _ | 1 |
 | Qing Zhao | []() | _ | _ | 1 |
@@ -213,18 +213,14 @@ Alluxio Project Management Committee (PMC)
 | liuweibin6566396837 | [liuweibin6566396837](https://github.com/liuweibin6566396837) | _ | _ | 1 |
 | ruiliang | [liangrui1988](https://github.com/liangrui1988) | 1 | 3 | 1 |
 | Joseph Kandatilparambil | []() | _ | 20 | _ |
-| adol001 | [adol001](https://github.com/adol001) | _ | 16 | _ |
 | Darryl Ouye | [sumokiama](https://github.com/sumokiama) | _ | 12 | _ |
 | Yaolong Liu | [codings-dan](https://github.com/codings-dan) | _ | 10 | _ |
 | Zijie Lu | [TszKitLo40](https://github.com/TszKitLo40) | _ | 10 | _ |
 | Kan Wu | []() | _ | 8 | _ |
 | ni wang | [uniqueni](https://github.com/uniqueni) | _ | 8 | _ | 
-| Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe) | 42 | 6 | _ | 
 | Jazz Wang | []() | _ | 5 | _ |
 | Lu Wang | []() | _ | 5 | _ |
 | Lu Zheng | []() | _ | 5 | _ |
-| Omid | []() | 5 | 5 | _ |
-| Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | 1 | 5 | _ |
 | Tom Lee | [tomscut](https://github.com/tomscut) | _ | 5 | _ | 
 | dengweisysu | [dengweisysu](https://github.com/dengweisysu) | _ | 5 | _ | 
 | jasondrogba | [jasondrogba](https://github.com/jasondrogba) | _ | 5 | _ |
@@ -232,7 +228,6 @@ Alluxio Project Management Committee (PMC)
 | Binbin Ma | []() | _ | 4 | _ |
 | David Handelman | []() | _ | 4 | _ |
 | Fahim Tahmid Chowdhury | []() | _ | 4 | _ |
-| Jian Li | []() | _ | 4 | _ | 
 | Liu Yd | []() | _ | 4 | _ |
 | Sven Teresniak | []() | _ | 4 | _ |
 | Vasista Polali | []() | 20 | 4 | _ |
@@ -246,7 +241,6 @@ Alluxio Project Management Committee (PMC)
 | xuanlang | [xuanlang](https://github.com/xuanlang) | _ | 1 | _ |
 | XiChen | [xichen01](https://github.com/xichen01) | 45 | _ | _ |
 | Zhichao Zhang | [zzcclp](https://github.com/zzcclp) | 45 | _ | _ |
-| Chen Liang | [chliang71](https://github.com/chliang71) | 40 | _ | _ | 
 | Zhaoming Chen | []() | 28 | _ | _ |
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | 25 | _ | _ |
 | Alexander Leibzon | []() | 20 | _ | _ |
