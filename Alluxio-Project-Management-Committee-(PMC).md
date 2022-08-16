@@ -142,6 +142,8 @@ Alluxio Project Management Committee (PMC)
 |:-------------:|------:|-----------------------------:|
 |  Yaolong Liu | [codings-dan](https://github.com/codings-dan)| Tencent |
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | Tencent |
+| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | Shopee |
+
 
 
 ## Top Contributors of the Month (May, Jun, Jul 2022)
