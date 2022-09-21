@@ -150,23 +150,23 @@ Alluxio Project Management Committee (PMC)
 
 |      Name      |  Github Profile | Score (Jun) | Score (Jul) | Score (Aug) |
 |:--------------:|----------------:|------------:|------------:|------------:|
+| Baolong Mao | [maobaolong](https://github.com/maobaolong) | 71 | 108 | 66 |
+| Zhaoqun Deng | [secfree](https://github.com/secfree) | 35 | 43 | 63 |
 | Akun Xiang | []() | _ | _ | 45 |
 | Q | []() | _ | 8 | 44 |
-| Baolong Mao | [maobaolong](https://github.com/maobaolong) | 71 | 108 | 36 |
+| Lei Qian | [qian0817](https://github.com/qian0817) | _ | 6 | 37 |
 | Kan Zhao | []() | _ | 16 | 32 |
-| Zhaoqun Deng | [secfree](https://github.com/secfree) | 35 | 43 | 32 |
-| Lei Qian | [qian0817](https://github.com/qian0817) | _ | 6 | 31 |
 | Chaoyang Li | []() | _ | _ | 25 |
+| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 28 | 35 | 25 |
 | Mengyu Hu | []() | _ | 2 | 22 |
-| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 28 | 35 | 20 |
 | Songhe Fu | []() | _ | _ | 20 |
 | XuanlinGuan | [XuanlinGuan](https://github.com/XuanlinGuan) | _ | 22 | 20 |
 | Yanbin Zhang | [singer-bin](https://github.com/singer-bin) | 20 | 35 | 20 |
-| JiashengLin | [amosannn](https://github.com/amosannn) | _ | _ | 16 |
-| LingBin | [lingbin](https://github.com/lingbin) | 20 | 10 | 12 |
+| JiashengLin | [amosannn](https://github.com/amosannn) | _ | _ | 17 |
+| Dachuan Wang | []() | _ | 5 | 16 |
+| Bin Ling | [lingbin](https://github.com/lingbin) | 20 | 10 | 13 |
 | grant | []() | _ | _ | 12 |
-| Dachuan Wang | []() | _ | 5 | 10 |
-| LDawn | [LDawns](https://github.com/LDawns) | _ | _ | 10 |
+| Li Simian | [LDawns](https://github.com/LDawns) | _ | _ | 10 |
 | Peng Lei | []() | _ | _ | 10 |
 | Sonal Aggarwal | []() | _ | _ | 6 |
 | Bob Bai | [bobbai00](https://github.com/bobbai00) | _ | _ | 5 |
@@ -192,7 +192,6 @@ Alluxio Project Management Committee (PMC)
 | WWQ | [wwq2333](https://github.com/wwq2333) | _ | _ | 2 |
 | Xuefeng Shao | [shaoxuefeng](https://github.com/shaoxuefeng) | _ | _ | 2 |
 | shi wang | []() | _ | _ | 2 |
-| Bin Ling | []() | _ | _ | 1 |
 | David Handelman | []() | 4 | _ | 1 |
 | Dimiter Dimitriev | []() | _ | 2 | 1 |
 | Gary Shen CN | []() | _ | 2 | 1 |
