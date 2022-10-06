@@ -185,7 +185,7 @@ Alluxio Project Management Committee (PMC)
 | Chaoyang Li | []() | _ | 25 | 5 |
 | Cora Iberkleid | []() | _ | _ | 5 |
 | Diana Woodbridge | []() | _ | _ | 5 |
-| Fokko Driesprong | [Fokko](https://github.com/Fokko] | _ | _ | 5 |
+| Fokko Driesprong | [Fokko](https://github.com/Fokko) | _ | _ | 5 |
 | Gabri Brodi | []() | _ | _ | 5 |
 | Hao Cheng | []() | _ | _ | 5 |
 | Hui Fei | [ferhui](https://github.com/ferhui) | _ | _ | 5 |
