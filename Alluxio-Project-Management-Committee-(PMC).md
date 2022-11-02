@@ -151,7 +151,7 @@ Alluxio Project Management Committee (PMC)
 |      Name      |  Github Profile | Score (Jul) | Score (Aug) | Score (Sep) |
 |:--------------:|----------------:|------------:|------------:|------------:|
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 35 | 25 | 76 |
-| Zhaoqun Deng | [secfree](https://github.com/secfree) | 43 | 63 | 35 |
+| Zhaoqun Deng | [secfree](https://github.com/secfree) | 43 | 63 | 45 |
 | Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | 10 | _ | 34 |
 | Yanbin Zhang | [singer-bin](https://github.com/singer-bin) | 35 | 20 | 27 |
 | Wuyue Shuai | []() | _ | _ | 25 |
