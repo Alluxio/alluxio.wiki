@@ -194,7 +194,7 @@ Alluxio Project Management Committee (PMC)
 | Ziyue Guan | []() | _ | _ | 1 |
 | cameronwood611 | [Cameronwood611](https://github.com/Cameronwood611) | _ | _ | 1 |
 | kay.l | [takersk](https://github.com/takersk) | _ | 1 | 1 |
-| Wuyue Shuai | []() | _ | 25 | _ |
+| Wuyue Shuai | [shauiwuyue](https://github.com/shuaiwuyue) | _ | 25 | _ |
 | Bin Ling | [lingbin](https://github.com/lingbin) | 13 | 20 | _ |
 | Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe) | _ | 20 | _ |
 | Charlie Yang | []() | _ | 20 | _ |
