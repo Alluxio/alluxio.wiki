@@ -1,0 +1,1 @@
+We privode keep compatibility with old version alluxio service and client within a big version(Alluxio-BIG_VERSION-SMALL_VERSION-FIX_VERSION).
