@@ -1,4 +1,4 @@
-We provide compatibility with old version alluxio service and client within a big version(Alluxio-BIG_VERSION-SMALL_VERSION-TINY_VERSION), so that we can support user `rolling upgrade` clients, workers and masters through `multiply thread` in the same period.
+We provide compatibility with old version alluxio service and client within a big version(`Alluxio-BIG_VERSION-SMALL_VERSION-TINY_VERSION`), so that we can support user `rolling upgrade` clients, workers and masters through `multiply thread` in the same period.
 
 Concretely, we should keep the old behavior work with the original configuration under the following situation.
 
