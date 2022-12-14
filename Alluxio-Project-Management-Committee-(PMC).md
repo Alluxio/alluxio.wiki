@@ -257,5 +257,5 @@ Alluxio Project Management Committee (PMC)
 | Rachana K P | []() | 1 | _ | _ |
 | Ying Zhao | [flyhighzy](https://github.com/flyhighzy) | 1 | _ | _ |
 | pidan young | []() |1 | _ | _ |
-| uniqueZt | [uniqueZt](https://github.com/uniqueZt) 1 | _ | _ |
+| uniqueZt | [uniqueZt](https://github.com/uniqueZt)| 1 | _ | _ |
 | wubiao | [wubiaoi](https://github.com/wubiaoi) | 1 | _ | _ |
