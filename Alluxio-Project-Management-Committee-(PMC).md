@@ -151,7 +151,7 @@ Alluxio Project Management Committee (PMC)
 |      Name      |  Github Profile | Score (Oct) | Score (Nov) | Score (Dec) |
 |:--------------:|----------------:|------------:|------------:|------------:|
 | jianghuazhu | [jianghuazhu](https://github.com/jianghuazhu) | _ | _ | 122 |
-| Kaijie Chen | [ckj996](https://github.com/ckj996) | _ | 10 | 50 |
+| Kaijie Chen | [kaijchen](https://github.com/kaijchen) | _ | 10 | 50 |
 | Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | 4 | _ | 35 |
 | Baolong Mao | [maobaolong](https://github.com/maobaolong) | 77 | 27 | 27 |
 | Zhaoqun Deng | [secfree](https://github.com/secfree) | 21 | 10 | 26 |
