@@ -146,7 +146,7 @@ Alluxio Project Management Committee (PMC)
 
 
 
-## Top Contributors of the Month (Oct, Nov, Dec 2022)
+## Top Contributors of the Month
 
 |      Name      |  Github Profile | Score (Oct) | Score (Nov) | Score (Dec) |
 |:--------------:|----------------:|------------:|------------:|------------:|
