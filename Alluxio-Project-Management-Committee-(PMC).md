@@ -162,7 +162,7 @@ Alluxio Project Management Committee (PMC)
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 17 | 70 | 5 |
 | Lucas | [lucaspeng12138](https://github.com/lucaspeng12138) | _ | 5 | 5 |
 | Vimal | [vimalKeshu](https://github.com/vimalKeshu) | 2 | 25 | 5 |
-| Yang Yang | [harris233](https://github.com/​​harris233) | _ | 20 | 5 |
+| Yang Yang | [harris233](https://github.com/harris233) | _ | 20 | 5 |
 | zhigang huang | [zerorclover](https://github.com/zerorclover) | 5 | _ | 5 |
 | WWQ | [wwq2333](https://github.com/wwq2333) | _ | _ | 1 |
 | andyzheung | [andyzheung](https://github.com/andyzheung) | _ | _ | 1 |
