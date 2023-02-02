@@ -148,73 +148,52 @@ Alluxio Project Management Committee (PMC)
 
 ## Top Contributors of the Month
 
-|      Name      |  Github Profile | Score (Oct) | Score (Nov) | Score (Dec) |
+|      Name      |  Github Profile | Score (Nov) | Score (Dec) | Score (Jan) |
 |:--------------:|----------------:|------------:|------------:|------------:|
-| jianghuazhu | [jianghuazhu](https://github.com/jianghuazhu) | _ | _ | 122 |
-| Kaijie Chen | [kaijchen](https://github.com/kaijchen) | _ | 10 | 50 |
-| Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | 4 | _ | 35 |
-| Baolong Mao | [maobaolong](https://github.com/maobaolong) | 77 | 27 | 27 |
-| Zhaoqun Deng | [secfree](https://github.com/secfree) | 21 | 10 | 26 |
-| Chuanying Chen | []() | _ | _ | 20 |
-| Yuchen Fan | []() | _ | _ | 20 |
-| Lei Qian | [qian0817](https://github.com/qian0817) | 15 | 16 | 15 |
-| humengyu | [humengyu2012](https://github.com/humengyu2012) | _ | _ | 6 |
-| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 17 | 70 | 5 |
-| Lucas | [lucaspeng12138](https://github.com/lucaspeng12138) | _ | 5 | 5 |
-| Vimal | [vimalKeshu](https://github.com/vimalKeshu) | 2 | 25 | 5 |
-| Yang Yang | [harris233](https://github.com/harris233) | _ | 20 | 5 |
-| zhigang huang | [zerorclover](https://github.com/zerorclover) | 5 | _ | 5 |
-| WWQ | [wwq2333](https://github.com/wwq2333) | _ | _ | 1 |
-| andyzheung | [andyzheung](https://github.com/andyzheung) | _ | _ | 1 |
-| mjh | [mjh568412187](https://github.com/mjh568412187) | _ | _ | 1 |
-| zhen1030 | [zhen1030](https://github.com/zhen1030) | _ | _ | 1 |
-| Shuaibing Zhao | [StephenRi](https://github.com/StephenRi) | _ | 69 | _ |
-| yiichan | [YichuanSun](https://github.com/YichuanSun) | 5 | 25 | _ |
-| jianghuazhu | [jianghuazhu](https://github.com/jianghuazhu) | _ | 11 | _ |
-| chunxiaozheng | [chunxiaozheng](https://github.com/chunxiaozheng) | _ | 10 | _ |
-| kqhzz | [kuszz](https://github.com/kuszz) | _ | 6 | _ |
-| Chengyu Liu | [chengyu-l](https://github.com/chengyu-l) | _ | 5 | _ |
-| Yaolong Liu | [codings-dan](https://github.com/codings-dan) | _ | 5 | _ |
-| Wei Deng | [dengweisysu](https://github.com/dengweisysu) | _ | 5 | _ |
-| link89 | [link89](https://github.com/link89) | _ | 5 | _ |
-| tokingHong | [tokingHong](https://github.com/tokingHong) | _ | 2 | _ |
-| Eric.Zhang | [ElapsedSoul](https://github.com/ElapsedSoul) | _ | 1 | _ |
-| TomPkuer | [TomPkuer](https://github.com/TomPkuer) | _ | 1 | _ |
-| donghaku | [donghucey](https://github.com/donghucey) | _ | 1 | _ |
-| shaolei7788 | [shaolei7788](https://github.com/shaolei7788) | _ | 1 | _ |
-| Ahaxian | []() | 40 | _ | _ |
-| Yanbin Zhang | [singer-bin](https://github.com/singer-bin) | 26 | _ | _ |
-| Hao Cheng | []() | 20 | _ | _ |
-| Qianxi Zhang | []() | 20 | _ | _ |
-| Qingwu Fu | [JulySouthWind](https://github.com/JulySouthWind) | 20 | _ | _ |
-| Yun Tang | [Myasuka](https://github.com/Myasuka) | 20 | _ | _ |
-| StephenLau | []() | 15 | _ | _ |
-| jude | []() | 13 | _ | _ |
-| Nikunj Parekh | []() | 12 | _ | _ |
-| colin-byte | [colin-byte](https://github.com/colin-byte) | 10 | _ | _ |
-| dangxiaodong | [smdxdxd](https://github.com/smdxdxd) | 10 | _ | _ |
-| Cameron | []() | 7 | _ | _ |
-| Li Simian | [LDawns](https://github.com/LDawns) | 5 | _ | _ |
-| Min Song | []() | 5 | _ | _ |
-| Songhe Fu | []() | 5 | _ | _ |
-| XuanlinGuan | [XuanlinGuan](https://github.com/XuanlinGuan) | 5 | _ | _ |
-| adol001 | [adol001](https://github.com/adol001) | 5 | _ | _ |
-| bigxiaochu | [bigxiaochu](https://github.com/bigxiaochu) | 5 | _ | _ |
-| ren_jq | [ren-jq101](https://github.com/ren-jq101) | 5 | _ | _ |
-| zhoumengyks | [zhoumengyks](https://github.com/zhoumengyks) | 5 | _ | _ |
-| Tom | []() | 4 | _ | _ |
-| Nilesh Sinha | []() | 3 | _ | _ |
-| Q | []() | 3 | _ | _ |
-| meios | []() | 3 | _ | _ |
-| Tonghui Li | []() | 2 | _ | _ |
-| grant | []() | 2 | _ | _ |
-| jarry | []() | 2 | _ | _ |
-| Bob Bai | [bobbai00](https://github.com/bobbai00) | 1 | _ | _ |
-| Chong Gao | []() | 1 | _ | _ |
-| Dimiter Dimitriev | []() | 1 | _ | _ |
-| Dongfang He | []() | 1 | _ | _ |
-| Otho quarati | [othmanequarati](https://github.com/othmanequarati) | 1 | _ | _ |
-| Vasista | []() | 1 | _ | _ |
-| Ziyue Guan | []() | 1 | _ | _ |
-| cameronwood611 | [Cameronwood611](https://github.com/Cameronwood611) | 1 | _ | _ |
-| kay.l | [takersk](https://github.com/takersk) | 1 | _ | _ |
+| xpbob | [xpbob](https://github.com/xpbob) | _ | _ | 35 |
+| Bing Zheng | [bzheng888](https://github.com/bzheng888) | _ | _ | 25 |
+| Baolong Mao | [maobaolong](https://github.com/maobaolong) | 27 | 27 | 23 |
+| Qianxi Zhang | []() | _ | _ | 20 |
+| Qingwu Fu | []() | _ | _ | 20 |
+| Kaijie Chen | [kaijchen](https://github.com/kaijchen) | 10 | 50 | 17 |
+| Shuaibing Zhao | [StephenRi](https://github.com/StephenRi) | 69 | _ | 12 |
+| Deepak Shivamurthy | [deepak-shivamurthy](https://github.com/deepak-shivamurthy) | _ | _ | 10 |
+| Lei Qian | [qian0817](https://github.com/qian0817) | 16 | 15 | 10 |
+| Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | _ | 35 | 10 |
+| Vimal | [vimalKeshu](https://github.com/vimalKeshu) | 25 | 5 | 10 |
+| Yaolong Liu | [codings-dan](https://github.com/codings-dan) | 5 | _ | 10 |
+| jianghuazhu | [jianghuazhu](https://github.com/jianghuazhu) | _ | 122 | 10 |
+| Joshua Pedrick | [jpedrick](https://github.com/jpedrick) | _ | _ | 6 |
+| Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | 70 | 5 | 5 |
+| Kan Zhao | []() | _ | _ | 5 |
+| WWQ | [wwq2333](https://github.com/wwq2333) | _ | 1 | 5 |
+| Yang Yang | [harris233](https://github.com/harris233) | 20 | 5 | 5 |
+| Yangchen Ye | [YangchenYe323](https://github.com/YangchenYe323) | _ | _ | 5 |
+| humengyu | [humengyu2012](https://github.com/humengyu2012) | _ | 6 | 5 |
+| linda | [wenfang6](https://github.com/wenfang6) | _ | _ | 5 |
+| sunchao | [ergesun](https://github.com/ergesun) | _ | _ | 5 |
+| zhigang huang | [zerorclover](https://github.com/zerorclover) | _ | 5 | 5 |
+| andyzheung | [andyzheung](https://github.com/andyzheung) | _ | 1 | 3 |
+| Ce Zhang | [JySongWithZhangCe](https://github.com/JySongWithZhangCe) | _ | _ | 2 |
+| Zhaoqun Deng | [secfree](https://github.com/secfree) | 10 | 26 | 2 |
+| kqhzz | [kuszz](https://github.com/kuszz) | 6 | _ | 1 |
+| nithinkxx | [nithinkxx](https://github.com/nithinkxx) | _ | _ | 1 |
+| skm235 | [skm235](https://github.com/skm235) | _ | _ | 1 |
+| xuanlang | [xuanlang](https://github.com/xuanlang) | _ | _ | 1 |
+
+| Chuanying Chen | []() | _ | 20 | _ |
+| Yuchen Fan | []() | _ | 20 | _ |
+| Lucas | [lucaspeng12138](https://github.com/lucaspeng12138) | 5 | 5 | _ |
+| mjh | [mjh568412187](https://github.com/mjh568412187) | _ | 1 | _ |
+| zhen1030 | [zhen1030](https://github.com/zhen1030) | _ | 1 | _ |
+| yiichan | [YichuanSun](https://github.com/YichuanSun) | 25 | _ | _ |
+| jianghuazhu | [jianghuazhu](https://github.com/jianghuazhu) | 11 | _ | _ |
+| chunxiaozheng | [chunxiaozheng](https://github.com/chunxiaozheng) | 10 | _ | _ |
+| Chengyu Liu | [chengyu-l](https://github.com/chengyu-l) | 5 | _ | _ |
+| Wei Deng | [dengweisysu](https://github.com/dengweisysu) | 5 | _ | _ |
+| link89 | [link89](https://github.com/link89) | 5 | _ | _ |
+| tokingHong | [tokingHong](https://github.com/tokingHong) | 2 | _ | _ |
+| Eric.Zhang | [ElapsedSoul](https://github.com/ElapsedSoul) | 1 | _ | _ |
+| TomPkuer | [TomPkuer](https://github.com/TomPkuer) | 1 | _ | _ |
+| donghaku | [donghucey](https://github.com/donghucey) | 1 | _ | _ |
+| shaolei7788 | [shaolei7788](https://github.com/shaolei7788) | 1 | _ | _ |
