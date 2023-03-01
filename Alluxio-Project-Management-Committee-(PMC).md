@@ -180,7 +180,6 @@ Alluxio Project Management Committee (PMC)
 | nithinkxx | [nithinkxx](https://github.com/nithinkxx) | _ | _ | 1 |
 | skm235 | [skm235](https://github.com/skm235) | _ | _ | 1 |
 | xuanlang | [xuanlang](https://github.com/xuanlang) | _ | _ | 1 |
-
 | Chuanying Chen | []() | _ | 20 | _ |
 | Yuchen Fan | []() | _ | 20 | _ |
 | Lucas | [lucaspeng12138](https://github.com/lucaspeng12138) | 5 | 5 | _ |
