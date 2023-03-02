@@ -148,9 +148,6 @@ Alluxio Project Management Committee (PMC)
 
 ## Top Contributors of the Month
 
-|      Name      |  Github Profile | Score (Nov) | Score (Dec) | Score (Jan) |
-|:--------------:|----------------:|------------:|------------:|------------:|
-
 |      Name      |  Github Profile | Score (Dec) | Score (Jan) | Score (Feb) |
 |:--------------:|----------------:|------------:|------------:|------------:|
 | Baolong Mao | [maobaolong](https://github.com/maobaolong) | 27 | 23 | 29 |
