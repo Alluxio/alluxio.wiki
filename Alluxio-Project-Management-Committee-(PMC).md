@@ -205,6 +205,7 @@ Alluxio Project Management Committee (PMC)
 | mjh | [mjh568412187](https://github.com/mjh568412187) | 1 | _ | _ |
 | zhen1030 | [zhen1030](https://github.com/zhen1030) | 1 | _ | _ |
 
+| ----- | ----- | ----- | ----- |
 | Bob Bai ([bobbai00](https://github.com/bobbai00)) | Haoning Sun ([Haoning-Sun](https://github.com/Haoning-Sun)) | Jie Fu ([DamonFool](https://github.com/DamonFool)) | Li Simian ([LDawns](https://github.com/LDawns))|
 | LiuJiahao0001 | Shuai Wuyue ([shuaiwuyue](https://github.com/shuaiwuyue/)) | XiChen ([xichen01](https://github.com/xichen01)) | Xinli Shang ([shangxinli](https://github.com/shangxinli))
 | XuanlinGuan | adol001 | [bigxiaochu](https://github.com/bigxiaochu) | dangxiaodong ([smdxdxd](https://github.com/smdxdxd)) |
