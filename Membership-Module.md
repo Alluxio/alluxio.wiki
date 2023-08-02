@@ -58,6 +58,9 @@ Configure alluxio-site.properties:
 
 After spin up alluxio workers, use `bin/alluxio fsadmin report nodestatus` to check status of worker registration.
 
+    WorkerId	Address	Status
+    6e715648b6f308cd8c90df531c76a028	127.0.0.1:29999	ONLINE
+
 
 
 #### 2) K8s
