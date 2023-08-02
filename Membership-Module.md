@@ -93,8 +93,21 @@ then with `$kubectl get pods` will give:
     dora0802-etcd-0                         0/1     Running    0          3s
 
 * **To spin up 3-node etcd cluster**
-Simply add 
 
+Simply add `replicaCount` field to indicate number of etcd instances:
+
+    etcd:
+      enabled: true
+      replicaCount: 3
+
+will now have a 3-pod etcd cluster:
+
+    NAME                                        READY   STATUS    RESTARTS   AGE
+    dora0802-1-alluxio-master-0                 1/1     Running   0          111m
+    dora0802-1-alluxio-worker-5fc8bd885-jk6pn   1/1     Running   0          111m
+    dora0802-1-etcd-0                           1/1     Running   0          111m
+    dora0802-1-etcd-1                           1/1     Running   0          111m
+    dora0802-1-etcd-2                           1/1     Running   0          111m
 
 
 
