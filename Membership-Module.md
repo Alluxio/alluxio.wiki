@@ -96,3 +96,7 @@ then with `$kubectl get pods` will give:
 Simply add 
 
 
+
+
+
+
