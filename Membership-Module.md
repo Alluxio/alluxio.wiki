@@ -109,6 +109,9 @@ will now have a 3-pod etcd cluster:
     dora0802-1-etcd-1                           1/1     Running   0          111m
     dora0802-1-etcd-2                           1/1     Running   0          111m
 
+> If you would like to use etcdctl in k8s env, spin up a etcdclient via:
+> $kubectl run lucyetcd-client --restart='Never' --image docker.io/bitnami/etcd:3.5.9-debian-11-r24 --env ETCDCTL_ENDPOINTS="dora0802-1-etcd:2379" --namespace default --command -- sleep infinity
+
 
 
 
