@@ -14,10 +14,10 @@ Membership module provides capability to either
 > b. What are the currently alive workers?
 
 ## Deployment
-### NOOP
+### - NOOP
 No need to configure anything, it will not leverage any MembershipManager module at all.
 
-### STATIC
+### - STATIC
 Use a static file, following the format of conf/workers (refer to : https://docs.alluxio.io/os/user/stable/en/deploy/Running-Alluxio-On-a-Cluster.html?q=conf%2Fworkers#basic-setup) , put hostnames of ALL workers on each new line. And configure the alluxio-site.properties with:
     
     alluxio.worker.membership.manager.type=STATIC
@@ -33,8 +33,66 @@ then conf/workers will be used. e.g. configure an alluxio cluster with 2 workers
     ec2-2-222-22-222.compute-2.amazonaws.com           
 
 
-### ETCD
+### - ETCD
+Depending on the deployment environment, Bare Metal or K8s, users could setup etcd cluster and alluxio cluster individually, or through helm install with alluxio's k8s operator for a one-click install for both.
+
+#### 1) Bare Metal
+Set up etcd cluster, refer to etcd doc here: https://etcd.io/docs/v3.4/op-guide/clustering/
+
+e.g. Say we have an etcd 3 node setup:
+
+Name | Address | Hostname
+-- | -- | --
+infra0 | 10.0.1.10 | infra0.example.com
+infra1 | 10.0.1.11 | infra1.example.com
+infra2 | 10.0.1.12 | infra2.example.com
+
+<br class="Apple-interchange-newline">
+
+Configure alluxio-site.properties:
+
+    alluxio.worker.membership.manager.type=ETCD
+    alluxio.etcd.endpoints=http://infra0.example.com:2379,http://infra1.example.com:2379,http://infra2.example.com:2379
+
+> **[NOTICE]** As etcdmembership module relies on etcd's high availability to provide membership service, include ALL the etcd cluster nodes in configuration (or at lease all initial ones if new nodes has been bootstrapped into etcd later) to allow etcdmembership module to redirect connection to etcd leader automatically.
+
+After spin up alluxio workers, use `bin/alluxio fsadmin report nodestatus` to check status of worker registration.
 
 
+
+#### 2) K8s
+Use k8s operator, we can spin up a DORA alluxio cluster along with etcd cluster pod(s) with helm. (Prerequisite refer to https://docs.google.com/document/d/1iiDZDNBTJWQ1WAJ-31aKDo9pL1DeTrvrvYUdd-YrTpI/edit#heading=h.1rc792noj716)
+
+To pull etcd dependency for helm repo, do
+
+    helm dependency update 
+
+To configure alluxio with a single pod etcd cluster:
+enable etcd component in k8s-operator/deploy/charts/alluxio/config.yaml
+
+    image: <docker_username>/<image-name>
+    imageTag: <tag>
+    dataset:
+      path: <ufs path>
+      credentials: # s3 as example. Leave it empty if not needed.
+        aws.accessKeyId:xxxxxxxxxx
+        aws.secretKey: xxxxxxxxxxxxxxx
+    etcd:
+      enabled: true
+
+then under `k8s-operator/deploy/charts/alluxio/` do:
+
+    $helm install <cluster name> -f config.yaml .
+
+then with `$kubectl get pods` will give:
+
+    [root@ip-172-31-24-66 alluxio]# kubectl get pods                                          
+    NAME                                    READY   STATUS     RESTARTS   AGE
+    dora0802-alluxio-master-0               0/1     Running    0          3s
+    dora0802-alluxio-worker-6577bc9-s6njq   0/1     Running    0          3s
+    dora0802-etcd-0                         0/1     Running    0          3s
+
+* **To spin up 3-node etcd cluster**
+Simply add 
 
 
