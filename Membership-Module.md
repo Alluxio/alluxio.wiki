@@ -56,7 +56,7 @@ Configure alluxio-site.properties:
 
 > **[NOTICE]** As etcdmembership module relies on etcd's high availability to provide membership service, include ALL the etcd cluster nodes in configuration (or at lease all initial ones if new nodes has been bootstrapped into etcd later) to allow etcdmembership module to redirect connection to etcd leader automatically.
 
-After spin up alluxio workers, use `bin/alluxio fsadmin report nodestatus` to check status of worker registration.
+After spin up alluxio workers, use `bin/alluxio fsadmin nodes status` to check status of worker registration.
 
     WorkerId	Address	Status
     6e715648b6f308cd8c90df531c76a028	127.0.0.1:29999	ONLINE
