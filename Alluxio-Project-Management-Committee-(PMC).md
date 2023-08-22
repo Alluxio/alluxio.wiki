@@ -143,7 +143,8 @@ Alluxio Project Management Committee (PMC)
 | Yaolong Liu | [codings-dan](https://github.com/codings-dan)| Tencent |
 | Bing Zheng | [bzheng888](https://github.com/bzheng888) | Tencent |
 | Haoning Sun | [Haoning-Sun](https://github.com/Haoning-Sun) | Shopee |
-
+| Zhoqun Deng | [secfree](https://github.com/secfree) | Shopee |
+| Mengyu Hu | [humengyu](https://github.com/humengyu2012) | Zhihu |
 
 
 ## Top Contributors
