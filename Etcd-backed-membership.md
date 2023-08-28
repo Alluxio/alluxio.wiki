@@ -80,3 +80,4 @@ As etcd guarantees high availability by automatically switching leadership in ca
 
 _The details about deploying etcd backed alluxio cluster, check this wiki: https://github.com/Alluxio/alluxio/wiki/Membership-Module_
 
+_Code gateway: https://github.com/Alluxio/alluxio/blob/main/dora/core/common/src/main/java/alluxio/membership/EtcdMembershipManager.java_
