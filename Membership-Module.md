@@ -70,7 +70,7 @@ If your etcd cluster has authentication enabled, you need to create a user with 
     # Enable etcd authentication, we need to have user 'root' first.
     # Check the user list of your etcd cluster by $etcdctl user list.
     # Skip this step if you already have user 'root'.
-    $ etcdctl user add root
+    $ etcdctl user add root (here using 'root' as password for prompt as example)
     
     # Enable authentication with root user
     $ etcdctl --user root:root auth enable
