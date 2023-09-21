@@ -62,6 +62,38 @@ After spin up alluxio workers, use `bin/alluxio info nodes` to check status of w
     6e715648b6f308cd8c90df531c76a028	127.0.0.1:29999	ONLINE
 
 
+##### Authentication enabled Etcd
+
+If your etcd cluster has authentication enabled, you need to create a user with granted role permission with full readwrite to all keys with prefix '/'. Official guidance from Etcd is provided here: https://etcd.io/docs/v3.2/op-guide/authentication/. But here is a simple setup guide to set up a user/role for alluxio Etcd membership module:
+
+
+    # Enable etcd authentication, we need to have user 'root' first.
+    # Check the user list of your etcd cluster by $etcdctl user list.
+    # Skip this step if you already have user 'root'.
+    $ etcdctl user add root
+    
+    # Enable authentication with root user
+    $ etcdctl --user root:root auth enable
+    Authentication Enabled  
+    
+    # Create a role, grant permission on prefix '/'
+    $ etcdctl --user root:root role add alluxioreadwrite
+    $ etcdctl --user root:root role grant-permission alluxioreadwrite --prefix=true readwrite /
+    
+    # Create a user for alluxio, enter password on prompt.
+    $ etcdctl --user root:root user add alluxio
+
+    # Grant the user with the role.
+    $ etcdctl --user root:root user grant-role alluxio alluxioreadwrite
+    
+    # Check if with the newly created user 'alluxio' we can access prefix '/' keys
+    $ etcdctl --user alluxio:<password> get --prefix /
+
+Set user/password in the alluxio-site.properties:
+
+    alluxio.etcd.username=alluxio
+    alluxio.etcd.password=<password_for_alluxio>
+
 
 #### 2) K8s
 Use k8s operator, we can spin up a DORA alluxio cluster along with etcd cluster pod(s) with helm. (Prerequisite refer to https://docs.google.com/document/d/1iiDZDNBTJWQ1WAJ-31aKDo9pL1DeTrvrvYUdd-YrTpI/edit#heading=h.1rc792noj716)
