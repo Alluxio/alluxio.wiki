@@ -133,6 +133,7 @@ Alluxio Project Management Committee (PMC)
 | 24 | Lu Qiu | [LuQQiu](https://github.com/LuQQiu) | Alluxio |
 | 25 | David Zhu | [yuzhu](https://github.com/yuzhu) | Alluxio |
 | 26 | Jiacheng Liu | [jiacheliu3](https://github.com/jiacheliu3) | Alluxio |
+| 27 | Mengyu Hu | [humengyu](https://github.com/humengyu2012) | Zhihu |
 
 
 
@@ -146,7 +147,6 @@ Alluxio Project Management Committee (PMC)
 | Xi Chen | [xichen01](https://github.com/xichen01) | Shopee |
 | Tianbao Ding | [flaming-archer](https://github.com/flaming-archer) | China Mobile |
 | Zhaoqun Deng | [secfree](https://github.com/secfree) | Shopee |
-| Mengyu Hu | [humengyu](https://github.com/humengyu2012) | Zhihu |
 
 
 ## Top Contributors
