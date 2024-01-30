@@ -153,9 +153,13 @@ will now have a 3-pod etcd cluster:
 For detailed introduction on how the Registration/ServiceDiscovery is done with Etcd, check this doc: https://github.com/Alluxio/alluxio/wiki/Etcd-backed-membership
 
 ### - SERVICE_REGISTRY
-Use ETCD for worker registration, but only record active worker (instead of recording permanent workers). Meaning we only have KV under /ServiceDiscovery
+Use ETCD for worker registration, but only record active worker (instead of recording permanent workers). Meaning we only have KV under `/ServiceDiscovery`.
+<br class="Apple-interchange-newline">
+
 Configure alluxio-site.properties:
+
     alluxio.worker.membership.manager.type=SERVICE_REGISTRY
     alluxio.etcd.endpoints=http://infra0.example.com:2379,http://infra1.example.com:2379,http://infra2.example.com:2379
 
+>
 
