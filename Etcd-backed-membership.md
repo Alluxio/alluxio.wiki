@@ -50,7 +50,13 @@ Simply start the worker with the configured the etcd endpoints, it will follow t
 
 ## Decommissioning
 
-Currently unsupported.
+For ETCD typed membership,
+The workflow to do decommissioning is:
+1) bring the target worker down.
+2) use cli to delete the node permanently from the etcd registration.
+bin/alluxio process remove-worker <worker_id>  
+
+e.g.  bin/alluxio process remove-worker worker-46af7238-f09b-4db6-986e-152d9516a2da
 
 
 # Detailed implementation:
